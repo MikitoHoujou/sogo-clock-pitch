@@ -334,6 +334,75 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .opt-media img{width:100%;border-radius:6px;display:block}
 .opt-media img.tall{max-width:300px}
 .opt-media figcaption{font-size:12px;color:var(--muted)}
+
+/* ---------- master concept ---------- */
+#master{background:var(--hall-2)}
+.ms-for{font-size:13px;color:var(--muted)}
+.ms-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.ms-stats>div{display:grid;gap:4px;padding:18px 20px;background:var(--sogo-tint);border-radius:8px}
+.ms-stats .v{font-family:var(--f-display);font-size:clamp(28px,3.2vw,40px);line-height:1.05;color:var(--light);font-variant-numeric:lining-nums tabular-nums}
+.ms-stats .l{font-size:13px;color:var(--fg-2)}
+.ms-src,.ms-note{margin-top:10px;font-size:12px;color:var(--muted);max-width:90ch}
+.ms-h{margin:36px 0 14px}
+.ms-heard{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ms-heard li{display:grid;gap:4px;align-content:start;padding:14px 16px;border:1px solid var(--line);border-radius:8px;font-size:13px;color:var(--fg-2)}
+.ms-heard b{font-size:15px;color:var(--light)}
+.ms-part{margin-top:56px;padding-top:40px;border-top:1px solid var(--line);display:grid;gap:16px}
+.ms-num{margin:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sogo)}
+.ms-q{font-family:var(--f-display);font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.1}
+.ms-big{font-family:var(--f-display);font-size:clamp(22px,2.6vw,30px);line-height:1.3;color:var(--light);max-width:30ch;text-wrap:balance;margin-top:6px}
+.ms-body{max-width:64ch;color:var(--fg-2)}
+.ms-aud,.ms-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.ms-aud article{display:grid;gap:8px;align-content:start;padding:20px;background:var(--hall);border-radius:10px;font-size:14px;color:var(--fg-2)}
+.ms-aud h4,.ms-opt h4{font-size:19px;line-height:1.3;color:var(--light)}
+.ms-aud p,.ms-opt p{margin:0}
+.ms-tag{justify-self:start;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
+.ms-fact{font-size:13px;color:var(--muted)}
+.ms-voice{padding:12px 14px;background:var(--hall-2);border-radius:6px;font-weight:500;color:var(--light)}
+.ms-ppf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:none}
+.ms-ppf li{display:grid;gap:6px;align-content:start;padding:18px 20px;background:var(--hall);border-radius:10px;font-size:14px;color:var(--fg-2)}
+.ms-ppf b{font-family:var(--f-display);font-size:22px;font-weight:500;color:var(--light)}
+.ms-echo{color:var(--fg-2)}
+.ms-echo b{color:var(--light)}
+.ms-opt{display:grid;gap:10px;align-content:start;padding:0 0 20px;background:var(--hall);border-radius:10px;overflow:hidden;font-size:14px;color:var(--fg-2)}
+.ms-opt>*:not(img):not(.ms-todo){margin-inline:20px}
+.ms-opt img,.ms-todo{width:100%;max-width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.ms-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall-2) 10px 20px);font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ms-opt .ms-tag{margin-top:6px}
+.ms-jp{font-family:var(--f-jp);font-size:15px;letter-spacing:.06em;color:var(--brass)}
+.ms-kw{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.ms-ex b{color:var(--light)}
+.ms-steps{margin:0;padding-left:20px;display:grid;gap:4px}
+.ms-small{font-size:13px;color:var(--muted)}
+.ms-aud-line{font-size:13px;font-weight:700;color:var(--light)}
+.ms-link{font-size:14px;font-weight:500;justify-self:start}
+.ms-rec{display:grid;gap:12px;margin-top:8px;padding:24px;background:var(--sogo-tint);border-radius:10px}
+.ms-rec-h{margin:0;font-family:var(--f-display);font-size:clamp(22px,2.6vw,30px);line-height:1.25;color:var(--light);text-wrap:balance}
+.ms-rec ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ms-rec li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:2px 14px;padding:12px 16px;background:var(--hall-2);border-radius:8px;font-size:14px;color:var(--fg-2)}
+.ms-rec li .ms-tag{grid-row:span 2;align-self:center}
+.ms-rec li b{color:var(--light)}
+.ms-prem,.ms-next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:8px}
+.ms-prem h4,.ms-next h4{font-size:16px;margin-bottom:8px}
+.ms-prem ul,.ms-confirm{list-style:none;margin:0;padding:0;display:grid}
+.ms-prem li,.ms-confirm li{display:grid;gap:2px;padding-block:10px;border-top:1px solid var(--line);font-size:14px;color:var(--fg-2)}
+.ms-prem b,.ms-confirm b{color:var(--light)}
+.ms-confirm{counter-reset:mc}
+.ms-confirm li{counter-increment:mc;grid-template-columns:28px minmax(0,1fr)}
+.ms-confirm li::before{content:counter(mc);grid-row:span 2;font-family:var(--f-mono);font-size:13px;color:var(--sogo)}
+.ms-table-wrap{overflow-x:auto}
+.ms-table{width:100%;border-collapse:collapse;font-size:14px}
+.ms-table caption{text-align:left;font-weight:700;font-size:16px;padding-bottom:8px;color:var(--light)}
+.ms-table th,.ms-table td{padding:10px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.ms-table th{white-space:nowrap;font-family:var(--f-mono);font-weight:500;font-size:13px;color:var(--light)}
+.ms-table th.tbc{color:var(--warn)}
+.ms-table td:last-child{color:var(--muted);white-space:nowrap}
+@media (max-width:1000px){.ms-heard{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){
+  .ms-stats,.ms-aud,.ms-opts,.ms-ppf,.ms-prem,.ms-next{grid-template-columns:minmax(0,1fr)}
+  .ms-heard{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 /* ---------- concept deck ---------- */
 #concept{background:var(--sogo-tint)}
 .cq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
@@ -439,7 +508,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
+      <a href="#master">マスターコンセプト</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
@@ -469,6 +538,206 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= MASTER CONCEPT ================= -->
+<section id="master">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">マスターコンセプト · コンセプトのご提案（ドラフト）· 2026年11月27日</span>
+      <h2><span class="jp">Bring the clock back as something people look forward to</span>お客さまが「楽しみにする」時計へ</h2>
+      <p class="lede">そごう横浜店のリブランディングにあわせて、地下2階の大型時計を、お客さまが「楽しみにする」場所としてよみがえらせる。本資料では、そのための「誰に・どんな気持ちを」届けるかというコンセプトをご提案します。</p>
+      <p class="ms-for">そごう・西武 メディアプロモーション部 御中／Wild Tame株式会社</p>
+    </div>
+
+    <div class="ms-stats">
+      <div><span class="v">2,254万人</span><span class="l">年間来店客数（25年度）</span></div>
+      <div><span class="v">199万人</span><span class="l">横浜駅の1日の乗降客数（世界第4位）</span></div>
+      <div><span class="v">1985–2008</span><span class="l">からくり時計が動いていた時代</span></div>
+    </div>
+    <p class="ms-src">出典：そごう・西武 経営企画部資料（2026年5月）、同「【横浜店】プロジェクションマッピング コンセプト」</p>
+
+    <h3 class="ms-h">これまでの学び</h3>
+    <ul class="ms-heard">
+      <li><b>復活・思い出</b><span>母親や家族と、カラクリ時計を見る・買い物をする。</span></li>
+      <li><b>楽しみにする</b><span>カラクリ時計を見てから帰る。</span></li>
+      <li><b>一緒に歩む</b><span>お客様と一緒に歩む。</span></li>
+      <li><b>価値のあるもの</b><span>横浜店のリブランディングと、横浜のコンセプトを元にしたコンセプトワーク。</span></li>
+      <li><b>世界</b><span>世界の人形時計、世界平和。</span></li>
+    </ul>
+
+    <div class="ms-part">
+      <p class="ms-num">01 · Who</p>
+      <h3 class="ms-q">誰に届けるか</h3>
+      <p class="ms-big">あの時計を見上げていた子どもたちが、いま、親になっている。</p>
+      <p class="ms-body">からくり時計が動いていた1985〜2008年。当時の子どもは、いま25〜45歳前後の子育て世代です。「復活」は懐かしさだけでなく、思い出を次の世代へ手渡すこと。</p>
+      <div class="ms-aud">
+        <article><span class="ms-tag">中心</span><h4>地元のご家族</h4><p>親・子・祖父母の三世代</p><p class="ms-fact">商圏人口122万人（2030年推計）。2050年まで増加見込み</p><p class="ms-voice">「あの時計が帰ってきた」「今度は自分の子と見る」</p></article>
+        <article><span class="ms-tag">頻度</span><h4>毎日通る人</h4><p>通勤・食品フロアのお客さま</p><p class="ms-fact">年間2,254万人が来店。食品フロアが集客の約40%</p><p class="ms-voice">「今日も、見てから帰ろう」</p></article>
+        <article><span class="ms-tag">広がり</span><h4>街を訪れる人</h4><p>みなとみらいへの来街者・訪日客</p><p class="ms-fact">MM地区の来街者は年間8,260万人</p><p class="ms-voice">言葉がなくても伝わる、ここだけの光景</p></article>
+      </div>
+      <p class="ms-note">中心のご家族を軸にすると、ほかの2層にも届きます。出典：そごう・西武 経営企画部資料（2026年5月）</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">02 · Feeling</p>
+      <h3 class="ms-q">どんな気持ちを届けるか</h3>
+      <ol class="ms-ppf">
+        <li><span class="ms-tag">過去</span><b>復活・思い出</b><span>母親や家族と見た時計</span></li>
+        <li><span class="ms-tag">現在</span><b>楽しみにする</b><span>見てから帰る、価値のあるもの</span></li>
+        <li><span class="ms-tag">未来</span><b>一緒に歩む</b><span>お客様と一緒に、世界平和</span></li>
+      </ol>
+      <p class="ms-echo">一本の線にすると、そごう・西武のコンセプトと重なります。<b>「思い出は、未来になる」</b></p>
+      <p class="ms-big">広告ではなく、街の「習慣」になる時計へ。</p>
+      <p class="ms-body">一度観て終わりではなく、毎日・毎季節・毎年、また来たくなる。それが、この時計に求められている役割だと考えます。</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">03 · Concept</p>
+      <h3 class="ms-q">3つのコンセプト案</h3>
+      <div class="ms-opts">
+        <article class="ms-opt">
+          <img src="img/gen-o1-door-v4.jpg" alt="案Aのコンセプトフレーム：実際の時計の上に光の扉が開き、赤いベレー帽のシルエットが出てくる" loading="lazy">
+          <span class="ms-tag">案A</span>
+          <h4>また、時計の前で。</h4>
+          <p class="ms-jp">See you at the clock.</p>
+          <p class="ms-kw">キーワード：出会い（一期一会）・待ち合わせ・習慣</p>
+          <p>デパートのロビーの時計は、昔から待ち合わせの場所。「見てから帰る」「また来る」という日常の小さな楽しみを、物語にします。</p>
+          <p class="ms-ex"><b>物語の例：時計の下で会いましょう</b><br>季節によっていろんな障害やチャレンジはあるけども、きっとあなたと会えることを信じて</p>
+          <ol class="ms-steps">
+            <li>正時、時計の扉が開き、待ち合わせが始まる</li>
+            <li>風・雨・人混み、季節が2人を阻む</li>
+            <li>会えた瞬間、季節が祝福に変わる</li>
+          </ol>
+          <p class="ms-small">登場人物はシルエット。誰もが自分を重ねられる</p>
+          <p class="ms-aud-line">主な対象：中心・頻度</p>
+          <a class="ms-link" href="#opt-01">ストーリーとフレームを見る</a>
+        </article>
+        <article class="ms-opt">
+          <img src="img/gen-o2-spring.jpg" alt="案Bのコンセプトフレーム：時計の中の手書きの手紙が紙飛行機になり、春の野原の上を帯に沿って飛ぶ" loading="lazy">
+          <span class="ms-tag">案B</span>
+          <h4>この時計と、歩いてきた。これからも。</h4>
+          <p class="ms-jp">We’ve walked with this clock. And we always will.</p>
+          <p class="ms-kw">キーワード：一緒に歩む・三世代・思い出を手渡す</p>
+          <p>母親や家族と見た時計を、今度は自分の子と見る。そごう横浜店がお客さまと歩んできた時間と、これからを重ねます。リブランディングのメッセージにもつながります。</p>
+          <p class="ms-ex"><b>表現の例：季節の手紙</b></p>
+          <ol class="ms-steps">
+            <li>時計の中に、手書きの手紙が現れる</li>
+            <li>紙飛行機に折られ、日本の季節と風景を旅する</li>
+            <li>大事な人のもとへ届き、季節のあいさつが壁いっぱいに広がる</li>
+          </ol>
+          <p class="ms-small">挨拶状、紙飛行機、手書きの文字。世代を超えて懐かしい</p>
+          <p class="ms-aud-line">主な対象：中心</p>
+          <a class="ms-link" href="#opt-02">ストーリーとフレームを見る</a>
+        </article>
+        <article class="ms-opt">
+          <span class="ms-todo">フレーム制作予定</span>
+          <span class="ms-tag">案C</span>
+          <h4>世界中の時間が、ここで出会う。</h4>
+          <p class="ms-jp">Where the world’s time comes together.</p>
+          <p class="ms-kw">キーワード：世界の人形時計・世界平和</p>
+          <p>かつての人形時計の記憶を、いまの表現でよみがえらせます。世界中から人が集まる、みなとみらいの玄関口ならではの案です。</p>
+          <p class="ms-ex"><b>表現の例：世界の人形が集まる時計</b></p>
+          <ol class="ms-steps">
+            <li>正時、世界の街の人形たちが時計に集まる</li>
+            <li>季節ごとに、訪れる国や地域が変わる</li>
+            <li>言葉がなくても伝わる、平和な光景で締めくくる</li>
+          </ol>
+          <p class="ms-small">訪日のお客さまにも、言葉の壁なく届く</p>
+          <p class="ms-aud-line">主な対象：広がり</p>
+        </article>
+      </div>
+
+      <div class="ms-rec">
+        <p class="ms-num">Wild Tameのおすすめ（たたき台）</p>
+        <p class="ms-rec-h">案Bを全体の軸に。案A・案Cを季節ごとの展開に。</p>
+        <ul>
+          <li><span class="ms-tag">軸</span><b>案B「この時計と、歩いてきた。これからも。」</b><span>三世代の思い出とリブランディングを一つのメッセージに</span></li>
+          <li><span class="ms-tag">日常</span><b>案A「また、時計の前で。」</b><span>毎時の「見てから帰る」楽しみを育てる</span></li>
+          <li><span class="ms-tag">節目</span><b>案C「世界中の時間が、ここで出会う。」</b><span>訪日客の多い時期や特別な季節に</span></li>
+        </ul>
+      </div>
+
+      <div class="ms-prem">
+        <div>
+          <h4>前提</h4>
+          <ul>
+            <li><b>毎正時・約3分</b><span>通りがかりでも一目で伝わる強さ</span></li>
+            <li><b>時計が主役</b><span>周りの大理石は暗く、色が沈みやすい</span></li>
+            <li><b>現地での夜間テスト</b><span>色とコントラストを確かめてから決める</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>表現の方向性（候補）</h4>
+          <ul>
+            <li><b>手触り</b><span>紙、ビー玉、そごうの包装紙。懐かしくローファイな質感（方向性A）</span></li>
+            <li><b>影絵</b><span>影で謎を見せ、時計の中で正体を明かす（方向性C）</span></li>
+            <li><b>奇妙で不思議</b><span>予想外の映像で、好奇心とリピートを生む（方向性B）</span></li>
+          </ul>
+          <a class="ms-link" href="#directions">方向性を見る</a>
+        </div>
+      </div>
+      <p class="ms-note">制作手法・AIの活用・予算は、コンセプト決定後にご提案します。</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">04 · Next steps</p>
+      <h3 class="ms-q">進め方</h3>
+      <div class="ms-next">
+        <div class="ms-table-wrap">
+          <table class="ms-table">
+            <caption>スケジュール（案）</caption>
+            <tbody>
+              <tr><th>11月27日</th><td>コンセプト案のご提出（本資料）</td><td>Wild Tame</td></tr>
+              <tr><th>12月上旬</th><td>フィードバック・方向性のご決定</td><td>MP部様</td></tr>
+              <tr><th class="tbc">要確認</th><td>現地での夜間テスト（色・コントラスト）</td><td>店舗様・Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>ストーリーボード・スタイルフレームのご提出</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>映像制作</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>MP部様へのご提出・ご確認</td><td>MP部様</td></tr>
+              <tr><th class="tbc">要確認</th><td>店舗への納品・搬入</td><td>店舗様・Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>放映開始</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>ご確認させていただきたいこと</h4>
+          <ol class="ms-confirm">
+            <li><b>担当開始の時期</b><span>Wild Tameが担当するシーズンの開始時期</span></li>
+            <li><b>ご提出日とご確認期間</b><span>MP部様へのご提出日と、ご確認にかかる期間</span></li>
+            <li><b>納品・搬入</b><span>店舗への納品日と、再生機器への搬入方法</span></li>
+            <li><b>音の使用</b><span>時報や音楽を使えるかどうか</span></li>
+            <li><b>横浜店のコンセプト資料</b><span>リブランディングのコンセプト資料のご共有</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="cd-h">コンセプトのご提案 全20ページ</h3>
+    <p class="deckall-hint">横にスクロールしてページを送れます。クリックすると原寸で読めます。</p>
+    <ol class="deckall">
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="0" aria-label="1ページを拡大"><img src="img/master-ja-01-t.jpg" alt="提案書 1ページ：表紙" loading="lazy"></button><span><b>01</b> 表紙</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="1" aria-label="2ページを拡大"><img src="img/master-ja-02-t.jpg" alt="提案書 2ページ：はじめに" loading="lazy"></button><span><b>02</b> はじめに</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="2" aria-label="3ページを拡大"><img src="img/master-ja-03-t.jpg" alt="提案書 3ページ：これまでの学び" loading="lazy"></button><span><b>03</b> これまでの学び</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="3" aria-label="4ページを拡大"><img src="img/master-ja-04-t.jpg" alt="提案書 4ページ：01 · 誰に届けるか" loading="lazy"></button><span><b>04</b> 01 · 誰に届けるか</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="4" aria-label="5ページを拡大"><img src="img/master-ja-05-t.jpg" alt="提案書 5ページ：あの時計を見上げていた子どもたちが、いま、親になっている。" loading="lazy"></button><span><b>05</b> あの時計を見上げていた子どもたちが、いま、親になっている。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="5" aria-label="6ページを拡大"><img src="img/master-ja-06-t.jpg" alt="提案書 6ページ：3つのお客さま像" loading="lazy"></button><span><b>06</b> 3つのお客さま像</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="6" aria-label="7ページを拡大"><img src="img/master-ja-07-t.jpg" alt="提案書 7ページ：02 · どんな気持ちを届けるか" loading="lazy"></button><span><b>07</b> 02 · どんな気持ちを届けるか</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="7" aria-label="8ページを拡大"><img src="img/master-ja-08-t.jpg" alt="提案書 8ページ：過去・現在・未来をつなぐ" loading="lazy"></button><span><b>08</b> 過去・現在・未来をつなぐ</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="8" aria-label="9ページを拡大"><img src="img/master-ja-09-t.jpg" alt="提案書 9ページ：広告ではなく、街の「習慣」になる時計へ。" loading="lazy"></button><span><b>09</b> 広告ではなく、街の「習慣」になる時計へ。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="9" aria-label="10ページを拡大"><img src="img/master-ja-10-t.jpg" alt="提案書 10ページ：03 · コンセプト案" loading="lazy"></button><span><b>10</b> 03 · コンセプト案</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="10" aria-label="11ページを拡大"><img src="img/master-ja-11-t.jpg" alt="提案書 11ページ：3つのコンセプト案" loading="lazy"></button><span><b>11</b> 3つのコンセプト案</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="11" aria-label="12ページを拡大"><img src="img/master-ja-12-t.jpg" alt="提案書 12ページ：案A · また、時計の前で。" loading="lazy"></button><span><b>12</b> 案A · また、時計の前で。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="12" aria-label="13ページを拡大"><img src="img/master-ja-13-t.jpg" alt="提案書 13ページ：案B · この時計と、歩いてきた。これからも。" loading="lazy"></button><span><b>13</b> 案B · この時計と、歩いてきた。これからも。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="13" aria-label="14ページを拡大"><img src="img/master-ja-14-t.jpg" alt="提案書 14ページ：案C · 世界中の時間が、ここで出会う。" loading="lazy"></button><span><b>14</b> 案C · 世界中の時間が、ここで出会う。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="14" aria-label="15ページを拡大"><img src="img/master-ja-15-t.jpg" alt="提案書 15ページ：Wild Tameのおすすめ（たたき台）" loading="lazy"></button><span><b>15</b> Wild Tameのおすすめ（たたき台）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="15" aria-label="16ページを拡大"><img src="img/master-ja-16-t.jpg" alt="提案書 16ページ：表現の前提と方向性" loading="lazy"></button><span><b>16</b> 表現の前提と方向性</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="16" aria-label="17ページを拡大"><img src="img/master-ja-17-t.jpg" alt="提案書 17ページ：04 · 進め方" loading="lazy"></button><span><b>17</b> 04 · 進め方</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="17" aria-label="18ページを拡大"><img src="img/master-ja-18-t.jpg" alt="提案書 18ページ：スケジュール（案）" loading="lazy"></button><span><b>18</b> スケジュール（案）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="18" aria-label="19ページを拡大"><img src="img/master-ja-19-t.jpg" alt="提案書 19ページ：ご確認させていただきたいこと" loading="lazy"></button><span><b>19</b> ご確認させていただきたいこと</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="19" aria-label="20ページを拡大"><img src="img/master-ja-20-t.jpg" alt="提案書 20ページ：Thank you" loading="lazy"></button><span><b>20</b> Thank you</span></li>
+    </ol>
+    <p class="cd-src">出典：SAS_横浜店時計PM_コンセプト提案_draft_20261127（Wild Tame、2026年11月27日 ドラフト）</p>
+  </div>
+</section>
 
 <!-- ================= CONCEPT FRAMES ================= -->
 <section id="frames">
@@ -677,7 +946,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <div class="sec-head">
       <span class="eyebrow">2つのストーリー案</span>
       <h2><span class="jp">Two stories for the clock</span>時計のための、2つの物語</h2>
-      <p class="lede">どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。</p>
+      <p class="lede">どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。マスターコンセプトでは、案01は案Aのストーリー例、案02は案Bの表現例にあたります。</p>
     </div>
 
     <article class="opt" id="opt-01">
@@ -758,7 +1027,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 <section id="concept">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">コンセプト案より · 2026年11月 ドラフト</span>
+      <span class="eyebrow">以前の日本語ドラフト · マスターコンセプトに更新済み</span>
       <h2><span class="jp">Concept first</span><span class="nobr">足りないのは、</span><span class="nobr">コンセプト</span></h2>
       <p class="lede">足りないのは、手法ではなくコンセプトです。映像を選ぶ前に、この時計の「物語」を決める。2つのストーリー案は、それぞれ次の3つの問いに答えます。</p>
     </div>
@@ -1557,7 +1826,8 @@ setDir(dir);
   const dlg=document.getElementById('lightbox'); if(!dlg) return;
   const img=document.getElementById('lbImg'), cap=document.getElementById('lbCap'), cnt=document.getElementById('lbCount');
   const prev=document.getElementById('lbPrev'), next=document.getElementById('lbNext');
-  const DECK=[
+  const DECKS={
+    jp:[
     {src:'img/deck-01.png',cap:'コンセプト案 1ページ · 表紙'},
     {src:'img/deck-02.png',cap:'コンセプト案 2ページ · 出発点：思い出は、未来になる'},
     {src:'img/deck-03.png',cap:'コンセプト案 3ページ · 場所と条件'},
@@ -1572,7 +1842,30 @@ setDir(dir);
     {src:'img/deck-12.png',cap:'コンセプト案 12ページ · 案02 なぜ響くのか'},
     {src:'img/deck-13.png',cap:'コンセプト案 13ページ · 参考：ほかに検討した3つの方向性'},
     {src:'img/deck-14.png',cap:'コンセプト案 14ページ · 次のステップ'}
-  ];
+    ],
+    master:[
+      {src:'img/master-ja-01.png',cap:'コンセプトのご提案 1ページ · 表紙'},
+      {src:'img/master-ja-02.png',cap:'コンセプトのご提案 2ページ · はじめに'},
+      {src:'img/master-ja-03.png',cap:'コンセプトのご提案 3ページ · これまでの学び'},
+      {src:'img/master-ja-04.png',cap:'コンセプトのご提案 4ページ · 01 · 誰に届けるか'},
+      {src:'img/master-ja-05.png',cap:'コンセプトのご提案 5ページ · あの時計を見上げていた子どもたちが、いま、親になっている。'},
+      {src:'img/master-ja-06.png',cap:'コンセプトのご提案 6ページ · 3つのお客さま像'},
+      {src:'img/master-ja-07.png',cap:'コンセプトのご提案 7ページ · 02 · どんな気持ちを届けるか'},
+      {src:'img/master-ja-08.png',cap:'コンセプトのご提案 8ページ · 過去・現在・未来をつなぐ'},
+      {src:'img/master-ja-09.png',cap:'コンセプトのご提案 9ページ · 広告ではなく、街の「習慣」になる時計へ。'},
+      {src:'img/master-ja-10.png',cap:'コンセプトのご提案 10ページ · 03 · コンセプト案'},
+      {src:'img/master-ja-11.png',cap:'コンセプトのご提案 11ページ · 3つのコンセプト案'},
+      {src:'img/master-ja-12.png',cap:'コンセプトのご提案 12ページ · 案A · また、時計の前で。'},
+      {src:'img/master-ja-13.png',cap:'コンセプトのご提案 13ページ · 案B · この時計と、歩いてきた。これからも。'},
+      {src:'img/master-ja-14.png',cap:'コンセプトのご提案 14ページ · 案C · 世界中の時間が、ここで出会う。'},
+      {src:'img/master-ja-15.png',cap:'コンセプトのご提案 15ページ · Wild Tameのおすすめ（たたき台）'},
+      {src:'img/master-ja-16.png',cap:'コンセプトのご提案 16ページ · 表現の前提と方向性'},
+      {src:'img/master-ja-17.png',cap:'コンセプトのご提案 17ページ · 04 · 進め方'},
+      {src:'img/master-ja-18.png',cap:'コンセプトのご提案 18ページ · スケジュール（案）'},
+      {src:'img/master-ja-19.png',cap:'コンセプトのご提案 19ページ · ご確認させていただきたいこと'},
+      {src:'img/master-ja-20.png',cap:'コンセプトのご提案 20ページ · Thank you'}
+    ]
+  };
   const SKIP='button,a,.compare,#photo,.sim,dialog';
   let list=[], i=0;
   function capOf(el){
@@ -1589,7 +1882,7 @@ setDir(dir);
   }
   function open(l,n){ list=l; show(n); if(typeof dlg.showModal==='function'){ if(!dlg.open) dlg.showModal(); } else dlg.setAttribute('open',''); }
   function close(){ if(typeof dlg.close==='function') dlg.close(); else dlg.removeAttribute('open'); }
-  document.querySelectorAll('.deckpeek-btn').forEach(b=>b.addEventListener('click',()=>open(DECK.map(d=>({src:d.src,alt:d.cap,cap:d.cap})),+b.dataset.deck||0)));
+  document.querySelectorAll('.deckpeek-btn').forEach(b=>b.addEventListener('click',()=>{ const L=DECKS[b.dataset.set||'jp']||DECKS.jp; open(L.map(d=>({src:d.src,alt:d.cap,cap:d.cap})),+b.dataset.deck||0); }));
   document.addEventListener('click',e=>{
     const t=e.target;
     if(!(t instanceof HTMLImageElement)||t.closest(SKIP)) return;

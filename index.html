@@ -334,6 +334,75 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .opt-media img{width:100%;border-radius:6px;display:block}
 .opt-media img.tall{max-width:300px}
 .opt-media figcaption{font-size:12px;color:var(--muted)}
+
+/* ---------- master concept ---------- */
+#master{background:var(--hall-2)}
+.ms-for{font-size:13px;color:var(--muted)}
+.ms-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
+.ms-stats>div{display:grid;gap:4px;padding:18px 20px;background:var(--sogo-tint);border-radius:8px}
+.ms-stats .v{font-family:var(--f-display);font-size:clamp(28px,3.2vw,40px);line-height:1.05;color:var(--light);font-variant-numeric:lining-nums tabular-nums}
+.ms-stats .l{font-size:13px;color:var(--fg-2)}
+.ms-src,.ms-note{margin-top:10px;font-size:12px;color:var(--muted);max-width:90ch}
+.ms-h{margin:36px 0 14px}
+.ms-heard{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.ms-heard li{display:grid;gap:4px;align-content:start;padding:14px 16px;border:1px solid var(--line);border-radius:8px;font-size:13px;color:var(--fg-2)}
+.ms-heard b{font-size:15px;color:var(--light)}
+.ms-part{margin-top:56px;padding-top:40px;border-top:1px solid var(--line);display:grid;gap:16px}
+.ms-num{margin:0;font-family:var(--f-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--sogo)}
+.ms-q{font-family:var(--f-display);font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.1}
+.ms-big{font-family:var(--f-display);font-size:clamp(22px,2.6vw,30px);line-height:1.3;color:var(--light);max-width:30ch;text-wrap:balance;margin-top:6px}
+.ms-body{max-width:64ch;color:var(--fg-2)}
+.ms-aud,.ms-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.ms-aud article{display:grid;gap:8px;align-content:start;padding:20px;background:var(--hall);border-radius:10px;font-size:14px;color:var(--fg-2)}
+.ms-aud h4,.ms-opt h4{font-size:19px;line-height:1.3;color:var(--light)}
+.ms-aud p,.ms-opt p{margin:0}
+.ms-tag{justify-self:start;font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
+.ms-fact{font-size:13px;color:var(--muted)}
+.ms-voice{padding:12px 14px;background:var(--hall-2);border-radius:6px;font-weight:500;color:var(--light)}
+.ms-ppf{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:none}
+.ms-ppf li{display:grid;gap:6px;align-content:start;padding:18px 20px;background:var(--hall);border-radius:10px;font-size:14px;color:var(--fg-2)}
+.ms-ppf b{font-family:var(--f-display);font-size:22px;font-weight:500;color:var(--light)}
+.ms-echo{color:var(--fg-2)}
+.ms-echo b{color:var(--light)}
+.ms-opt{display:grid;gap:10px;align-content:start;padding:0 0 20px;background:var(--hall);border-radius:10px;overflow:hidden;font-size:14px;color:var(--fg-2)}
+.ms-opt>*:not(img):not(.ms-todo){margin-inline:20px}
+.ms-opt img,.ms-todo{width:100%;max-width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.ms-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall-2) 10px 20px);font-family:var(--f-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ms-opt .ms-tag{margin-top:6px}
+.ms-jp{font-family:var(--f-jp);font-size:15px;letter-spacing:.06em;color:var(--brass)}
+.ms-kw{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.ms-ex b{color:var(--light)}
+.ms-steps{margin:0;padding-left:20px;display:grid;gap:4px}
+.ms-small{font-size:13px;color:var(--muted)}
+.ms-aud-line{font-size:13px;font-weight:700;color:var(--light)}
+.ms-link{font-size:14px;font-weight:500;justify-self:start}
+.ms-rec{display:grid;gap:12px;margin-top:8px;padding:24px;background:var(--sogo-tint);border-radius:10px}
+.ms-rec-h{margin:0;font-family:var(--f-display);font-size:clamp(22px,2.6vw,30px);line-height:1.25;color:var(--light);text-wrap:balance}
+.ms-rec ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ms-rec li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:2px 14px;padding:12px 16px;background:var(--hall-2);border-radius:8px;font-size:14px;color:var(--fg-2)}
+.ms-rec li .ms-tag{grid-row:span 2;align-self:center}
+.ms-rec li b{color:var(--light)}
+.ms-prem,.ms-next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:8px}
+.ms-prem h4,.ms-next h4{font-size:16px;margin-bottom:8px}
+.ms-prem ul,.ms-confirm{list-style:none;margin:0;padding:0;display:grid}
+.ms-prem li,.ms-confirm li{display:grid;gap:2px;padding-block:10px;border-top:1px solid var(--line);font-size:14px;color:var(--fg-2)}
+.ms-prem b,.ms-confirm b{color:var(--light)}
+.ms-confirm{counter-reset:mc}
+.ms-confirm li{counter-increment:mc;grid-template-columns:28px minmax(0,1fr)}
+.ms-confirm li::before{content:counter(mc);grid-row:span 2;font-family:var(--f-mono);font-size:13px;color:var(--sogo)}
+.ms-table-wrap{overflow-x:auto}
+.ms-table{width:100%;border-collapse:collapse;font-size:14px}
+.ms-table caption{text-align:left;font-weight:700;font-size:16px;padding-bottom:8px;color:var(--light)}
+.ms-table th,.ms-table td{padding:10px 12px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+.ms-table th{white-space:nowrap;font-family:var(--f-mono);font-weight:500;font-size:13px;color:var(--light)}
+.ms-table th.tbc{color:var(--warn)}
+.ms-table td:last-child{color:var(--muted);white-space:nowrap}
+@media (max-width:1000px){.ms-heard{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){
+  .ms-stats,.ms-aud,.ms-opts,.ms-ppf,.ms-prem,.ms-next{grid-template-columns:minmax(0,1fr)}
+  .ms-heard{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
 /* ---------- concept deck ---------- */
 #concept{background:var(--sogo-tint)}
 .cq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:32px}
@@ -439,7 +508,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
+      <a href="#master">Master concept</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -469,6 +538,206 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= MASTER CONCEPT ================= -->
+<section id="master">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Master concept · Concept proposal (draft) · 27 Nov 2026</span>
+      <h2><span class="jp">マスターコンセプト</span>Bring the clock back as something people look forward to</h2>
+      <p class="lede">As Sogo Yokohama rebrands, we want to bring the B2F lobby clock back as something customers look forward to. This proposal sets out the concept behind it: who it is for, and what we want them to feel.</p>
+      <p class="ms-for">Prepared by Wild Tame Co., Ltd. for the Media Promotion Dept., Sogo &amp; Seibu.</p>
+    </div>
+
+    <div class="ms-stats">
+      <div><span class="v">22.54M</span><span class="l">store visitors per year (FY2025)</span></div>
+      <div><span class="v">1.99M</span><span class="l">daily passengers at Yokohama Station, the 4th busiest in the world</span></div>
+      <div><span class="v">1985–2008</span><span class="l">the years the karakuri clock was running</span></div>
+    </div>
+    <p class="ms-src">Sources: Sogo &amp; Seibu Corporate Planning Dept. (May 2026); Sogo &amp; Seibu, Yokohama Store Projection Mapping Concept.</p>
+
+    <h3 class="ms-h">What we heard from Sogo &amp; Seibu</h3>
+    <ul class="ms-heard">
+      <li><b>Revival</b><span>Watching the karakuri clock and shopping with mum and the family.</span></li>
+      <li><b>Anticipation</b><span>Catching the karakuri clock before heading home.</span></li>
+      <li><b>Together</b><span>Walking alongside our customers.</span></li>
+      <li><b>Something of real value</b><span>Grounded in the Yokohama store rebranding and the Yokohama concept.</span></li>
+      <li><b>The world</b><span>The dolls-of-the-world clock, and world peace.</span></li>
+    </ul>
+
+    <div class="ms-part">
+      <p class="ms-num">01 · Audience</p>
+      <h3 class="ms-q">Who is it for?</h3>
+      <p class="ms-big">The kids who once looked up at that clock are now parents themselves.</p>
+      <p class="ms-body">The karakuri clock ran from 1985 to 2008. The children who watched it are now around 25 to 45, raising families of their own. Bringing it back is not just nostalgia. It is handing those memories on to the next generation.</p>
+      <div class="ms-aud">
+        <article><span class="ms-tag">Core</span><h4>Local families</h4><p>Parents, children and grandparents.</p><p class="ms-fact">Trade-area population of 1.22M by 2030, still growing to 2050.</p><p class="ms-voice">“The clock is back!” “Now I get to watch it with my kids.”</p></article>
+        <article><span class="ms-tag">Frequency</span><h4>Everyday regulars</h4><p>Commuters and food-floor shoppers.</p><p class="ms-fact">22.54M visitors a year; the food floor draws around 40%.</p><p class="ms-voice">“Let’s catch the clock before we head home.”</p></article>
+        <article><span class="ms-tag">Reach</span><h4>Visitors to the city</h4><p>Minato Mirai visitors and international tourists.</p><p class="ms-fact">82.6M visits a year to the Minato Mirai area.</p><p class="ms-voice">A sight you can only see here, no words needed.</p></article>
+      </div>
+      <p class="ms-note">Building around local families also reaches the other two groups. Source: Sogo &amp; Seibu Corporate Planning Dept. (May 2026).</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">02 · Feeling</p>
+      <h3 class="ms-q">What should people feel?</h3>
+      <ol class="ms-ppf">
+        <li><span class="ms-tag">Past</span><b>Revival</b><span>The clock we watched with mum and the family.</span></li>
+        <li><span class="ms-tag">Present</span><b>Anticipation</b><span>Catching it before heading home; something of real value.</span></li>
+        <li><span class="ms-tag">Future</span><b>Together</b><span>Walking alongside our customers, toward world peace.</span></li>
+      </ol>
+      <p class="ms-echo">Put together, this echoes Sogo &amp; Seibu’s own concept: <b>“Memories become the future”</b>.</p>
+      <p class="ms-big">Not an advert, but part of the city’s daily rhythm.</p>
+      <p class="ms-body">Not something you see once and forget, but something people come back for, every day, every season, every year. We believe that is the role this clock should play.</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">03 · Concept</p>
+      <h3 class="ms-q">Three concept options</h3>
+      <div class="ms-opts">
+        <article class="ms-opt">
+          <img src="img/gen-o1-door-v4.jpg" alt="Option A concept frame: a door of projected light opens over the real clock and a silhouette in a red beret steps out" loading="lazy">
+          <span class="ms-tag">Option A</span>
+          <h4>See you at the clock.</h4>
+          <p class="ms-jp">また、時計の前で。</p>
+          <p class="ms-kw">Ichigo ichie · meeting up · habit</p>
+          <p>Department-store lobby clocks have always been meeting spots. We turn the small everyday pleasures of catching the clock and coming back again into a story.</p>
+          <p class="ms-ex"><b>Story example: Meet me under the clock.</b> Every season brings its own obstacles, but I know I’ll find you.</p>
+          <ol class="ms-steps">
+            <li>On the hour, the clock doors open and a meeting begins.</li>
+            <li>Wind, rain and crowds: the season keeps them apart.</li>
+            <li>The moment they meet, the season turns into a celebration.</li>
+          </ol>
+          <p class="ms-small">Characters are silhouettes, so anyone can see themselves in them.</p>
+          <p class="ms-aud-line">Main audience: Core, Frequency</p>
+          <a class="ms-link" href="#opt-01">See the story and frames</a>
+        </article>
+        <article class="ms-opt">
+          <img src="img/gen-o2-spring.jpg" alt="Option B concept frame: a handwritten letter in the clock folds into a paper plane and flies along the band over spring fields" loading="lazy">
+          <span class="ms-tag">Option B</span>
+          <h4>We’ve walked with this clock. And we always will.</h4>
+          <p class="ms-jp">この時計と、歩いてきた。これからも。</p>
+          <p class="ms-kw">Together · three generations</p>
+          <p>The clock you watched with your mum, now watched with your own kids. It links the years Sogo Yokohama has shared with its customers to the years still to come, and carries the rebranding message.</p>
+          <p class="ms-ex"><b>Expression example: Seasonal letters.</b></p>
+          <ol class="ms-steps">
+            <li>A handwritten letter appears inside the clock.</li>
+            <li>It folds into a paper plane and flies through Japan’s seasons and landscapes.</li>
+            <li>It reaches someone special, and a seasonal greeting fills the wall.</li>
+          </ol>
+          <p class="ms-small">Greeting cards, paper planes, handwriting: nostalgic for every generation.</p>
+          <p class="ms-aud-line">Main audience: Core</p>
+          <a class="ms-link" href="#opt-02">See the story and frames</a>
+        </article>
+        <article class="ms-opt">
+          <span class="ms-todo">Frames to come</span>
+          <span class="ms-tag">Option C</span>
+          <h4>Where the world’s time comes together.</h4>
+          <p class="ms-jp">世界中の時間が、ここで出会う。</p>
+          <p class="ms-kw">Dolls of the world · world peace</p>
+          <p>We bring back the memory of the old doll clock with today’s techniques. An idea made for the gateway to Minato Mirai, where people gather from all over the world.</p>
+          <p class="ms-ex"><b>Expression example: A clock where the world’s dolls gather.</b></p>
+          <ol class="ms-steps">
+            <li>On the hour, dolls from cities around the world gather at the clock.</li>
+            <li>The featured countries and regions change with the seasons.</li>
+            <li>It ends on a peaceful scene that needs no words.</li>
+          </ol>
+          <p class="ms-small">Reaches international visitors with no language barrier.</p>
+          <p class="ms-aud-line">Main audience: Reach</p>
+        </article>
+      </div>
+
+      <div class="ms-rec">
+        <p class="ms-num">Wild Tame’s recommendation (first draft)</p>
+        <p class="ms-rec-h">Option B as the core, with A and C as seasonal chapters.</p>
+        <ul>
+          <li><span class="ms-tag">Core</span><b>B “We’ve walked with this clock. And we always will.”</b><span>Brings three generations of memories and the rebranding into one message.</span></li>
+          <li><span class="ms-tag">Daily</span><b>A “See you at the clock.”</b><span>Builds the hourly habit of catching the clock on the way home.</span></li>
+          <li><span class="ms-tag">Events</span><b>C “Where the world’s time comes together.”</b><span>For peak inbound seasons and special occasions.</span></li>
+        </ul>
+      </div>
+
+      <div class="ms-prem">
+        <div>
+          <h4>Premises</h4>
+          <ul>
+            <li><b>Every hour, about 3 minutes.</b><span>It has to land instantly, even for passers-by.</span></li>
+            <li><b>The clock is the star.</b><span>The surrounding marble is dark, so colours sink.</span></li>
+            <li><b>Night test on site.</b><span>Check colour and contrast before deciding.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Creative directions (candidates)</h4>
+          <ul>
+            <li><b>Tactile.</b><span>Paper, marbles, Sogo’s wrapping paper: a nostalgic, lo-fi feel. See Direction A.</span></li>
+            <li><b>Shadow play.</b><span>Shadows build mystery, revealed inside the clock. See Direction C.</span></li>
+            <li><b>Weird and wonderful.</b><span>Unexpected images that spark curiosity and repeat visits. See Direction B.</span></li>
+          </ul>
+          <a class="ms-link" href="#directions">See the directions</a>
+        </div>
+      </div>
+      <p class="ms-note">Production methods, use of AI and budget will follow once the concept is agreed.</p>
+    </div>
+
+    <div class="ms-part">
+      <p class="ms-num">04 · Process</p>
+      <h3 class="ms-q">Next steps</h3>
+      <div class="ms-next">
+        <div class="ms-table-wrap">
+          <table class="ms-table">
+            <caption>Draft schedule</caption>
+            <tbody>
+              <tr><th>27 Nov</th><td>Concept proposal submitted (this document)</td><td>Wild Tame</td></tr>
+              <tr><th>Early Dec</th><td>Feedback and direction agreed</td><td>MP Dept.</td></tr>
+              <tr><th class="tbc">TBC</th><td>Night test on site (colour and contrast)</td><td>Store / Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Storyboards and style frames</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Production</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Submission to the MP Dept. for review</td><td>MP Dept.</td></tr>
+              <tr><th class="tbc">TBC</th><td>Delivery and installation at the store</td><td>Store / Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Launch</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>Points to confirm</h4>
+          <ol class="ms-confirm">
+            <li><b>Start season.</b><span>Which season Wild Tame’s work begins with.</span></li>
+            <li><b>Submission and review.</b><span>Submission dates to the MP Dept. and how long review takes.</span></li>
+            <li><b>Delivery.</b><span>Delivery date to the store and how files are loaded for playback.</span></li>
+            <li><b>Sound.</b><span>Whether chimes or music can be used.</span></li>
+            <li><b>Yokohama concept.</b><span>Sharing the store’s rebranding concept document.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="cd-h">The proposal, all 20 pages</h3>
+    <p class="deckall-hint">Scroll sideways through the pages. Click a page to read it full size.</p>
+    <ol class="deckall">
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="0" aria-label="Enlarge proposal page 1"><img src="img/master-01-t.jpg" alt="Proposal page 1: Cover" loading="lazy"></button><span><b>01</b> Cover</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="1" aria-label="Enlarge proposal page 2"><img src="img/master-02-t.jpg" alt="Proposal page 2: Introduction" loading="lazy"></button><span><b>02</b> Introduction</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="2" aria-label="Enlarge proposal page 3"><img src="img/master-03-t.jpg" alt="Proposal page 3: What we heard from Sogo & Seibu" loading="lazy"></button><span><b>03</b> What we heard from Sogo & Seibu</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="3" aria-label="Enlarge proposal page 4"><img src="img/master-04-t.jpg" alt="Proposal page 4: 01 · Who is it for?" loading="lazy"></button><span><b>04</b> 01 · Who is it for?</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="4" aria-label="Enlarge proposal page 5"><img src="img/master-05-t.jpg" alt="Proposal page 5: The kids who once looked up at that clock are now parents" loading="lazy"></button><span><b>05</b> The kids who once looked up at that clock are now parents</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="5" aria-label="Enlarge proposal page 6"><img src="img/master-06-t.jpg" alt="Proposal page 6: Three audiences" loading="lazy"></button><span><b>06</b> Three audiences</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="6" aria-label="Enlarge proposal page 7"><img src="img/master-07-t.jpg" alt="Proposal page 7: 02 · What should people feel?" loading="lazy"></button><span><b>07</b> 02 · What should people feel?</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="7" aria-label="Enlarge proposal page 8"><img src="img/master-08-t.jpg" alt="Proposal page 8: Connecting past, present and future" loading="lazy"></button><span><b>08</b> Connecting past, present and future</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="8" aria-label="Enlarge proposal page 9"><img src="img/master-09-t.jpg" alt="Proposal page 9: Not an advert, but part of the city’s daily rhythm" loading="lazy"></button><span><b>09</b> Not an advert, but part of the city’s daily rhythm</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="9" aria-label="Enlarge proposal page 10"><img src="img/master-10-t.jpg" alt="Proposal page 10: 03 · Concept options" loading="lazy"></button><span><b>10</b> 03 · Concept options</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="10" aria-label="Enlarge proposal page 11"><img src="img/master-11-t.jpg" alt="Proposal page 11: Three concept options" loading="lazy"></button><span><b>11</b> Three concept options</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="11" aria-label="Enlarge proposal page 12"><img src="img/master-12-t.jpg" alt="Proposal page 12: Option A · See you at the clock." loading="lazy"></button><span><b>12</b> Option A · See you at the clock.</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="12" aria-label="Enlarge proposal page 13"><img src="img/master-13-t.jpg" alt="Proposal page 13: Option B · We’ve walked with this clock." loading="lazy"></button><span><b>13</b> Option B · We’ve walked with this clock.</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="13" aria-label="Enlarge proposal page 14"><img src="img/master-14-t.jpg" alt="Proposal page 14: Option C · Where the world’s time comes together." loading="lazy"></button><span><b>14</b> Option C · Where the world’s time comes together.</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="14" aria-label="Enlarge proposal page 15"><img src="img/master-15-t.jpg" alt="Proposal page 15: Wild Tame’s recommendation" loading="lazy"></button><span><b>15</b> Wild Tame’s recommendation</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="15" aria-label="Enlarge proposal page 16"><img src="img/master-16-t.jpg" alt="Proposal page 16: Premises and creative directions" loading="lazy"></button><span><b>16</b> Premises and creative directions</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="16" aria-label="Enlarge proposal page 17"><img src="img/master-17-t.jpg" alt="Proposal page 17: 04 · Next steps" loading="lazy"></button><span><b>17</b> 04 · Next steps</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="17" aria-label="Enlarge proposal page 18"><img src="img/master-18-t.jpg" alt="Proposal page 18: Draft schedule" loading="lazy"></button><span><b>18</b> Draft schedule</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="18" aria-label="Enlarge proposal page 19"><img src="img/master-19-t.jpg" alt="Proposal page 19: Points to confirm" loading="lazy"></button><span><b>19</b> Points to confirm</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="19" aria-label="Enlarge proposal page 20"><img src="img/master-20-t.jpg" alt="Proposal page 20: Thank you" loading="lazy"></button><span><b>20</b> Thank you</span></li>
+    </ol>
+    <p class="cd-src">Source: SAS_Yokohama_Clock_PM_Concept_Proposal_EN_draft_20261127 (Wild Tame, 27 November 2026 draft).</p>
+  </div>
+</section>
 
 <!-- ================= CONCEPT FRAMES ================= -->
 <section id="frames">
@@ -677,7 +946,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <div class="sec-head">
       <span class="eyebrow">Two story options</span>
       <h2><span class="jp">ストーリー案</span>Two stories for the clock</h2>
-      <p class="lede">Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below.</p>
+      <p class="lede">Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below. In the master concept, Option 01 is the story example for Option A and Option 02 is the expression example for Option B.</p>
     </div>
 
     <article class="opt" id="opt-01">
@@ -758,7 +1027,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 <section id="concept">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">From the concept deck · Nov 2026 draft</span>
+      <span class="eyebrow">Earlier Japanese draft · superseded by the master concept</span>
       <h2><span class="jp">コンセプト案</span>Concept first</h2>
       <p class="lede">What is missing is a concept, not a technique. Before we choose the visuals, we decide the story this clock tells. Each of the two story options answers three questions.</p>
     </div>
@@ -1557,7 +1826,8 @@ setDir(dir);
   const dlg=document.getElementById('lightbox'); if(!dlg) return;
   const img=document.getElementById('lbImg'), cap=document.getElementById('lbCap'), cnt=document.getElementById('lbCount');
   const prev=document.getElementById('lbPrev'), next=document.getElementById('lbNext');
-  const DECK=[
+  const DECKS={
+    jp:[
     {src:'img/deck-01.png',cap:'Concept deck, page 1 · Cover'},
     {src:'img/deck-02.png',cap:'Concept deck, page 2 · Starting point: 思い出は、未来になる'},
     {src:'img/deck-03.png',cap:'Concept deck, page 3 · Site and conditions'},
@@ -1572,7 +1842,30 @@ setDir(dir);
     {src:'img/deck-12.png',cap:'Concept deck, page 12 · Option 02: why it works'},
     {src:'img/deck-13.png',cap:'Concept deck, page 13 · Reference: three other directions'},
     {src:'img/deck-14.png',cap:'Concept deck, page 14 · Next steps'}
-  ];
+    ],
+    master:[
+      {src:'img/master-01.png',cap:'Concept proposal, page 1 · Cover'},
+      {src:'img/master-02.png',cap:'Concept proposal, page 2 · Introduction'},
+      {src:'img/master-03.png',cap:'Concept proposal, page 3 · What we heard from Sogo & Seibu'},
+      {src:'img/master-04.png',cap:'Concept proposal, page 4 · 01 · Who is it for?'},
+      {src:'img/master-05.png',cap:'Concept proposal, page 5 · The kids who once looked up at that clock are now parents'},
+      {src:'img/master-06.png',cap:'Concept proposal, page 6 · Three audiences'},
+      {src:'img/master-07.png',cap:'Concept proposal, page 7 · 02 · What should people feel?'},
+      {src:'img/master-08.png',cap:'Concept proposal, page 8 · Connecting past, present and future'},
+      {src:'img/master-09.png',cap:'Concept proposal, page 9 · Not an advert, but part of the city’s daily rhythm'},
+      {src:'img/master-10.png',cap:'Concept proposal, page 10 · 03 · Concept options'},
+      {src:'img/master-11.png',cap:'Concept proposal, page 11 · Three concept options'},
+      {src:'img/master-12.png',cap:'Concept proposal, page 12 · Option A · See you at the clock.'},
+      {src:'img/master-13.png',cap:'Concept proposal, page 13 · Option B · We’ve walked with this clock.'},
+      {src:'img/master-14.png',cap:'Concept proposal, page 14 · Option C · Where the world’s time comes together.'},
+      {src:'img/master-15.png',cap:'Concept proposal, page 15 · Wild Tame’s recommendation'},
+      {src:'img/master-16.png',cap:'Concept proposal, page 16 · Premises and creative directions'},
+      {src:'img/master-17.png',cap:'Concept proposal, page 17 · 04 · Next steps'},
+      {src:'img/master-18.png',cap:'Concept proposal, page 18 · Draft schedule'},
+      {src:'img/master-19.png',cap:'Concept proposal, page 19 · Points to confirm'},
+      {src:'img/master-20.png',cap:'Concept proposal, page 20 · Thank you'}
+    ]
+  };
   const SKIP='button,a,.compare,#photo,.sim,dialog';
   let list=[], i=0;
   function capOf(el){
@@ -1589,7 +1882,7 @@ setDir(dir);
   }
   function open(l,n){ list=l; show(n); if(typeof dlg.showModal==='function'){ if(!dlg.open) dlg.showModal(); } else dlg.setAttribute('open',''); }
   function close(){ if(typeof dlg.close==='function') dlg.close(); else dlg.removeAttribute('open'); }
-  document.querySelectorAll('.deckpeek-btn').forEach(b=>b.addEventListener('click',()=>open(DECK.map(d=>({src:d.src,alt:d.cap,cap:d.cap})),+b.dataset.deck||0)));
+  document.querySelectorAll('.deckpeek-btn').forEach(b=>b.addEventListener('click',()=>{ const L=DECKS[b.dataset.set||'jp']||DECKS.jp; open(L.map(d=>({src:d.src,alt:d.cap,cap:d.cap})),+b.dataset.deck||0); }));
   document.addEventListener('click',e=>{
     const t=e.target;
     if(!(t instanceof HTMLImageElement)||t.closest(SKIP)) return;
