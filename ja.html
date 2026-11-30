@@ -338,7 +338,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 /* ---------- growing up ---------- */
 .gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
 .gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
-.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;align-self:end}
+.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:8px;display:block;align-self:end}
 .gu-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .gu-stage:nth-child(1) .gu-todo,.gu-stage:nth-child(1) img{aspect-ratio:1/1}
 .gu-stage:nth-child(2) .gu-todo,.gu-stage:nth-child(2) img{aspect-ratio:5/6}
@@ -524,7 +524,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#master">マスターコンセプト</a><a href="#growing-up">時計と育つ</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
+      <a href="#growing-up">時計と育つ</a><a href="#master">マスターコンセプト</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
@@ -554,6 +554,55 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= GROWING UP WITH THE CLOCK ================= -->
+<section id="growing-up">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">「誰に届けるか」を、ひとりの人生で</span>
+      <h2><span class="jp">Growing up with the clock</span>時計と、大きくなる</h2>
+      <p class="lede">この時計を届けたいのは、横浜でこの時計とともに育った人たち。そして、思い出はいつも季節と結びついています。冬に母と分けた焼き芋、浴衣で過ごした夏の夕方、わが子と分け合う同じ焼き芋。1983年生まれのひとりを追いかけます。人物は架空ですが、年代は実際のものです。</p>
+    </div>
+    <ol class="gu">
+        <li class="gu-stage">
+          <img src="img/gu-1988.jpg" alt="セピア調の水彩：冬の夕方、ニット帽の女の子が母と湯気の立つ焼き芋を分け合い、時計を見上げる" loading="lazy">
+          <span class="gu-year mono">1988</span>
+          <span class="gu-age">5歳 · 冬</span>
+          <b class="gu-t">見上げる</b>
+          <span class="gu-d">冬の夕方。母と手をつなぎ、屋台の焼き芋を分け合いながら、正時に時計が動き出すのを待つ。</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-1998.jpg" alt="夏の色の水彩：4時の時計の下に浴衣姿の友だちが集まり、端で女の子と男の子がはにかみながら話す" loading="lazy">
+          <span class="gu-year mono">1998</span>
+          <span class="gu-age">15歳 · 夏</span>
+          <b class="gu-t">出会った場所</b>
+          <span class="gu-d">「4時に、時計の下で」。夏の花火大会の前、浴衣姿の友だちと待ち合わせ。のちに結婚する彼と、はじめて言葉を交わしたのもここ。</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2008.jpg" alt="落ち着いた秋の色の水彩：トレンチコートの女性が、コーヒーを2つ持った男性と止まった時計の下で会う" loading="lazy">
+          <span class="gu-year mono">2008</span>
+          <span class="gu-age">25歳 · 秋</span>
+          <b class="gu-t">時計が止まる</b>
+          <span class="gu-d">秋。毎日ロビーを通って通勤する日々。あの花火の日の彼と付き合い、いまも時計の下で待ち合わせる。その年、時計は静かに止まる。</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2026.jpg" alt="鮮やかな水彩、12月：光を映した時計の下、母と息子が焼き芋を分け合い、男の子が上を指さす。後ろで父が微笑む" loading="lazy">
+          <span class="gu-year mono">2026</span>
+          <span class="gu-age">43歳 · 冬</span>
+          <b class="gu-t">わが子と、もう一度</b>
+          <span class="gu-d">12月、時計が光となってふたたび動き出す。息子と焼き芋を分け合いながら、かつての自分のように見上げる姿を見守る。</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2050.jpg" alt="光あふれる青・金・桜色の水彩：銀髪の祖母と幼い孫娘が、舞う桜の花びらの中で光る時計を見上げる" loading="lazy">
+          <span class="gu-year mono">2050</span>
+          <span class="gu-age">67歳 · 春</span>
+          <b class="gu-t">次の世代へ</b>
+          <span class="gu-d">桜の季節。孫娘を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>
+        </li>
+    </ol>
+    <p class="gu-line">あの時計を見上げていた子どもたちが、いま、親になっている。そしていつか、孫を連れてくる。</p>
+  </div>
+</section>
 
 <!-- ================= MASTER CONCEPT ================= -->
 <section id="master">
@@ -752,55 +801,6 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
         <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="19" aria-label="20ページを拡大"><img src="img/master-ja-20-t.jpg" alt="提案書 20ページ：Thank you" loading="lazy"></button><span><b>20</b> Thank you</span></li>
     </ol>
     <p class="cd-src">出典：SAS_横浜店時計PM_コンセプト提案_draft_20261127（Wild Tame、2026年11月27日 ドラフト）</p>
-  </div>
-</section>
-
-<!-- ================= GROWING UP WITH THE CLOCK ================= -->
-<section id="growing-up">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">「誰に届けるか」を、ひとりの人生で</span>
-      <h2><span class="jp">Growing up with the clock</span>時計と、大きくなる</h2>
-      <p class="lede">この時計を届けたいのは、横浜でこの時計とともに育った人たちです。1983年生まれのひとりを追いかけて、時計を見上げた5歳から、次の世代へ手渡す祖父母になるまでをたどります。人物は架空ですが、年代は実際のものです。</p>
-    </div>
-    <ol class="gu">
-        <li class="gu-stage">
-          <span class="gu-todo">フレーム制作予定</span>
-          <span class="gu-year mono">1988</span>
-          <span class="gu-age">5歳</span>
-          <b class="gu-t">見上げる</b>
-          <span class="gu-d">地下2階のロビーで母と手をつなぎ、正時に時計が動き出すのを待つ。はじめての百貨店の思い出。</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">フレーム制作予定</span>
-          <span class="gu-year mono">1998</span>
-          <span class="gu-age">15歳</span>
-          <b class="gu-t">待ち合わせ</b>
-          <span class="gu-d">「4時に、時計の下で」。放課後、友だちと待ち合わせて横浜の街へ。</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">フレーム制作予定</span>
-          <span class="gu-year mono">2008</span>
-          <span class="gu-age">25歳</span>
-          <b class="gu-t">時計が止まる</b>
-          <span class="gu-d">毎日ロビーを通って通勤。2008年、からくり時計が止まり、待ち合わせ場所はただの時計に戻る。</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">フレーム制作予定</span>
-          <span class="gu-year mono">2026</span>
-          <span class="gu-age">43歳</span>
-          <b class="gu-t">わが子と、もう一度</b>
-          <span class="gu-d">時計が光となって、ふたたび動き出す。今度は、自分の子どもがかつての自分のように見上げる。</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">フレーム制作予定</span>
-          <span class="gu-year mono">2050</span>
-          <span class="gu-age">67歳</span>
-          <b class="gu-t">次の世代へ</b>
-          <span class="gu-d">孫を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>
-        </li>
-    </ol>
-    <p class="gu-line">あの時計を見上げていた子どもたちが、いま、親になっている。そしていつか、孫を連れてくる。</p>
   </div>
 </section>
 

@@ -331,7 +331,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 /* ---------- growing up ---------- */
 .gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
 .gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
-.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px;display:block;align-self:end}
+.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:8px;display:block;align-self:end}
 .gu-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .gu-stage:nth-child(1) .gu-todo,.gu-stage:nth-child(1) img{aspect-ratio:1/1}
 .gu-stage:nth-child(2) .gu-todo,.gu-stage:nth-child(2) img{aspect-ratio:5/6}
@@ -515,7 +515,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#master">Master concept</a><a href="#growing-up">Growing up</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
+      <a href="#growing-up">Growing up</a><a href="#master">Master concept</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -545,6 +545,55 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= GROWING UP WITH THE CLOCK ================= -->
+<section id="growing-up">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Who it is for, as one life</span>
+      <h2><span class="jp">時計と、大きくなる</span>Growing up with the clock</h2>
+      <p class="lede">The people this is for grew up around Yokohama with this clock, and every memory belongs to a season: a winter yakiimo with mum, a summer evening in yukata, the same yakiimo shared with their own child. Follow one of them, born in 1983. The life is illustrative; the years are real.</p>
+    </div>
+    <ol class="gu">
+        <li class="gu-stage">
+          <img src="img/gu-1988.jpg" alt="Watercolour in faded sepia: a winter evening, a small girl in a knitted hat shares a steaming yakiimo with her mother and looks up at the clock" loading="lazy">
+          <span class="gu-year mono">1988</span>
+          <span class="gu-age">Age 5 · Winter</span>
+          <b class="gu-t">Looking up</b>
+          <span class="gu-d">A winter evening. Holding mum’s hand and sharing a hot yakiimo from the street cart, waiting for the clock to come alive on the hour.</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-1998.jpg" alt="Watercolour in warm summer colours: teenage friends in yukata gather under the clock at four, a girl and a boy talking shyly at the edge" loading="lazy">
+          <span class="gu-year mono">1998</span>
+          <span class="gu-age">Age 15 · Summer</span>
+          <b class="gu-t">Where we met</b>
+          <span class="gu-d">“Under the clock at four.” Friends in yukata meet before the summer fireworks, and she first talks to the boy she will one day marry.</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2008.jpg" alt="Watercolour in muted autumn colours: a young woman in a trench coat meets a young man holding two coffees under the silent clock" loading="lazy">
+          <span class="gu-year mono">2008</span>
+          <span class="gu-age">Age 25 · Autumn</span>
+          <b class="gu-t">The clock stops</b>
+          <span class="gu-d">Autumn, commuting through the lobby. Now dating the boy from the fireworks, they still meet under the clock. That year it goes quiet.</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2026.jpg" alt="Watercolour in full colour, December: the clock glows with projected light while a mother and her son share a yakiimo and the boy points up, his father smiling behind" loading="lazy">
+          <span class="gu-year mono">2026</span>
+          <span class="gu-age">Age 43 · Winter</span>
+          <b class="gu-t">Back, with my kids</b>
+          <span class="gu-d">December, and the clock runs again as light. Sharing a yakiimo with their son, they watch him look up the way they once did.</span>
+        </li>
+        <li class="gu-stage">
+          <img src="img/gu-2050.jpg" alt="Watercolour in luminous blue, gold and blossom pink: a silver-haired grandmother and her small granddaughter look up at the glowing clock among drifting cherry petals" loading="lazy">
+          <span class="gu-year mono">2050</span>
+          <span class="gu-age">Age 67 · Spring</span>
+          <b class="gu-t">Passing it on</b>
+          <span class="gu-d">Cherry blossom season. Bringing a granddaughter to catch the clock on the hour: three generations who share one meeting spot.</span>
+        </li>
+    </ol>
+    <p class="gu-line">The kids who once looked up at that clock are now parents themselves, and one day they will bring their grandchildren.</p>
+  </div>
+</section>
 
 <!-- ================= MASTER CONCEPT ================= -->
 <section id="master">
@@ -743,55 +792,6 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
         <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="19" aria-label="Enlarge proposal page 20"><img src="img/master-20-t.jpg" alt="Proposal page 20: Thank you" loading="lazy"></button><span><b>20</b> Thank you</span></li>
     </ol>
     <p class="cd-src">Source: SAS_Yokohama_Clock_PM_Concept_Proposal_EN_draft_20261127 (Wild Tame, 27 November 2026 draft).</p>
-  </div>
-</section>
-
-<!-- ================= GROWING UP WITH THE CLOCK ================= -->
-<section id="growing-up">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Who it is for, as one life</span>
-      <h2><span class="jp">時計と、大きくなる</span>Growing up with the clock</h2>
-      <p class="lede">The people this is for grew up around Yokohama with this clock. Follow one of them, born in 1983, from a five-year-old looking up to a grandparent passing it on. The life is illustrative; the years are real.</p>
-    </div>
-    <ol class="gu">
-        <li class="gu-stage">
-          <span class="gu-todo">Frame to come</span>
-          <span class="gu-year mono">1988</span>
-          <span class="gu-age">Age 5</span>
-          <b class="gu-t">Looking up</b>
-          <span class="gu-d">Holding mum’s hand in the B2 lobby, waiting for the clock to come alive on the hour. The first department-store memory.</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">Frame to come</span>
-          <span class="gu-year mono">1998</span>
-          <span class="gu-age">Age 15</span>
-          <b class="gu-t">Meeting point</b>
-          <span class="gu-d">“Under the clock at four.” Meeting friends after school before heading out into Yokohama.</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">Frame to come</span>
-          <span class="gu-year mono">2008</span>
-          <span class="gu-age">Age 25</span>
-          <b class="gu-t">The clock stops</b>
-          <span class="gu-d">Commuting through the lobby every day. In 2008 the karakuri clock goes quiet, and the meeting spot is just a clock again.</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">Frame to come</span>
-          <span class="gu-year mono">2026</span>
-          <span class="gu-age">Age 43</span>
-          <b class="gu-t">Back, with my kids</b>
-          <span class="gu-d">The clock runs again, now as light. This time it is their own children looking up, the way they once did.</span>
-        </li>
-        <li class="gu-stage">
-          <span class="gu-todo">Frame to come</span>
-          <span class="gu-year mono">2050</span>
-          <span class="gu-age">Age 67</span>
-          <b class="gu-t">Passing it on</b>
-          <span class="gu-d">Bringing a grandchild to catch the clock on the hour. Three generations who share the same meeting spot.</span>
-        </li>
-    </ol>
-    <p class="gu-line">The kids who once looked up at that clock are now parents themselves, and one day they will bring their grandchildren.</p>
   </div>
 </section>
 
