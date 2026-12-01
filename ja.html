@@ -409,7 +409,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .tri-card>.ms-todo{margin-inline:0}
 .ms-prem.one{grid-template-columns:minmax(0,1fr);max-width:640px}
 #future{background:var(--light);border-top:0}
-.pr-future{display:grid;gap:14px;justify-items:start}
+.pr-future{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.pr-future-t{display:grid;gap:14px;justify-items:start}
+.pr-future-fig{margin:0;display:grid;gap:6px}
+.pr-future-fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-future-fig figcaption{font-size:12px;color:var(--line)}
+.pr-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pr-pair figure{margin:0;display:grid;gap:6px}
+.pr-pair img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-pair figcaption{font-size:12px;color:var(--muted)}
 .pr-future .eyebrow{color:var(--note)}
 .pr-future-jp{font-family:var(--f-jp);font-size:clamp(30px,5vw,58px);line-height:1.35;letter-spacing:.06em;color:var(--hall-2)}
 .pr-future-en{font-family:var(--f-display);font-size:clamp(20px,2.4vw,28px);color:var(--hall-2)}
@@ -424,6 +432,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 #draft-options{background:var(--hall-2)}
 @media (max-width:860px){
   .pr-split{grid-template-columns:minmax(0,1fr)}
+  .pr-future,.pr-pair{grid-template-columns:minmax(0,1fr)}
   .ms-heard.four,.tri.two{grid-template-columns:minmax(0,1fr)}
 }
 @media (min-width:861px) and (max-width:1000px){.ms-heard.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -703,6 +712,10 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <div class="stack">
       <p class="ms-big">あの時計を見上げていた子どもたちが、いま、親になっている。</p>
       <p class="ms-body">からくり時計が動いていた1985〜2008年。当時の子どもは、いま25〜45歳前後の子育て世代です。「復活」は懐かしさだけでなく、思い出を次の世代へ手渡すこと。</p>
+      <div class="pr-pair">
+        <figure><img src="img/gu-p-1988.jpg" alt="投影フレーム、1988年：セピア色の光の中、本物の時計のまわりに雪が舞い、小さなからくりの扉が開く。帯では光で描かれた女の子と母が屋台の焼き芋を分け合い、湯気が時計へと流れていく" loading="lazy"><figcaption>1988年 · 母と見上げた時計</figcaption></figure>
+        <figure><img src="img/gu-p-2026.jpg" alt="投影フレーム、2026年：本物の時計の横で光る扉が開き、帯では光で描かれた家族が焼き芋を分け合い、男の子が上を指さす。下では実際の家族が見上げている" loading="lazy"><figcaption>2026年 · 今度はわが子と</figcaption></figure>
+      </div>
       <div class="ms-aud">
         <article><span class="ms-tag">中心</span><h4>地元のご家族</h4><p>親・子・祖父母の三世代</p><p class="ms-fact">商圏人口122万人（2030年推計）。2050年まで増加見込み</p><p class="ms-voice">「あの時計が帰ってきた」「今度は自分の子と見る」</p></article>
         <article><span class="ms-tag">頻度</span><h4>毎日通る人</h4><p>通勤・食品フロアのお客さま</p><p class="ms-fact">年間2,254万人が来店。食品フロアが集客の約40%</p><p class="ms-voice">「今日も、見てから帰ろう」</p></article>
@@ -743,7 +756,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     </div>
     <div class="tri two">
       <a class="tri-card" href="#growing-up">
-        <div class="ms-todo">投影フレーム · 制作予定</div>
+        <img src="img/gu-p-2026.jpg" alt="" loading="lazy">
         <span class="tri-n mono">メインアイデア · 案B</span>
         <b class="tri-q">「この時計と、歩いてきた。これからも。」</b>
         <span class="tri-d">時計と歩んできた人たちの、3世代を通した移り変わり。リニューアル・本店化とも重なります。</span>
@@ -774,7 +787,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <ol class="gu2">
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">1988</span><span class="gu-age">5歳 · 冬</span></div>
-        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <figure class="gu2-fig"><img src="img/gu-p-1988.jpg" alt="投影フレーム、1988年：セピア色の光の中、本物の時計のまわりに雪が舞い、小さなからくりの扉が開く。帯では光で描かれた女の子と母が屋台の焼き芋を分け合い、湯気が時計へと流れていく" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">見上げる</b>
           <span class="gu-d">冬の夕方。母と手をつなぎ、屋台の焼き芋を分け合いながら、正時に時計が動き出すのを待つ。</span>
@@ -783,7 +796,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">1998</span><span class="gu-age">15歳 · 夏</span></div>
-        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <figure class="gu2-fig"><img src="img/gu-p-1998.jpg" alt="投影フレーム、1998年：時計の壁と帯が夏の夜の青に染まり、花火が咲く。帯には浴衣姿の友だちが並び、端で女の子と男の子が線香花火を分け合う" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">出会った場所</b>
           <span class="gu-d">「4時に、時計の下で」。夏の花火大会の前、浴衣姿の友だちと待ち合わせ。のちに結婚する彼と、はじめて言葉を交わしたのもここ。</span>
@@ -792,7 +805,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2008</span><span class="gu-age">25歳 · 秋</span></div>
-        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2008.jpg" alt="投影フレーム、2008年：クリーム色のからくりの扉が時計を囲み、その下で女性とコーヒーを2つ持った男性が待ち合わせる。帯には秋の落ち葉が舞う" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">時計が止まる</b>
           <span class="gu-d">秋。毎日ロビーを通って通勤する日々。あの花火の日の彼と付き合い、いまも時計の下で待ち合わせる。その年、時計は静かに止まる。</span>
@@ -801,7 +814,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2026</span><span class="gu-age">43歳 · 冬</span></div>
-        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2026.jpg" alt="投影フレーム、2026年：本物の時計の横で光る扉が開き、帯では光で描かれた家族が焼き芋を分け合い、男の子が上を指さす。下では実際の家族が見上げている" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">わが子と、もう一度</b>
           <span class="gu-d">12月、時計が光となってふたたび動き出す。息子と焼き芋を分け合いながら、かつての自分のように見上げる姿を見守る。</span>
@@ -810,7 +823,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2050</span><span class="gu-age">67歳 · 春</span></div>
-        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2050.jpg" alt="投影フレーム、2050年：桜の光の輪が本物の時計を縁どり、帯では祖母が孫娘の手を引く。その後ろに、母と女の子、浴衣のふたりの思い出がうっすらと浮かぶ" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">次の世代へ</b>
           <span class="gu-d">桜の季節。孫娘を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>
@@ -885,10 +898,13 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 <section id="future">
   <div class="wrap">
     <div class="pr-future">
-      <span class="eyebrow">マスターのメモ · 物語の行き先</span>
-      <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
-      <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
-      <p class="pr-future-d">横浜の歴史が過去、3世代が現在。そして時計は、そのどちらも未来へとつないでいきます。</p>
+      <div class="pr-future-t">
+        <span class="eyebrow">マスターのメモ · 物語の行き先</span>
+        <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
+        <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
+        <p class="pr-future-d">横浜の歴史が過去、3世代が現在。そして時計は、そのどちらも未来へとつないでいきます。</p>
+      </div>
+      <figure class="pr-future-fig"><img src="img/gu-p-2050.jpg" alt="投影フレーム、2050年：桜の光の輪が本物の時計を縁どり、帯では祖母が孫娘の手を引く。その後ろに、母と女の子、浴衣のふたりの思い出がうっすらと浮かぶ" loading="lazy"><figcaption>2050年 · 次の世代へ</figcaption></figure>
     </div>
   </div>
 </section>

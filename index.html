@@ -409,7 +409,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .tri-card>.ms-todo{margin-inline:0}
 .ms-prem.one{grid-template-columns:minmax(0,1fr);max-width:640px}
 #future{background:var(--light);border-top:0}
-.pr-future{display:grid;gap:14px;justify-items:start}
+.pr-future{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:center}
+.pr-future-t{display:grid;gap:14px;justify-items:start}
+.pr-future-fig{margin:0;display:grid;gap:6px}
+.pr-future-fig img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-future-fig figcaption{font-size:12px;color:var(--line)}
+.pr-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.pr-pair figure{margin:0;display:grid;gap:6px}
+.pr-pair img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-pair figcaption{font-size:12px;color:var(--muted)}
 .pr-future .eyebrow{color:var(--note)}
 .pr-future-jp{font-family:var(--f-jp);font-size:clamp(30px,5vw,58px);line-height:1.35;letter-spacing:.06em;color:var(--hall-2)}
 .pr-future-en{font-family:var(--f-display);font-size:clamp(20px,2.4vw,28px);color:var(--hall-2)}
@@ -424,6 +432,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 #draft-options{background:var(--hall-2)}
 @media (max-width:860px){
   .pr-split{grid-template-columns:minmax(0,1fr)}
+  .pr-future,.pr-pair{grid-template-columns:minmax(0,1fr)}
   .ms-heard.four,.tri.two{grid-template-columns:minmax(0,1fr)}
 }
 @media (min-width:861px) and (max-width:1000px){.ms-heard.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -703,6 +712,10 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <div class="stack">
       <p class="ms-big">The kids who once looked up at that clock are now parents themselves.</p>
       <p class="ms-body">The karakuri clock ran from 1985 to 2008. The children who watched it are now around 25 to 45, raising families of their own. Bringing it back is not just nostalgia. It is handing those memories on to the next generation.</p>
+      <div class="pr-pair">
+        <figure><img src="img/gu-p-1988.jpg" alt="Projection frame, 1988: in sepia light, snow falls around the real clock as little karakuri doors open, and along the band a girl and her mother drawn in light share a yakiimo from a street cart, its steam drifting toward the clock" loading="lazy"><figcaption>1988 · looking up with mum</figcaption></figure>
+        <figure><img src="img/gu-p-2026.jpg" alt="Projection frame, 2026: glowing doors swing open beside the real clock, and along the band a family drawn in light shares a yakiimo while the boy points up; real families below look up" loading="lazy"><figcaption>2026 · now watching with their own child</figcaption></figure>
+      </div>
       <div class="ms-aud">
         <article><span class="ms-tag">Core</span><h4>Local families</h4><p>Parents, children and grandparents.</p><p class="ms-fact">Trade-area population of 1.22M by 2030, still growing to 2050.</p><p class="ms-voice">“The clock is back!” “Now I get to watch it with my kids.”</p></article>
         <article><span class="ms-tag">Frequency</span><h4>Everyday regulars</h4><p>Commuters and food-floor shoppers.</p><p class="ms-fact">22.54M visitors a year; the food floor draws around 40%.</p><p class="ms-voice">“Let’s catch the clock before we head home.”</p></article>
@@ -743,7 +756,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     </div>
     <div class="tri two">
       <a class="tri-card" href="#growing-up">
-        <div class="ms-todo">Projection frame · to come</div>
+        <img src="img/gu-p-2026.jpg" alt="" loading="lazy">
         <span class="tri-n mono">Main idea · Option B</span>
         <b class="tri-q">“We’ve walked with this clock. And we always will.”</b>
         <span class="tri-d">How life changes across three generations of people who have walked with the clock. Ties in with the renewal and the new flagship status.</span>
@@ -774,7 +787,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
     <ol class="gu2">
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">1988</span><span class="gu-age">Age 5 · Winter</span></div>
-        <div class="gu2-todo">Projection frame · to come</div>
+        <figure class="gu2-fig"><img src="img/gu-p-1988.jpg" alt="Projection frame, 1988: in sepia light, snow falls around the real clock as little karakuri doors open, and along the band a girl and her mother drawn in light share a yakiimo from a street cart, its steam drifting toward the clock" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">Looking up</b>
           <span class="gu-d">A winter evening. Holding mum’s hand and sharing a hot yakiimo from the street cart, waiting for the clock to come alive on the hour.</span>
@@ -783,7 +796,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">1998</span><span class="gu-age">Age 15 · Summer</span></div>
-        <div class="gu2-todo">Projection frame · to come</div>
+        <figure class="gu2-fig"><img src="img/gu-p-1998.jpg" alt="Projection frame, 1998: the clock wall and band glow summer-night blue with fireworks; friends in yukata stand along the band, and at the far end a girl and a boy share a sparkler" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">Where we met</b>
           <span class="gu-d">“Under the clock at four.” Friends in yukata meet before the summer fireworks, and she first talks to the boy she will one day marry.</span>
@@ -792,7 +805,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2008</span><span class="gu-age">Age 25 · Autumn</span></div>
-        <div class="gu2-todo">Projection frame · to come</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2008.jpg" alt="Projection frame, 2008: cream-coloured karakuri doors fold around the clock, a young woman and a man with two coffees meet at its base, and autumn leaves drift along the band" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">The clock stops</b>
           <span class="gu-d">Autumn, commuting through the lobby. Now dating the boy from the fireworks, they still meet under the clock. That year it goes quiet.</span>
@@ -801,7 +814,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2026</span><span class="gu-age">Age 43 · Winter</span></div>
-        <div class="gu2-todo">Projection frame · to come</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2026.jpg" alt="Projection frame, 2026: glowing doors swing open beside the real clock, and along the band a family drawn in light shares a yakiimo while the boy points up; real families below look up" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">Back, with my kids</b>
           <span class="gu-d">December, and the clock runs again as light. Sharing a yakiimo with their son, they watch him look up the way they once did.</span>
@@ -810,7 +823,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </li>
       <li class="gu2-stage">
         <div class="gu2-when"><span class="gu-year mono">2050</span><span class="gu-age">Age 67 · Spring</span></div>
-        <div class="gu2-todo">Projection frame · to come</div>
+        <figure class="gu2-fig"><img src="img/gu-p-2050.jpg" alt="Projection frame, 2050: a wreath of blossom light frames the real clock; along the band a grandmother holds her granddaughter’s hand, with faint memories of a girl and her mother and a couple in yukata behind them" loading="lazy"></figure>
         <div class="gu2-text">
           <b class="gu-t">Passing it on</b>
           <span class="gu-d">Cherry blossom season. Bringing a granddaughter to catch the clock on the hour: three generations who share one meeting spot.</span>
@@ -885,10 +898,13 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 <section id="future">
   <div class="wrap">
     <div class="pr-future">
-      <span class="eyebrow">Note on the master · where the story goes</span>
-      <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
-      <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
-      <p class="pr-future-d">Yokohama’s history is the past, the three generations are the present, and the clock carries both forward.</p>
+      <div class="pr-future-t">
+        <span class="eyebrow">Note on the master · where the story goes</span>
+        <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
+        <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
+        <p class="pr-future-d">Yokohama’s history is the past, the three generations are the present, and the clock carries both forward.</p>
+      </div>
+      <figure class="pr-future-fig"><img src="img/gu-p-2050.jpg" alt="Projection frame, 2050: a wreath of blossom light frames the real clock; along the band a grandmother holds her granddaughter’s hand, with faint memories of a girl and her mother and a couple in yukata behind them" loading="lazy"><figcaption>2050 · passing it on</figcaption></figure>
     </div>
   </div>
 </section>
