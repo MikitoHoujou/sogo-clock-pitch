@@ -1,5 +1,189 @@
 [
  [
+  "<a href=\"#three\">Three concepts</a>",
+  "<a href=\"#three\">3つの軸</a>"
+ ],
+ [
+  "<a href=\"#history\">History</a>",
+  "<a href=\"#history\">歴史</a>"
+ ],
+ [
+  "<span class=\"eyebrow\">Three main concepts</span>",
+  "<span class=\"eyebrow\">3つのメインコンセプト</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">3つの軸</span>Generations, history, every day</h2>",
+  "<h2><span class=\"jp\">Generations, history, every day</span>世代、歴史、日常</h2>"
+ ],
+ [
+  "Everything on this page hangs on three ideas: the generations who grew up with the clock, the history of the city around it, and the everyday habit of meeting under it.",
+  "このページのすべては、3つの軸でつながっています。この時計とともに育った世代、時計を取り巻く街の歴史、そして時計の下で待ち合わせる日常。"
+ ],
+ [
+  "<span class=\"tri-n mono\">01 · Generations</span>",
+  "<span class=\"tri-n mono\">01 · 世代</span>"
+ ],
+ [
+  "<b class=\"tri-q\">“We’ve walked with this clock. And we always will.”</b>",
+  "<b class=\"tri-q\">「この時計と、歩いてきた。これからも。」</b>"
+ ],
+ [
+  "<span class=\"tri-d\">The people who grew up with the clock, from a winter yakiimo with mum to bringing a grandchild.</span>",
+  "<span class=\"tri-d\">冬に母と分けた焼き芋から、孫を連れてくる日まで。この時計とともに育った人たち。</span>"
+ ],
+ [
+  "<span class=\"tri-tag\">Option B · the recommended core</span>",
+  "<span class=\"tri-tag\">案B · 全体の軸</span>"
+ ],
+ [
+  "<span class=\"tri-go\">See Growing up with the clock</span>",
+  "<span class=\"tri-go\">「時計と、大きくなる」を見る</span>"
+ ],
+ [
+  "<span class=\"tri-n mono\">02 · History</span>",
+  "<span class=\"tri-n mono\">02 · 歴史</span>"
+ ],
+ [
+  "<b class=\"tri-q\">“Where the world’s time comes together.”</b>",
+  "<b class=\"tri-q\">「世界中の時間が、ここで出会う。」</b>"
+ ],
+ [
+  "<span class=\"tri-d\">Yokohama is where the world arrived: the port, Japan’s first railway, gas lamps and ice cream. The city’s firsts, season by season.</span>",
+  "<span class=\"tri-d\">横浜は、世界がやって来た街。開港、日本初の鉄道、ガス灯、アイスクリーム。街の「はじめて」を季節ごとに。</span>"
+ ],
+ [
+  "<span class=\"tri-tag\">Builds on Option C</span>",
+  "<span class=\"tri-tag\">案Cを発展</span>"
+ ],
+ [
+  "<span class=\"tri-go\">See Yokohama, season by season</span>",
+  "<span class=\"tri-go\">「季節でめぐる横浜」を見る</span>"
+ ],
+ [
+  "<span class=\"tri-n mono\">03 · Every day</span>",
+  "<span class=\"tri-n mono\">03 · 日常</span>"
+ ],
+ [
+  "<b class=\"tri-q\">“See you at the clock.”</b>",
+  "<b class=\"tri-q\">「また、時計の前で。」</b>"
+ ],
+ [
+  "<span class=\"tri-d\">The meeting spot, and the habit of catching the clock on the way home.</span>",
+  "<span class=\"tri-d\">待ち合わせの場所、そして帰り道に時計を見ていく習慣。</span>"
+ ],
+ [
+  "<span class=\"tri-tag\">Option A · the daily chapter</span>",
+  "<span class=\"tri-tag\">案A · 日常の章</span>"
+ ],
+ [
+  "<span class=\"tri-go\">See the story</span>",
+  "<span class=\"tri-go\">物語を見る</span>"
+ ],
+ [
+  "<span class=\"eyebrow\">History · the city around the clock</span>",
+  "<span class=\"eyebrow\">歴史 · 時計を取り巻く街</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">季節でめぐる横浜</span>Yokohama, season by season</h2>",
+  "<h2><span class=\"jp\">Yokohama, season by season</span>季節でめぐる横浜</h2>"
+ ],
+ [
+  "Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. Under each event is how it could be used on the wall.",
+  "横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。各出来事の下に、マッピングでの使い方を添えています。"
+ ],
+ [
+  "<img src=\"img/hist-spring.jpg\" alt=\"Concept frame · 1930: the rubble becomes Yamashita Park’s roses\" loading=\"lazy\"><figcaption>Concept frame · 1930: the rubble becomes Yamashita Park’s roses</figcaption>",
+  "<img src=\"img/hist-spring.jpg\" alt=\"コンセプトフレーム · 1930年：がれきが山下公園のバラに\" loading=\"lazy\"><figcaption>コンセプトフレーム · 1930年：がれきが山下公園のバラに</figcaption>"
+ ],
+ [
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\" lang=\"ja\">春</span>Spring</h3>",
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\">Spring</span>春</h3>"
+ ],
+ [
+  "<span class=\"hs-date mono\">1 Apr 1889</span><div class=\"hs-ev\"><b>The City of Yokohama is born (municipal government begins).</b><span class=\"hs-use\">On the wall: The start of the city; a new school and work year, new life.</span></div>",
+  "<span class=\"hs-date mono\">1889年4月1日</span><div class=\"hs-ev\"><b>横浜市の誕生（市制施行）</b><span class=\"hs-use\">マッピングでの使い方：街の始まり、新年度・新生活</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">15 Mar 1930</span><div class=\"hs-ev\"><b>Yamashita Park opens, built on land made from the rubble of the Great Kanto Earthquake.</b><span class=\"hs-use\">On the wall: Rebirth and flowers (famous for roses in spring and autumn).</span></div>",
+  "<span class=\"hs-date mono\">1930年3月15日</span><div class=\"hs-ev\"><b>山下公園が開園。関東大震災のがれきを埋め立てて作られた</b><span class=\"hs-use\">マッピングでの使い方：再生と花（春と秋はバラの名所）</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">12 Apr 2002</span><div class=\"hs-ev\"><b>The Red Brick Warehouse reopens as a cultural and shopping venue.</b><span class=\"hs-use\">On the wall: Something old reborn in a new form.</span></div>",
+  "<span class=\"hs-date mono\">2002年4月12日</span><div class=\"hs-ev\"><b>赤レンガ倉庫が文化・商業施設としてオープン</b><span class=\"hs-use\">マッピングでの使い方：古いものが新しい姿に生まれ変わる</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">19 Mar 2027 (planned)</span><div class=\"hs-ev\"><b>GREEN×EXPO 2027 opens (until 26 Sep).</b><span class=\"hs-use\">On the wall: Flowers and greenery, overlapping with next spring.</span></div>",
+  "<span class=\"hs-date mono\">2027年3月19日（予定）</span><div class=\"hs-ev\"><b>GREEN×EXPO 2027開幕（〜9月26日）</b><span class=\"hs-use\">マッピングでの使い方：花と緑。来年の春と重なる</span></div>"
+ ],
+ [
+  "<img src=\"img/hist-summer.jpg\" alt=\"Concept frame · 1872: Japan’s first railway runs to the clock\" loading=\"lazy\"><figcaption>Concept frame · 1872: Japan’s first railway runs to the clock</figcaption>",
+  "<img src=\"img/hist-summer.jpg\" alt=\"コンセプトフレーム · 1872年：日本初の鉄道が時計へ向かう\" loading=\"lazy\"><figcaption>コンセプトフレーム · 1872年：日本初の鉄道が時計へ向かう</figcaption>"
+ ],
+ [
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\" lang=\"ja\">夏</span>Summer</h3>",
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\">Summer</span>夏</h3>"
+ ],
+ [
+  "<span class=\"hs-date mono\">2 Jun 1859 (old calendar)</span><div class=\"hs-ev\"><b>The Port of Yokohama opens; 1 July in today’s calendar.</b><span class=\"hs-use\">On the wall: The port, ships and meeting the world.</span></div>",
+  "<span class=\"hs-date mono\">1859年6月2日（旧暦）</span><div class=\"hs-ev\"><b>横浜開港。新暦では7月1日</b><span class=\"hs-use\">マッピングでの使い方：港・船・世界との出会い</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">1869</span><div class=\"hs-ev\"><b>“Aisukurin” on Bashamichi: Japan’s first ice cream.</b><span class=\"hs-use\">On the wall: A sweet summer discovery; easy to play for humour.</span></div>",
+  "<span class=\"hs-date mono\">1869年</span><div class=\"hs-ev\"><b>馬車道の「あいすくりん」。日本初のアイスクリーム</b><span class=\"hs-use\">マッピングでの使い方：夏の甘い発見。ユーモアを出しやすい</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">4 Jun 1870</span><div class=\"hs-ev\"><b>Yamate Park opens; Yokohama is the birthplace of Western-style parks in Japan.</b><span class=\"hs-use\">On the wall: Playing outdoors, a sense of openness.</span></div>",
+  "<span class=\"hs-date mono\">1870年6月4日</span><div class=\"hs-ev\"><b>山手公園が開設。横浜は公園の発祥地</b><span class=\"hs-use\">マッピングでの使い方：外遊び、開放感</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">12 Jun 1872</span><div class=\"hs-ev\"><b>Trial service between Shinagawa and Yokohama: the first day a train ran in Japan.</b><span class=\"hs-use\">On the wall: A steam train running to the timetable; a natural partner for a clock.</span></div>",
+  "<span class=\"hs-date mono\">1872年6月12日</span><div class=\"hs-ev\"><b>品川〜横浜間の仮開業。日本で初めて鉄道が走った日</b><span class=\"hs-use\">マッピングでの使い方：時刻とともに走る汽車。時計と相性がよい</span></div>"
+ ],
+ [
+  "<img src=\"img/hist-autumn.jpg\" alt=\"Concept frame · 1872: Japan’s first gas lamps light up Bashamichi\" loading=\"lazy\"><figcaption>Concept frame · 1872: Japan’s first gas lamps light up Bashamichi</figcaption>",
+  "<img src=\"img/hist-autumn.jpg\" alt=\"コンセプトフレーム · 1872年：馬車道に日本初のガス灯がともる\" loading=\"lazy\"><figcaption>コンセプトフレーム · 1872年：馬車道に日本初のガス灯がともる</figcaption>"
+ ],
+ [
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\" lang=\"ja\">秋</span>Autumn</h3>",
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\">Autumn</span>秋</h3>"
+ ],
+ [
+  "<span class=\"hs-date mono\">14 Oct 1872</span><div class=\"hs-ev\"><b>The Shimbashi–Yokohama railway officially opens (now Railway Day).</b><span class=\"hs-use\">On the wall: Steam trains, and Japan opening up to the modern world.</span></div>",
+  "<span class=\"hs-date mono\">1872年10月14日</span><div class=\"hs-ev\"><b>新橋〜横浜間の鉄道が正式開業（鉄道の日）</b><span class=\"hs-use\">マッピングでの使い方：汽車、文明開化</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">31 Oct 1872</span><div class=\"hs-ev\"><b>Japan’s first gas lamps are lit on Bashamichi, drawing festival-like crowds.</b><span class=\"hs-use\">On the wall: Light is the star; especially suited to projection mapping.</span></div>",
+  "<span class=\"hs-date mono\">1872年10月31日</span><div class=\"hs-ev\"><b>馬車道に日本初のガス灯が点灯。見物人で祭りのような賑わい</b><span class=\"hs-use\">マッピングでの使い方：光が主役。マッピングに特に向く</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">17 Oct 1887</span><div class=\"hs-ev\"><b>Japan’s first modern waterworks, with lion-head public taps.</b><span class=\"hs-use\">On the wall: The surprising history of everyday water; the lion is easy to turn into a character.</span></div>",
+  "<span class=\"hs-date mono\">1887年10月17日</span><div class=\"hs-ev\"><b>日本初の近代水道。ライオンの「獅子頭共用栓」</b><span class=\"hs-use\">マッピングでの使い方：身近な水の意外な歴史。ライオンはキャラクター化しやすい</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">30 Sep 1985</span><div class=\"hs-ev\"><b>Sogo Yokohama opens (as “Yokohama Sogo”).</b><span class=\"hs-use\">On the wall: Sogo’s own birthday; the clock started the same year.</span></div>",
+  "<span class=\"hs-date mono\">1985年9月30日</span><div class=\"hs-ev\"><b>そごう横浜店開店（「横浜そごう」として）</b><span class=\"hs-use\">マッピングでの使い方：そごう自身の誕生日。時計も同じ年に始まった</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">27 Sep 1989</span><div class=\"hs-ev\"><b>Yokohama Bay Bridge opens.</b><span class=\"hs-use\">On the wall: A bridge that connects people.</span></div>",
+  "<span class=\"hs-date mono\">1989年9月27日</span><div class=\"hs-ev\"><b>横浜ベイブリッジ開通</b><span class=\"hs-use\">マッピングでの使い方：橋がつなぐ出会い</span></div>"
+ ],
+ [
+  "<img src=\"img/hist-winter.jpg\" alt=\"Concept frame · 1961: the Marine Tower’s beam sweeps the wall\" loading=\"lazy\"><figcaption>Concept frame · 1961: the Marine Tower’s beam sweeps the wall</figcaption>",
+  "<img src=\"img/hist-winter.jpg\" alt=\"コンセプトフレーム · 1961年：マリンタワーの光が壁を照らす\" loading=\"lazy\"><figcaption>コンセプトフレーム · 1961年：マリンタワーの光が壁を照らす</figcaption>"
+ ],
+ [
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\" lang=\"ja\">冬</span>Winter</h3>",
+  "<h3 class=\"hs-name\"><span class=\"hs-jp\">Winter</span>冬</h3>"
+ ],
+ [
+  "<span class=\"hs-date mono\">28 Jan 1871</span><div class=\"hs-ev\"><b>Japan’s first daily newspaper, the Yokohama Mainichi Shimbun, is founded.</b><span class=\"hs-use\">On the wall: News delivered every day; paper and type.</span></div>",
+  "<span class=\"hs-date mono\">1871年1月28日</span><div class=\"hs-ev\"><b>日本初の日刊新聞『横浜毎日新聞』創刊</b><span class=\"hs-use\">マッピングでの使い方：毎日届くニュース、紙や活字</span></div>"
+ ],
+ [
+  "<span class=\"hs-date mono\">15 Jan 1961</span><div class=\"hs-ev\"><b>Yokohama Marine Tower opens, then the world’s tallest lighthouse.</b><span class=\"hs-use\">On the wall: A light on winter nights.</span></div>",
+  "<span class=\"hs-date mono\">1961年1月15日</span><div class=\"hs-ev\"><b>横浜マリンタワー開業。当時世界一高い灯台</b><span class=\"hs-use\">マッピングでの使い方：冬の夜を照らす灯り</span></div>"
+ ],
+ [
   "alt=\"Watercolour in faded sepia: a winter evening, a small girl in a knitted hat shares a steaming yakiimo with her mother and looks up at the clock\"",
   "alt=\"セピア調の水彩：冬の夕方、ニット帽の女の子が母と湯気の立つ焼き芋を分け合い、時計を見上げる\""
  ],

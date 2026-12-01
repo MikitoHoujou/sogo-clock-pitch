@@ -335,6 +335,41 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .opt-media img.tall{max-width:300px}
 .opt-media figcaption{font-size:12px;color:var(--muted)}
 
+/* ---------- three main concepts ---------- */
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tri-card{display:grid;gap:8px;align-content:start;padding:0 0 18px;background:var(--hall-2);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg-2);font-size:14px;transition:border-color .15s,transform .15s}
+.tri-card:hover{border-color:var(--sogo);transform:translateY(-2px);color:var(--fg-2)}
+.tri-card>*:not(img){margin-inline:18px}
+.tri-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;cursor:pointer}
+.tri-n{margin-top:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
+.tri-q{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,2.2vw,24px);line-height:1.25;color:var(--light)}
+.tri-tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.tri-go{font-weight:500;color:var(--light);text-decoration:underline;text-decoration-color:var(--sogo);text-underline-offset:3px}
+@media (max-width:860px){.tri{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.tri-card{transition:none}}
+
+/* ---------- history by season ---------- */
+.hs-season{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:start;padding-block:28px;border-top:1px solid var(--line)}
+.hs-season:first-of-type{border-top:0;padding-top:0}
+.hs-hero{margin:0;display:grid;gap:6px;position:sticky;top:76px}
+.hs-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.hs-hero figcaption{font-size:12px;color:var(--muted)}
+.hs-name{font-family:var(--f-display);font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.1;display:flex;align-items:baseline;gap:12px}
+.hs-jp{font-family:var(--f-jp);font-size:.8em;color:var(--brass)}
+.hs-list{list-style:none;margin:12px 0 0;padding:0;display:grid}
+.hs-list li{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:6px 16px;align-items:start;padding-block:12px;border-top:1px solid var(--line);font-size:14px;color:var(--fg-2)}
+.hs-date{font-size:12px;color:var(--sogo);padding-top:2px}
+.hs-ev{display:grid;gap:4px}
+.hs-ev b{color:var(--light);font-weight:500}
+.hs-use{font-size:13px;color:var(--muted)}
+.hs-thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block}
+@media (max-width:860px){
+  .hs-season{grid-template-columns:minmax(0,1fr)}
+  .hs-hero{position:static}
+  .hs-list li{grid-template-columns:minmax(0,1fr) auto}
+  .hs-date{grid-column:1/-1}
+}
+
 /* ---------- growing up ---------- */
 .gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
 .gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
@@ -524,7 +559,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#growing-up">時計と育つ</a><a href="#master">マスターコンセプト</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
+      <a href="#three">3つの軸</a><a href="#growing-up">時計と育つ</a><a href="#history">歴史</a><a href="#master">マスターコンセプト</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
@@ -554,6 +589,43 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= THREE MAIN CONCEPTS ================= -->
+<section id="three">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">3つのメインコンセプト</span>
+      <h2><span class="jp">Generations, history, every day</span>世代、歴史、日常</h2>
+      <p class="lede">このページのすべては、3つの軸でつながっています。この時計とともに育った世代、時計を取り巻く街の歴史、そして時計の下で待ち合わせる日常。</p>
+    </div>
+    <div class="tri">
+      <a class="tri-card" href="#growing-up">
+        <img src="img/gu-2026.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">01 · 世代</span>
+        <b class="tri-q">「この時計と、歩いてきた。これからも。」</b>
+        <span class="tri-d">冬に母と分けた焼き芋から、孫を連れてくる日まで。この時計とともに育った人たち。</span>
+        <span class="tri-tag">案B · 全体の軸</span>
+        <span class="tri-go">「時計と、大きくなる」を見る</span>
+      </a>
+      <a class="tri-card" href="#history">
+        <img src="img/hist-autumn.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">02 · 歴史</span>
+        <b class="tri-q">「世界中の時間が、ここで出会う。」</b>
+        <span class="tri-d">横浜は、世界がやって来た街。開港、日本初の鉄道、ガス灯、アイスクリーム。街の「はじめて」を季節ごとに。</span>
+        <span class="tri-tag">案Cを発展</span>
+        <span class="tri-go">「季節でめぐる横浜」を見る</span>
+      </a>
+      <a class="tri-card" href="#opt-01">
+        <img src="img/gen-o1-door-v4.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">03 · 日常</span>
+        <b class="tri-q">「また、時計の前で。」</b>
+        <span class="tri-d">待ち合わせの場所、そして帰り道に時計を見ていく習慣。</span>
+        <span class="tri-tag">案A · 日常の章</span>
+        <span class="tri-go">物語を見る</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- ================= GROWING UP WITH THE CLOCK ================= -->
 <section id="growing-up">
@@ -601,6 +673,64 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
         </li>
     </ol>
     <p class="gu-line">あの時計を見上げていた子どもたちが、いま、親になっている。そしていつか、孫を連れてくる。</p>
+  </div>
+</section>
+
+<!-- ================= HISTORY · YOKOHAMA BY SEASON ================= -->
+<section id="history">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">歴史 · 時計を取り巻く街</span>
+      <h2><span class="jp">Yokohama, season by season</span>季節でめぐる横浜</h2>
+      <p class="lede">横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。各出来事の下に、マッピングでの使い方を添えています。</p>
+    </div>
+    <div class="hs-season" id="history-spring">
+      <figure class="hs-hero"><img src="img/hist-spring.jpg" alt="コンセプトフレーム · 1930年：がれきが山下公園のバラに" loading="lazy"><figcaption>コンセプトフレーム · 1930年：がれきが山下公園のバラに</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp">Spring</span>春</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">1889年4月1日</span><div class="hs-ev"><b>横浜市の誕生（市制施行）</b><span class="hs-use">マッピングでの使い方：街の始まり、新年度・新生活</span></div></li>
+          <li><span class="hs-date mono">1930年3月15日</span><div class="hs-ev"><b>山下公園が開園。関東大震災のがれきを埋め立てて作られた</b><span class="hs-use">マッピングでの使い方：再生と花（春と秋はバラの名所）</span></div></li>
+          <li><span class="hs-date mono">2002年4月12日</span><div class="hs-ev"><b>赤レンガ倉庫が文化・商業施設としてオープン</b><span class="hs-use">マッピングでの使い方：古いものが新しい姿に生まれ変わる</span></div></li>
+          <li><span class="hs-date mono">2027年3月19日（予定）</span><div class="hs-ev"><b>GREEN×EXPO 2027開幕（〜9月26日）</b><span class="hs-use">マッピングでの使い方：花と緑。来年の春と重なる</span></div><img class="hs-thumb" src="img/gen-s-spring.jpg" alt="" loading="lazy"></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-summer">
+      <figure class="hs-hero"><img src="img/hist-summer.jpg" alt="コンセプトフレーム · 1872年：日本初の鉄道が時計へ向かう" loading="lazy"><figcaption>コンセプトフレーム · 1872年：日本初の鉄道が時計へ向かう</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp">Summer</span>夏</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">1859年6月2日（旧暦）</span><div class="hs-ev"><b>横浜開港。新暦では7月1日</b><span class="hs-use">マッピングでの使い方：港・船・世界との出会い</span></div><img class="hs-thumb" src="img/gen-f-bay.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">1869年</span><div class="hs-ev"><b>馬車道の「あいすくりん」。日本初のアイスクリーム</b><span class="hs-use">マッピングでの使い方：夏の甘い発見。ユーモアを出しやすい</span></div></li>
+          <li><span class="hs-date mono">1870年6月4日</span><div class="hs-ev"><b>山手公園が開設。横浜は公園の発祥地</b><span class="hs-use">マッピングでの使い方：外遊び、開放感</span></div></li>
+          <li><span class="hs-date mono">1872年6月12日</span><div class="hs-ev"><b>品川〜横浜間の仮開業。日本で初めて鉄道が走った日</b><span class="hs-use">マッピングでの使い方：時刻とともに走る汽車。時計と相性がよい</span></div></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-autumn">
+      <figure class="hs-hero"><img src="img/hist-autumn.jpg" alt="コンセプトフレーム · 1872年：馬車道に日本初のガス灯がともる" loading="lazy"><figcaption>コンセプトフレーム · 1872年：馬車道に日本初のガス灯がともる</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp">Autumn</span>秋</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">1872年10月14日</span><div class="hs-ev"><b>新橋〜横浜間の鉄道が正式開業（鉄道の日）</b><span class="hs-use">マッピングでの使い方：汽車、文明開化</span></div></li>
+          <li><span class="hs-date mono">1872年10月31日</span><div class="hs-ev"><b>馬車道に日本初のガス灯が点灯。見物人で祭りのような賑わい</b><span class="hs-use">マッピングでの使い方：光が主役。マッピングに特に向く</span></div></li>
+          <li><span class="hs-date mono">1887年10月17日</span><div class="hs-ev"><b>日本初の近代水道。ライオンの「獅子頭共用栓」</b><span class="hs-use">マッピングでの使い方：身近な水の意外な歴史。ライオンはキャラクター化しやすい</span></div></li>
+          <li><span class="hs-date mono">1985年9月30日</span><div class="hs-ev"><b>そごう横浜店開店（「横浜そごう」として）</b><span class="hs-use">マッピングでの使い方：そごう自身の誕生日。時計も同じ年に始まった</span></div><img class="hs-thumb" src="img/gu-1988.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">1989年9月27日</span><div class="hs-ev"><b>横浜ベイブリッジ開通</b><span class="hs-use">マッピングでの使い方：橋がつなぐ出会い</span></div><img class="hs-thumb" src="img/gen-c-yokohama.jpg" alt="" loading="lazy"></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-winter">
+      <figure class="hs-hero"><img src="img/hist-winter.jpg" alt="コンセプトフレーム · 1961年：マリンタワーの光が壁を照らす" loading="lazy"><figcaption>コンセプトフレーム · 1961年：マリンタワーの光が壁を照らす</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp">Winter</span>冬</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">1871年1月28日</span><div class="hs-ev"><b>日本初の日刊新聞『横浜毎日新聞』創刊</b><span class="hs-use">マッピングでの使い方：毎日届くニュース、紙や活字</span></div></li>
+          <li><span class="hs-date mono">1961年1月15日</span><div class="hs-ev"><b>横浜マリンタワー開業。当時世界一高い灯台</b><span class="hs-use">マッピングでの使い方：冬の夜を照らす灯り</span></div></li>
+        </ol>
+      </div>
+    </div>
   </div>
 </section>
 

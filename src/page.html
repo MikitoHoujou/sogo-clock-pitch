@@ -328,6 +328,41 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
 .opt-media img.tall{max-width:300px}
 .opt-media figcaption{font-size:12px;color:var(--muted)}
 
+/* ---------- three main concepts ---------- */
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tri-card{display:grid;gap:8px;align-content:start;padding:0 0 18px;background:var(--hall-2);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--fg-2);font-size:14px;transition:border-color .15s,transform .15s}
+.tri-card:hover{border-color:var(--sogo);transform:translateY(-2px);color:var(--fg-2)}
+.tri-card>*:not(img){margin-inline:18px}
+.tri-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;cursor:pointer}
+.tri-n{margin-top:8px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
+.tri-q{font-family:var(--f-display);font-weight:500;font-size:clamp(20px,2.2vw,24px);line-height:1.25;color:var(--light)}
+.tri-tag{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;color:var(--muted)}
+.tri-go{font-weight:500;color:var(--light);text-decoration:underline;text-decoration-color:var(--sogo);text-underline-offset:3px}
+@media (max-width:860px){.tri{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){.tri-card{transition:none}}
+
+/* ---------- history by season ---------- */
+.hs-season{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:start;padding-block:28px;border-top:1px solid var(--line)}
+.hs-season:first-of-type{border-top:0;padding-top:0}
+.hs-hero{margin:0;display:grid;gap:6px;position:sticky;top:76px}
+.hs-hero img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.hs-hero figcaption{font-size:12px;color:var(--muted)}
+.hs-name{font-family:var(--f-display);font-size:clamp(26px,3vw,34px);font-weight:500;line-height:1.1;display:flex;align-items:baseline;gap:12px}
+.hs-jp{font-family:var(--f-jp);font-size:.8em;color:var(--brass)}
+.hs-list{list-style:none;margin:12px 0 0;padding:0;display:grid}
+.hs-list li{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:6px 16px;align-items:start;padding-block:12px;border-top:1px solid var(--line);font-size:14px;color:var(--fg-2)}
+.hs-date{font-size:12px;color:var(--sogo);padding-top:2px}
+.hs-ev{display:grid;gap:4px}
+.hs-ev b{color:var(--light);font-weight:500}
+.hs-use{font-size:13px;color:var(--muted)}
+.hs-thumb{width:96px;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block}
+@media (max-width:860px){
+  .hs-season{grid-template-columns:minmax(0,1fr)}
+  .hs-hero{position:static}
+  .hs-list li{grid-template-columns:minmax(0,1fr) auto}
+  .hs-date{grid-column:1/-1}
+}
+
 /* ---------- growing up ---------- */
 .gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
 .gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
@@ -515,7 +550,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#growing-up">Growing up</a><a href="#master">Master concept</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
+      <a href="#three">Three concepts</a><a href="#growing-up">Growing up</a><a href="#history">History</a><a href="#master">Master concept</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -545,6 +580,43 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
 
   </div>
 </header>
+
+<!-- ================= THREE MAIN CONCEPTS ================= -->
+<section id="three">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Three main concepts</span>
+      <h2><span class="jp">3つの軸</span>Generations, history, every day</h2>
+      <p class="lede">Everything on this page hangs on three ideas: the generations who grew up with the clock, the history of the city around it, and the everyday habit of meeting under it.</p>
+    </div>
+    <div class="tri">
+      <a class="tri-card" href="#growing-up">
+        <img src="img/gu-2026.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">01 · Generations</span>
+        <b class="tri-q">“We’ve walked with this clock. And we always will.”</b>
+        <span class="tri-d">The people who grew up with the clock, from a winter yakiimo with mum to bringing a grandchild.</span>
+        <span class="tri-tag">Option B · the recommended core</span>
+        <span class="tri-go">See Growing up with the clock</span>
+      </a>
+      <a class="tri-card" href="#history">
+        <img src="img/hist-autumn.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">02 · History</span>
+        <b class="tri-q">“Where the world’s time comes together.”</b>
+        <span class="tri-d">Yokohama is where the world arrived: the port, Japan’s first railway, gas lamps and ice cream. The city’s firsts, season by season.</span>
+        <span class="tri-tag">Builds on Option C</span>
+        <span class="tri-go">See Yokohama, season by season</span>
+      </a>
+      <a class="tri-card" href="#opt-01">
+        <img src="img/gen-o1-door-v4.jpg" alt="" loading="lazy">
+        <span class="tri-n mono">03 · Every day</span>
+        <b class="tri-q">“See you at the clock.”</b>
+        <span class="tri-d">The meeting spot, and the habit of catching the clock on the way home.</span>
+        <span class="tri-tag">Option A · the daily chapter</span>
+        <span class="tri-go">See the story</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 <!-- ================= GROWING UP WITH THE CLOCK ================= -->
 <section id="growing-up">
@@ -592,6 +664,64 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
         </li>
     </ol>
     <p class="gu-line">The kids who once looked up at that clock are now parents themselves, and one day they will bring their grandchildren.</p>
+  </div>
+</section>
+
+<!-- ================= HISTORY · YOKOHAMA BY SEASON ================= -->
+<section id="history">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">History · the city around the clock</span>
+      <h2><span class="jp">季節でめぐる横浜</span>Yokohama, season by season</h2>
+      <p class="lede">Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. Under each event is how it could be used on the wall.</p>
+    </div>
+    <div class="hs-season" id="history-spring">
+      <figure class="hs-hero"><img src="img/hist-spring.jpg" alt="Concept frame · 1930: the rubble becomes Yamashita Park’s roses" loading="lazy"><figcaption>Concept frame · 1930: the rubble becomes Yamashita Park’s roses</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp" lang="ja">春</span>Spring</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">1 Apr 1889</span><div class="hs-ev"><b>The City of Yokohama is born (municipal government begins).</b><span class="hs-use">On the wall: The start of the city; a new school and work year, new life.</span></div></li>
+          <li><span class="hs-date mono">15 Mar 1930</span><div class="hs-ev"><b>Yamashita Park opens, built on land made from the rubble of the Great Kanto Earthquake.</b><span class="hs-use">On the wall: Rebirth and flowers (famous for roses in spring and autumn).</span></div></li>
+          <li><span class="hs-date mono">12 Apr 2002</span><div class="hs-ev"><b>The Red Brick Warehouse reopens as a cultural and shopping venue.</b><span class="hs-use">On the wall: Something old reborn in a new form.</span></div></li>
+          <li><span class="hs-date mono">19 Mar 2027 (planned)</span><div class="hs-ev"><b>GREEN×EXPO 2027 opens (until 26 Sep).</b><span class="hs-use">On the wall: Flowers and greenery, overlapping with next spring.</span></div><img class="hs-thumb" src="img/gen-s-spring.jpg" alt="" loading="lazy"></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-summer">
+      <figure class="hs-hero"><img src="img/hist-summer.jpg" alt="Concept frame · 1872: Japan’s first railway runs to the clock" loading="lazy"><figcaption>Concept frame · 1872: Japan’s first railway runs to the clock</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp" lang="ja">夏</span>Summer</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">2 Jun 1859 (old calendar)</span><div class="hs-ev"><b>The Port of Yokohama opens; 1 July in today’s calendar.</b><span class="hs-use">On the wall: The port, ships and meeting the world.</span></div><img class="hs-thumb" src="img/gen-f-bay.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">1869</span><div class="hs-ev"><b>“Aisukurin” on Bashamichi: Japan’s first ice cream.</b><span class="hs-use">On the wall: A sweet summer discovery; easy to play for humour.</span></div></li>
+          <li><span class="hs-date mono">4 Jun 1870</span><div class="hs-ev"><b>Yamate Park opens; Yokohama is the birthplace of Western-style parks in Japan.</b><span class="hs-use">On the wall: Playing outdoors, a sense of openness.</span></div></li>
+          <li><span class="hs-date mono">12 Jun 1872</span><div class="hs-ev"><b>Trial service between Shinagawa and Yokohama: the first day a train ran in Japan.</b><span class="hs-use">On the wall: A steam train running to the timetable; a natural partner for a clock.</span></div></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-autumn">
+      <figure class="hs-hero"><img src="img/hist-autumn.jpg" alt="Concept frame · 1872: Japan’s first gas lamps light up Bashamichi" loading="lazy"><figcaption>Concept frame · 1872: Japan’s first gas lamps light up Bashamichi</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp" lang="ja">秋</span>Autumn</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">14 Oct 1872</span><div class="hs-ev"><b>The Shimbashi–Yokohama railway officially opens (now Railway Day).</b><span class="hs-use">On the wall: Steam trains, and Japan opening up to the modern world.</span></div></li>
+          <li><span class="hs-date mono">31 Oct 1872</span><div class="hs-ev"><b>Japan’s first gas lamps are lit on Bashamichi, drawing festival-like crowds.</b><span class="hs-use">On the wall: Light is the star; especially suited to projection mapping.</span></div></li>
+          <li><span class="hs-date mono">17 Oct 1887</span><div class="hs-ev"><b>Japan’s first modern waterworks, with lion-head public taps.</b><span class="hs-use">On the wall: The surprising history of everyday water; the lion is easy to turn into a character.</span></div></li>
+          <li><span class="hs-date mono">30 Sep 1985</span><div class="hs-ev"><b>Sogo Yokohama opens (as “Yokohama Sogo”).</b><span class="hs-use">On the wall: Sogo’s own birthday; the clock started the same year.</span></div><img class="hs-thumb" src="img/gu-1988.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">27 Sep 1989</span><div class="hs-ev"><b>Yokohama Bay Bridge opens.</b><span class="hs-use">On the wall: A bridge that connects people.</span></div><img class="hs-thumb" src="img/gen-c-yokohama.jpg" alt="" loading="lazy"></li>
+        </ol>
+      </div>
+    </div>
+    <div class="hs-season" id="history-winter">
+      <figure class="hs-hero"><img src="img/hist-winter.jpg" alt="Concept frame · 1961: the Marine Tower’s beam sweeps the wall" loading="lazy"><figcaption>Concept frame · 1961: the Marine Tower’s beam sweeps the wall</figcaption></figure>
+      <div class="hs-body">
+        <h3 class="hs-name"><span class="hs-jp" lang="ja">冬</span>Winter</h3>
+        <ol class="hs-list">
+          <li><span class="hs-date mono">28 Jan 1871</span><div class="hs-ev"><b>Japan’s first daily newspaper, the Yokohama Mainichi Shimbun, is founded.</b><span class="hs-use">On the wall: News delivered every day; paper and type.</span></div></li>
+          <li><span class="hs-date mono">15 Jan 1961</span><div class="hs-ev"><b>Yokohama Marine Tower opens, then the world’s tallest lighthouse.</b><span class="hs-use">On the wall: A light on winter nights.</span></div></li>
+        </ol>
+      </div>
+    </div>
   </div>
 </section>
 
