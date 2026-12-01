@@ -43,6 +43,13 @@ asking Claude. These rules keep the two languages in step and the page working.
   inside `DIRS`/`FRAMES`). Only use images Wild Tame may use: client material, our own work,
   or licensed stock.
 - The page must work at phone width with no sideways scrolling.
+- Page order follows the master slides (team board "Projection mapping 2026 · WTSO2026111301",
+  shown as `img/board-NN.jpg` in the "Master slides" section). The top of the page is the
+  proposal, in slide order: Intro, 01 Who, 02 Feeling, 03 Concept (main idea = Option B, three
+  generations; Option A reframed = Yokohama history by season), recommendation, 04 Next steps.
+  Anything taken out or not in the master (Option C, the creative directions, earlier drafts,
+  working material) goes below the dark "Ideation" divider, never back into the proposal.
+  Sticky notes from the board are shown as yellow `pr-notes` cards labelled "Note on the master".
 - This is confidential client work. Keep `noindex` (the build adds it), and don't link to
   personal accounts or sites. Everything stays under Wild Tame.
 

@@ -26,6 +26,8 @@
   --muted:#67748a;
   --line:#dce3ed;
   --ok:#23825a; --warn:#a46c12; --no:#bf4536;
+  --note:#fff4b8;       /* sticky-note yellow: notes taken from the master board */
+  --note-ink:#6b5300;
   --f-jp:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --f-display:"Bodoni Moda","Didot","Times New Roman",serif;
   --f-body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
@@ -370,24 +372,63 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   .hs-date{grid-column:1/-1}
 }
 
-/* ---------- growing up ---------- */
-.gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
-.gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
-.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:8px;display:block;align-self:end}
-.gu-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.gu-stage:nth-child(1) .gu-todo,.gu-stage:nth-child(1) img{aspect-ratio:1/1}
-.gu-stage:nth-child(2) .gu-todo,.gu-stage:nth-child(2) img{aspect-ratio:5/6}
-.gu-stage:nth-child(3) .gu-todo,.gu-stage:nth-child(3) img{aspect-ratio:3/4}
-.gu-stage:nth-child(4) .gu-todo,.gu-stage:nth-child(4) img{aspect-ratio:2/3}
-.gu-stage:nth-child(5) .gu-todo,.gu-stage:nth-child(5) img{aspect-ratio:3/4}
+/* ---------- growing up: told by the projection ---------- */
+.gu2{list-style:none;margin:0;padding:0;display:grid}
+.gu2-stage{display:grid;grid-template-columns:120px minmax(0,1.35fr) minmax(0,1fr);gap:8px 28px;align-items:start;padding-block:24px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--fg-2)}
+.gu2-stage:first-child{border-top:0;padding-top:0}
+.gu2-when{display:grid;gap:4px;align-content:start}
+.gu2-fig{margin:0}
+.gu2-fig img,.gu2-todo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.gu2-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall-2) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.gu2-text{display:grid;gap:8px;align-content:start}
+.gu2-wall{display:grid;gap:2px;padding:10px 14px;background:var(--sogo-tint);border-radius:6px;font-size:13px;color:var(--fg-2)}
+.gu2-wall b{font-family:var(--f-mono);font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
 .gu-year{font-size:13px;color:var(--sogo);padding-top:10px;border-top:2px solid var(--sogo)}
 .gu-age{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.gu-t{font-family:var(--f-display);font-size:20px;font-weight:500;line-height:1.2;color:var(--light)}
+.gu-t{font-family:var(--f-display);font-size:22px;font-weight:500;line-height:1.2;color:var(--light)}
 .gu-line{margin-top:26px;font-family:var(--f-display);font-size:clamp(20px,2.4vw,26px);line-height:1.35;color:var(--light);max-width:40ch;text-wrap:balance}
-@media (max-width:960px){.gu{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.gu-stage{flex:0 0 210px;scroll-snap-align:start;grid-template-rows:320px auto}}
+@media (max-width:860px){.gu2-stage{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- proposal: notes from the master board ---------- */
+.pr{background:var(--hall-2)}
+.pr .ms-aud article,.pr .ms-ppf li{background:var(--hall)}
+.hero-tag{font-family:var(--f-display);font-style:italic;font-size:clamp(18px,2vw,22px);color:var(--light)}
+.pr-notes{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.pr-notes li{display:grid;gap:3px;align-content:start;flex:1 1 260px;max-width:440px;padding:12px 16px 14px;background:var(--note);border-radius:3px;font-size:14px;color:var(--fg-2);box-shadow:0 8px 16px -12px rgba(17,26,43,.45)}
+.pr-notes b{color:var(--light);font-weight:700}
+.pr-notes .k{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--note-ink)}
+.pr-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.pr-split figure{margin:0;display:grid;gap:6px}
+.pr-split img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-split figcaption{font-size:12px;color:var(--muted)}
+.pr-wwd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:4px 0 0;font-size:14px}
+.pr-wwd dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo);padding-top:3px}
+.pr-wwd dd{margin:0;color:var(--fg-2)}
+.ms-heard.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tri.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tri-card>.ms-todo{margin-inline:0}
+.ms-prem.one{grid-template-columns:minmax(0,1fr);max-width:640px}
+#future{background:var(--light);border-top:0}
+.pr-future{display:grid;gap:14px;justify-items:start}
+.pr-future .eyebrow{color:var(--note)}
+.pr-future-jp{font-family:var(--f-jp);font-size:clamp(30px,5vw,58px);line-height:1.35;letter-spacing:.06em;color:var(--hall-2)}
+.pr-future-en{font-family:var(--f-display);font-size:clamp(20px,2.4vw,28px);color:var(--hall-2)}
+.pr-future-d{max-width:60ch;color:var(--line);font-size:15px}
+#ideation{background:var(--light);border-top:0}
+#ideation .eyebrow{color:var(--note)}
+#ideation h2,#ideation .jp{color:var(--hall-2)}
+#ideation .lede{color:var(--line)}
+.idea-index{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.idea-index a{display:inline-block;padding:6px 12px;border:1px solid rgba(255,255,255,.28);border-radius:999px;font-size:13px;color:var(--hall-2);text-decoration:none}
+.idea-index a:hover{border-color:var(--note);color:var(--note)}
+#draft-options{background:var(--hall-2)}
+@media (max-width:860px){
+  .pr-split{grid-template-columns:minmax(0,1fr)}
+  .ms-heard.four,.tri.two{grid-template-columns:minmax(0,1fr)}
+}
+@media (min-width:861px) and (max-width:1000px){.ms-heard.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* ---------- master concept ---------- */
-#master{background:var(--hall-2)}
 .ms-for{font-size:13px;color:var(--muted)}
 .ms-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
 .ms-stats>div{display:grid;gap:4px;padding:18px 20px;background:var(--sogo-tint);border-radius:8px}
@@ -559,7 +600,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#three">Three concepts</a><a href="#growing-up">Growing up</a><a href="#history">History</a><a href="#master">Master concept</a><a href="#frames">Frames</a><a href="#brief">Brief</a><a href="#site">Site</a><a href="#directions">Directions</a><a href="#shadow-seasons">Seasons</a><a href="#day">Day</a><a href="#characters">Characters</a><a href="#options">Options 01–02</a><a href="#concept">Concept</a><a href="#play">Play</a><a href="#refs">References</a><a href="#next">Next</a>
+      <a href="#intro">Intro</a><a href="#who">01 Who</a><a href="#feeling">02 Feeling</a><a href="#concepts">03 Concept</a><a href="#growing-up">Generations</a><a href="#history">History</a><a href="#recommendation">Recommendation</a><a href="#next-steps">04 Next steps</a><a href="#slides">Master slides</a><a href="#ideation">Ideation</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="ja.html" lang="ja" hreflang="ja">日本語</a>
@@ -570,13 +611,14 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <div class="hero-grid">
       <div class="stack">
-        <span class="eyebrow">Projection mapping · spring pitch · internal draft</span>
+        <span class="eyebrow">Concept proposal · Sogo Yokohama lobby clock projection mapping</span>
         <h1>思い出は、<br>未来になる</h1>
         <p class="en">Memories become the future</p>
-        <p class="lede">The karakuri clock at Sogo Yokohama's B2 main entrance ran from 1985 to 2008. Since 1 December it has been running again as light. Christmas is live; we are pitching what plays on this wall from spring.</p>
+        <p class="hero-tag">In a place you pass every day, find something new to love.</p>
+        <p class="lede">The karakuri clock at Sogo Yokohama’s B2 main entrance ran from 1985 to 2008, and since 1 December it runs again as light. Our main idea: the three generations who have walked with this clock, and the Yokohama it has watched over. This page follows the master slides, in order.</p>
         <dl class="facts">
           <dt>Where</dt><dd>B2 main entrance, clock wall + SOGO band</dd>
-          <dt>Shows</dt><dd>Hourly, ~3 min each, 10:00 to 20:00</dd>
+          <dt>Shows</dt><dd>Hourly, 3 min at most, 10:00 to 20:00</dd>
           <dt>Canvas</dt><dd class="mono">3 × 1920×1080 · 16,000 mm wide</dd>
           <dt>Sound</dt><dd>None on site; picture does all the work</dd>
         </dl>
@@ -590,99 +632,204 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </header>
 
-<!-- ================= THREE MAIN CONCEPTS ================= -->
-<section id="three">
+<!-- ================= INTRODUCTION ================= -->
+<section id="intro" class="pr">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Three main concepts</span>
-      <h2><span class="jp">3つの軸</span>Generations, history, every day</h2>
-      <p class="lede">Everything on this page hangs on three ideas: the generations who grew up with the clock, the history of the city around it, and the everyday habit of meeting under it.</p>
+      <span class="eyebrow">Introduction · master slides 2–5</span>
+      <h2><span class="jp">はじめに</span>Bring the clock back as something people look forward to</h2>
+      <p class="lede">As Sogo Yokohama rebrands, we want to bring the B2F lobby clock back as something customers look forward to. This document proposes the concept behind it: who it is for, and what we want them to feel.</p>
     </div>
-    <div class="tri">
+
+    <div class="ms-stats">
+      <div><span class="v">22.54M</span><span class="l">store visitors per year (FY2025)</span></div>
+      <div><span class="v">1.99M</span><span class="l">daily passengers at Yokohama Station, the 4th busiest in the world</span></div>
+      <div><span class="v">1985–2008</span><span class="l">the years the karakuri clock was running</span></div>
+    </div>
+    <p class="ms-src">Sources: Sogo &amp; Seibu Corporate Planning Dept. (May 2026); Sogo &amp; Seibu, Yokohama Store Projection Mapping Concept.</p>
+
+    <h3 class="ms-h">What we heard from Sogo &amp; Seibu</h3>
+    <ul class="ms-heard four">
+      <li><b>Revival</b><span>Watching the karakuri clock and shopping with mum and the family.</span></li>
+      <li><b>Anticipation</b><span>Catching the karakuri clock before heading home.</span></li>
+      <li><b>Together</b><span>Walking alongside our customers; something of real value.</span></li>
+      <li><b>The world</b><span>The dolls-of-the-world clock, and world peace.</span></li>
+    </ul>
+
+    <div class="ms-part" id="entrance">
+      <p class="ms-num">Where it starts</p>
+      <h3 class="ms-q">Anticipation for Sogo starts at the entrance</h3>
+      <div class="pr-split">
+        <figure><img src="img/lobby.jpg" alt="The B2 main entrance: the square clock on the dark marble wall at left and the long marble band with the SOGO sign at right" loading="lazy"><figcaption>Photo of the entrance · B2 main entrance</figcaption></figure>
+        <div class="stack">
+          <p class="ms-big">“Come here, and you’ll always find something.” We will grow that anticipation, starting with the clock.</p>
+          <p class="ms-body">For people who pass the Sogo Yokohama entrance every day, we bring discoveries that make them look up, and small moments of delight. By adding something new each season, we turn the pleasure of watching the clock into the pleasure of visiting Sogo.</p>
+          <dl class="pr-wwd">
+            <dt>Who</dt><dd>Centred on people who live or work in Yokohama and pass the entrance every day.</dd>
+            <dt>What feeling</dt><dd>Curiosity, the joy of discovering what you love, and looking forward to next time.</dd>
+            <dt>What place</dt><dd>“The Magnet Place”, somewhere people want to stop by again and again.</dd>
+          </dl>
+        </div>
+      </div>
+      <ul class="pr-notes">
+        <li><span class="k">Note on the master</span><b>Keeping time with our customers</b><span>The clock marks the hours alongside the people who pass it.</span></li>
+        <li><span class="k">Note on the master</span><b>No sales messages up front</b><span>Sogo comes through in the experience, never as an advert on the wall.</span></li>
+      </ul>
+    </div>
+
+    <div class="ms-part" id="memories">
+      <p class="ms-num">Sogo &amp; Seibu’s concept</p>
+      <h3 class="ms-q">Carrying “Memories become the future” forward</h3>
+      <p class="ms-big">A clock where the nostalgia of those who remember meets the discovery of those seeing it for the first time.</p>
+      <p class="ms-body">The old karakuri clock held memories of looking up at it as a family, and the excitement of a trip to the department store. Carrying that forward, we aim to create a place where today’s visitors find new joys too.</p>
+      <ul class="ms-heard four">
+        <li><b>MEMORY</b><span>Time spent with someone becomes a lasting memory.</span></li>
+        <li><b>MAGIC</b><span>A familiar clock shows an unexpected side.</span></li>
+        <li><b>MAGNET</b><span>People stop by, looking forward to the experience.</span></li>
+        <li><b>SEASON</b><span>Every new season brings a new encounter.</span></li>
+      </ul>
+      <p class="ms-src">Source: Sogo &amp; Seibu, Yokohama Store Projection Mapping Concept.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 WHO ================= -->
+<section id="who" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">01 · Audience · master slides 6–8</span>
+      <h2><span class="jp">誰に届けるか</span>Who is it for?</h2>
+    </div>
+    <div class="stack">
+      <p class="ms-big">The kids who once looked up at that clock are now parents themselves.</p>
+      <p class="ms-body">The karakuri clock ran from 1985 to 2008. The children who watched it are now around 25 to 45, raising families of their own. Bringing it back is not just nostalgia. It is handing those memories on to the next generation.</p>
+      <div class="ms-aud">
+        <article><span class="ms-tag">Core</span><h4>Local families</h4><p>Parents, children and grandparents.</p><p class="ms-fact">Trade-area population of 1.22M by 2030, still growing to 2050.</p><p class="ms-voice">“The clock is back!” “Now I get to watch it with my kids.”</p></article>
+        <article><span class="ms-tag">Frequency</span><h4>Everyday regulars</h4><p>Commuters and food-floor shoppers.</p><p class="ms-fact">22.54M visitors a year; the food floor draws around 40%.</p><p class="ms-voice">“Let’s catch the clock before we head home.”</p></article>
+        <article><span class="ms-tag">Reach</span><h4>Visitors to the city</h4><p>Minato Mirai visitors and international tourists.</p><p class="ms-fact">82.6M visits a year to the Minato Mirai area.</p><p class="ms-voice">A sight you can only see here, no words needed.</p></article>
+      </div>
+      <p class="ms-note">Building around local families also reaches the other two groups. Source: Sogo &amp; Seibu Corporate Planning Dept. (May 2026).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 FEELING ================= -->
+<section id="feeling" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">02 · Feeling · master slides 9–11</span>
+      <h2><span class="jp">どんな気持ちを届けるか</span>What should people feel?</h2>
+    </div>
+    <div class="stack">
+      <ol class="ms-ppf">
+        <li><span class="ms-tag">Past</span><b>Revival</b><span>The clock we watched with mum and the family.</span></li>
+        <li><span class="ms-tag">Present</span><b>Anticipation</b><span>Catching it before heading home; something of real value.</span></li>
+        <li><span class="ms-tag">Future</span><b>Together</b><span>Walking alongside our customers, toward world peace.</span></li>
+      </ol>
+      <p class="ms-echo">Put together, this echoes Sogo &amp; Seibu’s own concept: <b>“Memories become the future”</b>.</p>
+      <p class="ms-big">Not an advert, but part of the city’s daily rhythm.</p>
+      <p class="ms-body">Not something you see once and forget, but something people come back for, every day, every season, every year. We believe that is the role this clock should play.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 CONCEPT ================= -->
+<section id="concepts">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">03 · Concept · master slides 12–15</span>
+      <h2><span class="jp">コンセプト案</span>One main idea, told through Yokohama’s seasons</h2>
+      <p class="lede">After review, Option B is the main idea and Option A becomes the clock’s own story of Yokohama. Option C is taken out and kept in Ideation at the bottom of the page.</p>
+    </div>
+    <div class="tri two">
       <a class="tri-card" href="#growing-up">
-        <img src="img/gu-2026.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">01 · Generations</span>
+        <div class="ms-todo">Projection frame · to come</div>
+        <span class="tri-n mono">Main idea · Option B</span>
         <b class="tri-q">“We’ve walked with this clock. And we always will.”</b>
-        <span class="tri-d">The people who grew up with the clock, from a winter yakiimo with mum to bringing a grandchild.</span>
-        <span class="tri-tag">Option B · the recommended core</span>
-        <span class="tri-go">See Growing up with the clock</span>
+        <span class="tri-d">How life changes across three generations of people who have walked with the clock. Ties in with the renewal and the new flagship status.</span>
+        <span class="tri-tag">Main audience: Core</span>
+        <span class="tri-go">See the three generations</span>
       </a>
       <a class="tri-card" href="#history">
         <img src="img/hist-autumn.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">02 · History</span>
-        <b class="tri-q">“Where the world’s time comes together.”</b>
-        <span class="tri-d">Yokohama is where the world arrived: the port, Japan’s first railway, gas lamps and ice cream. The city’s firsts, season by season.</span>
-        <span class="tri-tag">Builds on Option C</span>
+        <span class="tri-n mono">Option A, reframed · Yokohama history</span>
+        <b class="tri-q">“The past, present and future the clock has seen.”</b>
+        <span class="tri-d">Focus on the clock itself, and share the Yokohama it has watched over: the city’s firsts, season by season.</span>
+        <span class="tri-tag">Main audience: Core, Frequency</span>
         <span class="tri-go">See Yokohama, season by season</span>
-      </a>
-      <a class="tri-card" href="#opt-01">
-        <img src="img/gen-o1-door-v4.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">03 · Every day</span>
-        <b class="tri-q">“See you at the clock.”</b>
-        <span class="tri-d">The meeting spot, and the habit of catching the clock on the way home.</span>
-        <span class="tri-tag">Option A · the daily chapter</span>
-        <span class="tri-go">See the story</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ================= GROWING UP WITH THE CLOCK ================= -->
+<!-- ================= MAIN IDEA · GROWING UP WITH THE CLOCK ================= -->
 <section id="growing-up">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Who it is for, as one life</span>
-      <h2><span class="jp">時計と、大きくなる</span>Growing up with the clock</h2>
-      <p class="lede">The people this is for grew up around Yokohama with this clock, and every memory belongs to a season: a winter yakiimo with mum, a summer evening in yukata, the same yakiimo shared with their own child. Follow one of them, born in 1983. The life is illustrative; the years are real.</p>
+      <span class="eyebrow">Main idea · Option B · three generations</span>
+      <h2><span class="jp">この時計と、歩いてきた。これからも。</span>We’ve walked with this clock. And we always will.</h2>
+      <p class="lede">The main idea follows three generations of people who have walked with this clock. Follow one of them, born in 1983, through five chapters. Each one is told by the projection itself, in light on the real clock and band, with the clock still showing the time. The life is illustrative; the years are real.</p>
+      <ul class="pr-notes"><li><span class="k">Note on the master</span><b>3 generation idea</b><span>How life changes across three generations of people who have walked with the clock.</span></li></ul>
     </div>
-    <ol class="gu">
-        <li class="gu-stage">
-          <img src="img/gu-1988.jpg" alt="Watercolour in faded sepia: a winter evening, a small girl in a knitted hat shares a steaming yakiimo with her mother and looks up at the clock" loading="lazy">
-          <span class="gu-year mono">1988</span>
-          <span class="gu-age">Age 5 · Winter</span>
+    <ol class="gu2">
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">1988</span><span class="gu-age">Age 5 · Winter</span></div>
+        <div class="gu2-todo">Projection frame · to come</div>
+        <div class="gu2-text">
           <b class="gu-t">Looking up</b>
           <span class="gu-d">A winter evening. Holding mum’s hand and sharing a hot yakiimo from the street cart, waiting for the clock to come alive on the hour.</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-1998.jpg" alt="Watercolour in warm summer colours: teenage friends in yukata gather under the clock at four, a girl and a boy talking shyly at the edge" loading="lazy">
-          <span class="gu-year mono">1998</span>
-          <span class="gu-age">Age 15 · Summer</span>
+          <span class="gu2-wall"><b>On the wall</b>Snow drifts down the clock wall in sepia light. A girl and her mother, drawn in light, share a yakiimo along the band, and the steam curls up into the clock as its little doors open.</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">1998</span><span class="gu-age">Age 15 · Summer</span></div>
+        <div class="gu2-todo">Projection frame · to come</div>
+        <div class="gu2-text">
           <b class="gu-t">Where we met</b>
           <span class="gu-d">“Under the clock at four.” Friends in yukata meet before the summer fireworks, and she first talks to the boy she will one day marry.</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2008.jpg" alt="Watercolour in muted autumn colours: a young woman in a trench coat meets a young man holding two coffees under the silent clock" loading="lazy">
-          <span class="gu-year mono">2008</span>
-          <span class="gu-age">Age 25 · Autumn</span>
+          <span class="gu2-wall"><b>On the wall</b>Fireworks bloom around the clock. Friends in yukata gather along the band, and at the end of the line a girl and a boy meet for the first time.</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2008</span><span class="gu-age">Age 25 · Autumn</span></div>
+        <div class="gu2-todo">Projection frame · to come</div>
+        <div class="gu2-text">
           <b class="gu-t">The clock stops</b>
           <span class="gu-d">Autumn, commuting through the lobby. Now dating the boy from the fireworks, they still meet under the clock. That year it goes quiet.</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2026.jpg" alt="Watercolour in full colour, December: the clock glows with projected light while a mother and her son share a yakiimo and the boy points up, his father smiling behind" loading="lazy">
-          <span class="gu-year mono">2026</span>
-          <span class="gu-age">Age 43 · Winter</span>
+          <span class="gu2-wall"><b>On the wall</b>Leaves fall along the band as the couple meet under the clock. Then the little doors close, and the light fades back to bare marble.</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2026</span><span class="gu-age">Age 43 · Winter</span></div>
+        <div class="gu2-todo">Projection frame · to come</div>
+        <div class="gu2-text">
           <b class="gu-t">Back, with my kids</b>
           <span class="gu-d">December, and the clock runs again as light. Sharing a yakiimo with their son, they watch him look up the way they once did.</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2050-v2.jpg" alt="Watercolour in soft gold and blossom pink: the same lobby, with projected cherry petals drifting across the brown marble clock wall and band, as a silver-haired grandmother and her small granddaughter look up at the clock" loading="lazy">
-          <span class="gu-year mono">2050</span>
-          <span class="gu-age">Age 67 · Spring</span>
+          <span class="gu2-wall"><b>On the wall</b>The clock lights up again and its doors swing open. Along the band, a family shares a yakiimo, and the boy points up at the clock.</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2050</span><span class="gu-age">Age 67 · Spring</span></div>
+        <div class="gu2-todo">Projection frame · to come</div>
+        <div class="gu2-text">
           <b class="gu-t">Passing it on</b>
           <span class="gu-d">Cherry blossom season. Bringing a granddaughter to catch the clock on the hour: three generations who share one meeting spot.</span>
-        </li>
+          <span class="gu2-wall"><b>On the wall</b>Blossom drifts across the wall. A grandmother and her granddaughter look up, while the memories of 1988 and 1998 fade in behind them.</span>
+        </div>
+      </li>
     </ol>
     <p class="gu-line">The kids who once looked up at that clock are now parents themselves, and one day they will bring their grandchildren.</p>
   </div>
 </section>
 
-<!-- ================= HISTORY · YOKOHAMA BY SEASON ================= -->
+<!-- ================= OPTION A, REFRAMED · YOKOHAMA BY SEASON ================= -->
 <section id="history">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">History · the city around the clock</span>
+      <span class="eyebrow">Option A, reframed · the past, present and future the clock has seen</span>
       <h2><span class="jp">季節でめぐる横浜</span>Yokohama, season by season</h2>
-      <p class="lede">Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. Under each event is how it could be used on the wall.</p>
+      <p class="lede">This idea puts the clock itself at the centre and shares the Yokohama it has watched over. Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. These anniversaries also become the seasonal chapters of the main idea. Under each event is how it could be used on the wall.</p>
+      <ul class="pr-notes"><li><span class="k">Note on the master</span><b>The past, present and future the clock has seen</b><span>Focus on the clock itself, and share the Yokohama it has watched over.</span></li><li><span class="k">Note on the master</span><b>History of Yokohama, by season</b><span>Spring, summer, autumn and winter replace the seasonal letters as Option B’s expression.</span></li></ul>
     </div>
     <div class="hs-season" id="history-spring">
       <figure class="hs-hero"><img src="img/hist-spring.jpg" alt="Concept frame · 1930: the rubble becomes Yamashita Park’s roses" loading="lazy"><figcaption>Concept frame · 1930: the rubble becomes Yamashita Park’s roses</figcaption></figure>
@@ -692,7 +839,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <li><span class="hs-date mono">1 Apr 1889</span><div class="hs-ev"><b>The City of Yokohama is born (municipal government begins).</b><span class="hs-use">On the wall: The start of the city; a new school and work year, new life.</span></div></li>
           <li><span class="hs-date mono">15 Mar 1930</span><div class="hs-ev"><b>Yamashita Park opens, built on land made from the rubble of the Great Kanto Earthquake.</b><span class="hs-use">On the wall: Rebirth and flowers (famous for roses in spring and autumn).</span></div></li>
           <li><span class="hs-date mono">12 Apr 2002</span><div class="hs-ev"><b>The Red Brick Warehouse reopens as a cultural and shopping venue.</b><span class="hs-use">On the wall: Something old reborn in a new form.</span></div></li>
-          <li><span class="hs-date mono">19 Mar 2027 (planned)</span><div class="hs-ev"><b>GREEN×EXPO 2027 opens (until 26 Sep).</b><span class="hs-use">On the wall: Flowers and greenery, overlapping with next spring.</span></div><img class="hs-thumb" src="img/gen-s-spring.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">19 Mar 2027 (planned)</span><div class="hs-ev"><b>GREEN×EXPO 2027 opens (until 26 Sep).</b><span class="hs-use">On the wall: Flowers and greenery, overlapping with next spring.</span></div></li>
         </ol>
       </div>
     </div>
@@ -701,7 +848,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       <div class="hs-body">
         <h3 class="hs-name"><span class="hs-jp" lang="ja">夏</span>Summer</h3>
         <ol class="hs-list">
-          <li><span class="hs-date mono">2 Jun 1859 (old calendar)</span><div class="hs-ev"><b>The Port of Yokohama opens; 1 July in today’s calendar.</b><span class="hs-use">On the wall: The port, ships and meeting the world.</span></div><img class="hs-thumb" src="img/gen-f-bay.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">2 Jun 1859 (old calendar)</span><div class="hs-ev"><b>The Port of Yokohama opens; 1 July in today’s calendar.</b><span class="hs-use">On the wall: The port, ships and meeting the world.</span></div></li>
           <li><span class="hs-date mono">1869</span><div class="hs-ev"><b>“Aisukurin” on Bashamichi: Japan’s first ice cream.</b><span class="hs-use">On the wall: A sweet summer discovery; easy to play for humour.</span></div></li>
           <li><span class="hs-date mono">4 Jun 1870</span><div class="hs-ev"><b>Yamate Park opens; Yokohama is the birthplace of Western-style parks in Japan.</b><span class="hs-use">On the wall: Playing outdoors, a sense of openness.</span></div></li>
           <li><span class="hs-date mono">12 Jun 1872</span><div class="hs-ev"><b>Trial service between Shinagawa and Yokohama: the first day a train ran in Japan.</b><span class="hs-use">On the wall: A steam train running to the timetable; a natural partner for a clock.</span></div></li>
@@ -716,8 +863,8 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <li><span class="hs-date mono">14 Oct 1872</span><div class="hs-ev"><b>The Shimbashi–Yokohama railway officially opens (now Railway Day).</b><span class="hs-use">On the wall: Steam trains, and Japan opening up to the modern world.</span></div></li>
           <li><span class="hs-date mono">31 Oct 1872</span><div class="hs-ev"><b>Japan’s first gas lamps are lit on Bashamichi, drawing festival-like crowds.</b><span class="hs-use">On the wall: Light is the star; especially suited to projection mapping.</span></div></li>
           <li><span class="hs-date mono">17 Oct 1887</span><div class="hs-ev"><b>Japan’s first modern waterworks, with lion-head public taps.</b><span class="hs-use">On the wall: The surprising history of everyday water; the lion is easy to turn into a character.</span></div></li>
-          <li><span class="hs-date mono">30 Sep 1985</span><div class="hs-ev"><b>Sogo Yokohama opens (as “Yokohama Sogo”).</b><span class="hs-use">On the wall: Sogo’s own birthday; the clock started the same year.</span></div><img class="hs-thumb" src="img/gu-1988.jpg" alt="" loading="lazy"></li>
-          <li><span class="hs-date mono">27 Sep 1989</span><div class="hs-ev"><b>Yokohama Bay Bridge opens.</b><span class="hs-use">On the wall: A bridge that connects people.</span></div><img class="hs-thumb" src="img/gen-c-yokohama.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">30 Sep 1985</span><div class="hs-ev"><b>Sogo Yokohama opens (as “Yokohama Sogo”).</b><span class="hs-use">On the wall: Sogo’s own birthday; the clock started the same year.</span></div></li>
+          <li><span class="hs-date mono">27 Sep 1989</span><div class="hs-ev"><b>Yokohama Bay Bridge opens.</b><span class="hs-use">On the wall: A bridge that connects people.</span></div></li>
         </ol>
       </div>
     </div>
@@ -734,62 +881,154 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
-<!-- ================= MASTER CONCEPT ================= -->
-<section id="master">
+<!-- ================= TOWARD THE FUTURE ================= -->
+<section id="future">
+  <div class="wrap">
+    <div class="pr-future">
+      <span class="eyebrow">Note on the master · where the story goes</span>
+      <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
+      <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
+      <p class="pr-future-d">Yokohama’s history is the past, the three generations are the present, and the clock carries both forward.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RECOMMENDATION ================= -->
+<section id="recommendation" class="pr">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Master concept · Concept proposal (draft) · 27 Nov 2026</span>
-      <h2><span class="jp">マスターコンセプト</span>Bring the clock back as something people look forward to</h2>
-      <p class="lede">As Sogo Yokohama rebrands, we want to bring the B2F lobby clock back as something customers look forward to. This proposal sets out the concept behind it: who it is for, and what we want them to feel.</p>
-      <p class="ms-for">Prepared by Wild Tame Co., Ltd. for the Media Promotion Dept., Sogo &amp; Seibu.</p>
+      <span class="eyebrow">Wild Tame’s recommendation (first draft) · master slides 16–17</span>
+      <h2><span class="jp">案Bを全体の軸に。</span>Option B as the core, with Yokohama’s history every day</h2>
     </div>
-
-    <div class="ms-stats">
-      <div><span class="v">22.54M</span><span class="l">store visitors per year (FY2025)</span></div>
-      <div><span class="v">1.99M</span><span class="l">daily passengers at Yokohama Station, the 4th busiest in the world</span></div>
-      <div><span class="v">1985–2008</span><span class="l">the years the karakuri clock was running</span></div>
+    <div class="ms-rec">
+      <ul>
+        <li><span class="ms-tag">Core</span><b>B “We’ve walked with this clock. And we always will.”</b><span>The main idea. Brings three generations of memories and the rebranding into one message.</span></li>
+        <li><span class="ms-tag">Daily</span><b>A, reframed: Yokohama history</b><span>The past, present and future the clock has seen, told on the right day across the seasons.</span></li>
+      </ul>
     </div>
-    <p class="ms-src">Sources: Sogo &amp; Seibu Corporate Planning Dept. (May 2026); Sogo &amp; Seibu, Yokohama Store Projection Mapping Concept.</p>
-
-    <h3 class="ms-h">What we heard from Sogo &amp; Seibu</h3>
-    <ul class="ms-heard">
-      <li><b>Revival</b><span>Watching the karakuri clock and shopping with mum and the family.</span></li>
-      <li><b>Anticipation</b><span>Catching the karakuri clock before heading home.</span></li>
-      <li><b>Together</b><span>Walking alongside our customers.</span></li>
-      <li><b>Something of real value</b><span>Grounded in the Yokohama store rebranding and the Yokohama concept.</span></li>
-      <li><b>The world</b><span>The dolls-of-the-world clock, and world peace.</span></li>
-    </ul>
-
-    <div class="ms-part">
-      <p class="ms-num">01 · Audience</p>
-      <h3 class="ms-q">Who is it for?</h3>
-      <p class="ms-big">The kids who once looked up at that clock are now parents themselves.</p>
-      <p class="ms-body">The karakuri clock ran from 1985 to 2008. The children who watched it are now around 25 to 45, raising families of their own. Bringing it back is not just nostalgia. It is handing those memories on to the next generation.</p>
-      <div class="ms-aud">
-        <article><span class="ms-tag">Core</span><h4>Local families</h4><p>Parents, children and grandparents.</p><p class="ms-fact">Trade-area population of 1.22M by 2030, still growing to 2050.</p><p class="ms-voice">“The clock is back!” “Now I get to watch it with my kids.”</p></article>
-        <article><span class="ms-tag">Frequency</span><h4>Everyday regulars</h4><p>Commuters and food-floor shoppers.</p><p class="ms-fact">22.54M visitors a year; the food floor draws around 40%.</p><p class="ms-voice">“Let’s catch the clock before we head home.”</p></article>
-        <article><span class="ms-tag">Reach</span><h4>Visitors to the city</h4><p>Minato Mirai visitors and international tourists.</p><p class="ms-fact">82.6M visits a year to the Minato Mirai area.</p><p class="ms-voice">A sight you can only see here, no words needed.</p></article>
+    <div class="ms-prem one">
+      <div>
+        <h4>Premises</h4>
+        <ul>
+          <li><b>Every hour, 3 minutes at most.</b><span>It has to land instantly, even for passers-by.</span></li>
+          <li><b>The clock is the star.</b><span>The surrounding marble is dark, so colours sink.</span></li>
+          <li><b>Night test on site.</b><span>Check colour and contrast before deciding.</span></li>
+        </ul>
       </div>
-      <p class="ms-note">Building around local families also reaches the other two groups. Source: Sogo &amp; Seibu Corporate Planning Dept. (May 2026).</p>
     </div>
+    <p class="ms-note">Production methods, use of AI and budget will follow once the concept is agreed.</p>
+  </div>
+</section>
 
-    <div class="ms-part">
-      <p class="ms-num">02 · Feeling</p>
-      <h3 class="ms-q">What should people feel?</h3>
-      <ol class="ms-ppf">
-        <li><span class="ms-tag">Past</span><b>Revival</b><span>The clock we watched with mum and the family.</span></li>
-        <li><span class="ms-tag">Present</span><b>Anticipation</b><span>Catching it before heading home; something of real value.</span></li>
-        <li><span class="ms-tag">Future</span><b>Together</b><span>Walking alongside our customers, toward world peace.</span></li>
-      </ol>
-      <p class="ms-echo">Put together, this echoes Sogo &amp; Seibu’s own concept: <b>“Memories become the future”</b>.</p>
-      <p class="ms-big">Not an advert, but part of the city’s daily rhythm.</p>
-      <p class="ms-body">Not something you see once and forget, but something people come back for, every day, every season, every year. We believe that is the role this clock should play.</p>
+<!-- ================= 04 NEXT STEPS ================= -->
+<section id="next-steps" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">04 · Process · master slides 18–20</span>
+      <h2><span class="jp">進め方</span>Next steps</h2>
     </div>
+    <div class="ms-next">
+        <div class="ms-table-wrap">
+          <table class="ms-table">
+            <caption>Draft schedule</caption>
+            <tbody>
+              <tr><th>27 Nov</th><td>Concept proposal submitted (this document)</td><td>Wild Tame</td></tr>
+              <tr><th>Early Dec</th><td>Feedback and direction agreed</td><td>MP Dept.</td></tr>
+              <tr><th class="tbc">TBC</th><td>Night test on site (colour and contrast)</td><td>Store / Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Storyboards and style frames</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Production</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Submission to the MP Dept. for review</td><td>MP Dept.</td></tr>
+              <tr><th class="tbc">TBC</th><td>Delivery and installation at the store</td><td>Store / Wild Tame</td></tr>
+              <tr><th class="tbc">TBC</th><td>Launch</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>Points to confirm</h4>
+          <ol class="ms-confirm">
+            <li><b>Start season.</b><span>Which season Wild Tame’s work begins with.</span></li>
+            <li><b>Submission and review.</b><span>Submission dates to the MP Dept. and how long review takes.</span></li>
+            <li><b>Delivery.</b><span>Delivery date to the store and how files are loaded for playback.</span></li>
+            <li><b>Sound.</b><span>Whether chimes or music can be used.</span></li>
+            <li><b>Yokohama concept.</b><span>Sharing the store’s rebranding concept document.</span></li>
+          </ol>
+        </div>
+      </div>
+  </div>
+</section>
 
-    <div class="ms-part">
-      <p class="ms-num">03 · Concept</p>
-      <h3 class="ms-q">Three concept options</h3>
-      <div class="ms-opts">
+<!-- ================= MASTER SLIDES ================= -->
+<section id="slides" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The master · Projection mapping 2026 · WTSO2026111301</span>
+      <h2><span class="jp">マスタースライド</span>The master slides, with our notes</h2>
+      <p class="lede">These are the slides this page follows, in order, with the team’s sticky notes. Option A’s and Option C’s detail pages were taken out of the flow.</p>
+    </div>
+    <p class="deckall-hint">Scroll sideways through the slides. Click a slide to read it full size.</p>
+    <ol class="deckall">
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="0" aria-label="Enlarge master slide 1"><img src="img/board-01-t.jpg" alt="Master slide 1: Cover" loading="lazy"></button><span><b>01</b> Cover</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="1" aria-label="Enlarge master slide 2"><img src="img/board-02-t.jpg" alt="Master slide 2: Introduction" loading="lazy"></button><span><b>02</b> Introduction</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="2" aria-label="Enlarge master slide 3"><img src="img/board-03-t.jpg" alt="Master slide 3: What we heard from Sogo & Seibu" loading="lazy"></button><span><b>03</b> What we heard from Sogo & Seibu</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="3" aria-label="Enlarge master slide 4"><img src="img/board-04-t.jpg" alt="Master slide 4: Anticipation for Sogo starts at the entrance" loading="lazy"></button><span><b>04</b> Anticipation for Sogo starts at the entrance</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="4" aria-label="Enlarge master slide 5"><img src="img/board-05-t.jpg" alt="Master slide 5: Carrying “Memories become the future” forward" loading="lazy"></button><span><b>05</b> Carrying “Memories become the future” forward</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="5" aria-label="Enlarge master slide 6"><img src="img/board-06-t.jpg" alt="Master slide 6: 01 · Who is it for?" loading="lazy"></button><span><b>06</b> 01 · Who is it for?</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="6" aria-label="Enlarge master slide 7"><img src="img/board-07-t.jpg" alt="Master slide 7: The kids who once looked up at that clock are now parents" loading="lazy"></button><span><b>07</b> The kids who once looked up at that clock are now parents</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="7" aria-label="Enlarge master slide 8"><img src="img/board-08-t.jpg" alt="Master slide 8: Three audiences" loading="lazy"></button><span><b>08</b> Three audiences</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="8" aria-label="Enlarge master slide 9"><img src="img/board-09-t.jpg" alt="Master slide 9: 02 · What should people feel?" loading="lazy"></button><span><b>09</b> 02 · What should people feel?</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="9" aria-label="Enlarge master slide 10"><img src="img/board-10-t.jpg" alt="Master slide 10: Connecting past, present and future" loading="lazy"></button><span><b>10</b> Connecting past, present and future</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="10" aria-label="Enlarge master slide 11"><img src="img/board-11-t.jpg" alt="Master slide 11: Not an advert, but part of the city’s daily rhythm" loading="lazy"></button><span><b>11</b> Not an advert, but part of the city’s daily rhythm</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="11" aria-label="Enlarge master slide 12"><img src="img/board-12-t.jpg" alt="Master slide 12: 03 · Concept" loading="lazy"></button><span><b>12</b> 03 · Concept</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="12" aria-label="Enlarge master slide 13"><img src="img/board-13-t.jpg" alt="Master slide 13: Three concept options, with notes" loading="lazy"></button><span><b>13</b> Three concept options, with notes</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="13" aria-label="Enlarge master slide 14"><img src="img/board-14-t.jpg" alt="Master slide 14: Option B · the three-generation idea" loading="lazy"></button><span><b>14</b> Option B · the three-generation idea</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="14" aria-label="Enlarge master slide 15"><img src="img/board-15-t.jpg" alt="Master slide 15: Option B · Yokohama’s history, by season" loading="lazy"></button><span><b>15</b> Option B · Yokohama’s history, by season</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="15" aria-label="Enlarge master slide 16"><img src="img/board-16-t.jpg" alt="Master slide 16: Wild Tame’s recommendation, with notes" loading="lazy"></button><span><b>16</b> Wild Tame’s recommendation, with notes</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="16" aria-label="Enlarge master slide 17"><img src="img/board-17-t.jpg" alt="Master slide 17: Premises, with notes" loading="lazy"></button><span><b>17</b> Premises, with notes</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="17" aria-label="Enlarge master slide 18"><img src="img/board-18-t.jpg" alt="Master slide 18: 04 · Next steps" loading="lazy"></button><span><b>18</b> 04 · Next steps</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="18" aria-label="Enlarge master slide 19"><img src="img/board-19-t.jpg" alt="Master slide 19: Draft schedule" loading="lazy"></button><span><b>19</b> Draft schedule</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="19" aria-label="Enlarge master slide 20"><img src="img/board-20-t.jpg" alt="Master slide 20: Points to confirm" loading="lazy"></button><span><b>20</b> Points to confirm</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="20" aria-label="Enlarge master slide 21"><img src="img/board-21-t.jpg" alt="Master slide 21: Thank you" loading="lazy"></button><span><b>21</b> Thank you</span></li>
+    </ol>
+    <p class="cd-src">Source: Projection mapping 2026 · WTSO2026111301 (team board, 1 December 2026).</p>
+  </div>
+</section>
+
+<!-- ================= IDEATION ================= -->
+<section id="ideation">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Ideation · not in the current proposal</span>
+      <h2><span class="jp">アイデアの記録</span>Ideation</h2>
+      <p class="lede">Everything below is earlier work: the options and directions taken out in review, the first drafts, and the working material behind them. It stays for reference. The proposal above is the master.</p>
+    </div>
+    <ul class="idea-index">
+      <li><a href="#draft-options">27 Nov draft: three options</a></li>
+      <li><a href="#options">Options 01–02</a></li>
+      <li><a href="#concept">Earlier Japanese draft</a></li>
+      <li><a href="#frames">Concept frames</a></li>
+      <li><a href="#directions">Directions A–G</a></li>
+      <li><a href="#shadow-seasons">Shadow seasons</a></li>
+      <li><a href="#day">A day of shows</a></li>
+      <li><a href="#play">Wall simulator</a></li>
+      <li><a href="#characters">Characters</a></li>
+      <li><a href="#brief">Client brief</a></li>
+      <li><a href="#season">Season roadmap</a></li>
+      <li><a href="#site">Site and spec</a></li>
+      <li><a href="#refs">References</a></li>
+      <li><a href="#next">18 Nov next steps</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= IDEATION · 27 NOV DRAFT ================= -->
+<section id="draft-options">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Ideation · 27 Nov draft as first submitted</span>
+      <h2><span class="jp">初稿の3案</span>The three options as first written</h2>
+      <p class="lede">The 27 Nov draft offered three options and three creative directions. In review, Option B became the main idea and Option A became the Yokohama history. Option A’s meeting story, Option C and the three directions were taken out.</p>
+    </div>
+    <div class="ms-opts">
         <article class="ms-opt">
           <img src="img/gen-o1-door-v4.jpg" alt="Option A concept frame: a door of projected light opens over the real clock and a silhouette in a red beret steps out" loading="lazy">
           <span class="ms-tag">Option A</span>
@@ -871,42 +1110,8 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <a class="ms-link" href="#directions">See the directions</a>
         </div>
       </div>
-      <p class="ms-note">Production methods, use of AI and budget will follow once the concept is agreed.</p>
-    </div>
 
-    <div class="ms-part">
-      <p class="ms-num">04 · Process</p>
-      <h3 class="ms-q">Next steps</h3>
-      <div class="ms-next">
-        <div class="ms-table-wrap">
-          <table class="ms-table">
-            <caption>Draft schedule</caption>
-            <tbody>
-              <tr><th>27 Nov</th><td>Concept proposal submitted (this document)</td><td>Wild Tame</td></tr>
-              <tr><th>Early Dec</th><td>Feedback and direction agreed</td><td>MP Dept.</td></tr>
-              <tr><th class="tbc">TBC</th><td>Night test on site (colour and contrast)</td><td>Store / Wild Tame</td></tr>
-              <tr><th class="tbc">TBC</th><td>Storyboards and style frames</td><td>Wild Tame</td></tr>
-              <tr><th class="tbc">TBC</th><td>Production</td><td>Wild Tame</td></tr>
-              <tr><th class="tbc">TBC</th><td>Submission to the MP Dept. for review</td><td>MP Dept.</td></tr>
-              <tr><th class="tbc">TBC</th><td>Delivery and installation at the store</td><td>Store / Wild Tame</td></tr>
-              <tr><th class="tbc">TBC</th><td>Launch</td><td></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <h4>Points to confirm</h4>
-          <ol class="ms-confirm">
-            <li><b>Start season.</b><span>Which season Wild Tame’s work begins with.</span></li>
-            <li><b>Submission and review.</b><span>Submission dates to the MP Dept. and how long review takes.</span></li>
-            <li><b>Delivery.</b><span>Delivery date to the store and how files are loaded for playback.</span></li>
-            <li><b>Sound.</b><span>Whether chimes or music can be used.</span></li>
-            <li><b>Yokohama concept.</b><span>Sharing the store’s rebranding concept document.</span></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-
-    <h3 class="cd-h">The proposal, all 20 pages</h3>
+    <h3 class="cd-h">The 27 Nov draft, all 20 pages</h3>
     <p class="deckall-hint">Scroll sideways through the pages. Click a page to read it full size.</p>
     <ol class="deckall">
         <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="0" aria-label="Enlarge proposal page 1"><img src="img/master-01-t.jpg" alt="Proposal page 1: Cover" loading="lazy"></button><span><b>01</b> Cover</span></li>
@@ -934,214 +1139,13 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
-<!-- ================= CONCEPT FRAMES ================= -->
-<section id="frames">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Concept frames · generated on the client's lobby photo</span>
-      <h2><span class="jp">実際の壁で見る</span>Same wall, new hour</h2>
-      <p class="lede">Drag the slider to compare the lobby today with each idea projected onto it. These are 1k drafts for internal review, made in Magnific from the photo in the client deck. They show mood and scale, not final art.</p>
-    </div>
-    <div class="frames-grid">
-      <div>
-        <div class="compare" id="compare">
-          <img src="img/lobby.jpg" alt="The lobby today, lights on, no projection">
-          <img class="after" id="cmpAfter" src="img/gen-hero.jpg" alt="">
-          <span class="handle"></span>
-          <span class="lbl l">Today</span><span class="lbl r" id="cmpLbl">Concept</span>
-          <input type="range" id="cmpRange" min="0" max="100" value="38" aria-label="Compare today with the concept">
-        </div>
-        <p class="frame-note" id="frameNote"></p>
-      </div>
-      <div class="frame-list" id="frameList" role="group" aria-label="Concept frames"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= BRIEF ================= -->
-<section id="brief">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">What Sogo asked for</span>
-      <h2><span class="jp">クライアントの言葉</span>A clock people come back to see</h2>
-      <p class="lede">The client deck frames the wall around four words and a target: turn the big clock into the area's landmark and keep it fresh with seasonal content so people visit more often.</p>
-    </div>
-    <div class="keys">
-      <div class="key"><span class="w">MEMORY</span><span class="j">思い出・懐かしさ</span><p>Memories and nostalgia. Many visitors watched the clock as children.</p></div>
-      <div class="key"><span class="w">MAGIC</span><span class="j">驚き・ファンタジー</span><p>Wonder and fantasy. Something you did not expect a wall to do.</p></div>
-      <div class="key"><span class="w">MAGNET</span><span class="j">集客・街のシンボル</span><p>A gathering place and a symbol for Yokohama that pulls people across generations.</p></div>
-      <div class="key"><span class="w">SEASON</span><span class="j">季節・来店動機</span><p>Seasonal moments that give people a reason to come back.</p></div>
-    </div>
-    <div class="voices" aria-label="Customer voices from the client deck">
-      <span class="voice">「からくり時計を復活させて」</span>
-      <span class="voice">「子どもの頃よく見ていた」</span>
-      <span class="voice">「初めての百貨店の思い出がからくり時計」</span>
-      <span class="voice">「イッツ・ア・スモールワールドが好きだった」</span>
-    </div>
-    <div class="numbers">
-      <div class="num"><span class="v">+100,000</span><span class="l">annual visitors, client target</span></div>
-      <div class="num"><span class="v">¥130m</span><span class="l">annual sales impact (income +¥25m)</span></div>
-      <div class="num"><span class="v">~40m</span><span class="l">entrance passers-by a year</span></div>
-      <div class="num"><span class="v">5 yrs</span><span class="l">projector service life, permanent install</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SEASONS ================= -->
-<section id="season">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Where the wall is now</span>
-      <h2><span class="jp">季節のロードマップ</span>Christmas is live. Spring is ours.</h2>
-    </div>
-    <div class="season">
-      <div class="s-item live"><span class="s-dot">12</span><span class="when">1–25 Dec 2026</span><span class="pill live">Live</span><p>からくり時計の中のクリスマス工房, a Christmas workshop inside the clock.</p></div>
-      <div class="s-item"><span class="s-dot">1</span><span class="when">Jan–Feb 2027</span><span class="pill plan">Client plan</span><p>Chocolate Paradise, a Valentine's theme.</p></div>
-      <div class="s-item"><span class="s-dot">3</span><span class="when">From Mar 2027</span><span class="pill plan">Client plan</span><p>Floral, tying in with GREEN×EXPO 2027.</p></div>
-      <div class="s-item us"><span class="s-dot">↗</span><span class="when">Spring 2027 →</span><span class="pill us">Our pitch</span><p>A repeatable, low-cost format that can carry any season after. <a href="#shadow-seasons">See it through the year</a>.</p></div>
-    </div>
-    <div class="xmas">
-      <img src="img/xmas-workshop.jpg" alt="Key visual for the Christmas show: the Seiko clock surrounded by gears, elves, Santa's sleigh and a fairy in a snowy night scene" loading="lazy">
-      <div class="chapters">
-        <div><b>からくり時計の目覚め</b><span>The clock wakes up after a long sleep, gears turn, the elves arrive.</span></div>
-        <div><b>クリスマス工房のにぎわい</b><span>A workshop opens inside the clock; presents are built and carried off.</span></div>
-        <div><b>サンタクロースの旅立ち</b><span>Snow falls and Santa leaves for the night sky. Free to watch.</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SITE ================= -->
-<section id="site">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">The wall we are painting with light</span>
-      <h2><span class="jp">会場と制約</span>Dark marble, no speakers, a timer</h2>
-      <p class="lede">Tap the markers. The clock is the main stage: the marble around it is dark and orange and soaks up light, so contrast drops the further we move from the clock.</p>
-    </div>
-    <div class="site-grid">
-      <div>
-        <div class="photo" id="photo">
-          <img src="img/lobby.jpg" alt="Sogo Yokohama B2 lobby: the square Seiko clock on a brown marble wall at left, a column, and the long marble band with the SOGO logo above the entrance at right" loading="lazy">
-          <button class="hot" type="button" style="left:17.5%;top:33%" data-k="clock" aria-pressed="true" aria-label="The clock">1</button>
-          <button class="hot" type="button" style="left:34.7%;top:58%" data-k="column" aria-pressed="false" aria-label="The column">2</button>
-          <button class="hot" type="button" style="left:60%;top:39%" data-k="band" aria-pressed="false" aria-label="The SOGO band">3</button>
-          <button class="hot" type="button" style="left:74%;top:40%" data-k="logo" aria-pressed="false" aria-label="The SOGO logo">4</button>
-          <button class="hot" type="button" style="left:52.5%;top:56%" data-k="screen" aria-pressed="false" aria-label="Directory screen">5</button>
-        </div>
-        <div class="hot-note" id="hotnote" aria-live="polite"></div>
-      </div>
-      <div class="stack">
-        <h3>Delivery spec</h3>
-        <table class="specs">
-          <tr><th>File</th><td class="mono">MP4</td></tr>
-          <tr><th>Resolution</th><td class="mono">1920×1080 per projector</td></tr>
-          <tr><th>Projectors</th><td><span class="mono">3 ×</span> Panasonic PT-REZ15JLB, 1-chip DLP laser, <span class="mono">15,000 lm</span></td></tr>
-          <tr><th>Total canvas</th><td class="mono">5760 px · 16,000 mm</td></tr>
-          <tr><th>Grid cell</th><td class="mono">800 × 500 mm</td></tr>
-          <tr><th>Show length</th><td>About 3 minutes, hourly on a timer</td></tr>
-          <tr><th>Audio</th><td>None on site. Hourly chime is the only cue.</td></tr>
-          <tr><th>Rig</th><td>Ceiling mounted. Maintained by Success Co.</td></tr>
-        </table>
-        <img src="img/projector-plan.jpg" alt="Plan view: three projectors on the ceiling grid aiming at the curved clock wall and the straight SOGO wall" loading="lazy" style="border-radius:6px;background:#fff">
-      </div>
-    </div>
-
-    <div class="rules">
-      <div class="stack">
-        <h3>Palette rule: white and blue read, green and orange vanish</h3>
-        <p class="lede" style="font-size:15px">Each swatch is light projected onto a strip of the orange-brown marble. The team's rule from the session is to lead with high-contrast whites and blues. Confirm with a night test on site.</p>
-        <div class="swatches" id="swatches"></div>
-      </div>
-      <ul class="constraints">
-        <li><span>Surface</span><span>Clock is the primary stage. White cloth or paper over the walls could lift contrast, but the SOGO mark must stay uncovered.</span></li>
-        <li><span>Sound</span><span>No output on site. Story, pacing and jokes have to work silently.</span></li>
-        <li><span>Playback</span><span>Automated timer run by Sogo's rigging and projection contractor. We need their composition template.</span></li>
-        <li><span>Testing</span><span>Night test on site to check real contrast against the lobby lights.</span></li>
-        <li><span>Budget</span><span>No cap given. We show three tiers per direction.</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DIRECTIONS ================= -->
-<section id="directions">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Seven directions, each in three tiers</span>
-      <h2><span class="jp">提案の方向性</span>Made by hand, played by the hour</h2>
-      <p class="lede">A to C came out of the 18 Nov session. D to G are four more from creative direction, each aimed at a different word in the brief. All seven are built from real materials or real footage shot in camera, not CGI animation. That keeps cost per film low enough to make many short films instead of one expensive loop, and it reads as handmade to people tired of AI and CG.</p>
-    </div>
-    <div class="dir-tabs" role="tablist" aria-label="Pitch directions">
-      <button class="dir-tab" role="tab" id="tab-tactile" data-dir="tactile" aria-selected="true" aria-controls="dirpanel"><span class="k">Direction A</span><span class="t">Tactile Clock</span><span class="s">Paper, sand, fabric and blocks</span></button>
-      <button class="dir-tab" role="tab" id="tab-oddball" data-dir="oddball" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction B</span><span class="t">Oddball Hours</span><span class="s">A different surprise every hour</span></button>
-      <button class="dir-tab" role="tab" id="tab-shadow" data-dir="shadow" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction C</span><span class="t">Shadow Play</span><span class="s">Hand shadows that turn real</span></button>
-      <button class="dir-tab" role="tab" id="tab-memory" data-dir="memory" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction D · new</span><span class="t">Blueprint of Memory</span><span class="s">Cyanotype archive, one year an hour</span></button>
-      <button class="dir-tab" role="tab" id="tab-hands" data-dir="hands" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction E · new</span><span class="t">Hands of the Hour</span><span class="s">Store craftspeople, magnified</span></button>
-      <button class="dir-tab" role="tab" id="tab-bay" data-dir="bay" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction F · new</span><span class="t">Window to the Bay</span><span class="s">A paper port behind the wall</span></button>
-      <button class="dir-tab" role="tab" id="tab-hello" data-dir="hello" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction G · new</span><span class="t">The Wall Says Hello</span><span class="s">The building greets you by the hour</span></button>
-    </div>
-    <div id="dirpanel" role="tabpanel" aria-labelledby="tab-tactile"></div>
-  </div>
-</section>
-
-<!-- ================= SHADOW SEASONS ================= -->
-<section id="shadow-seasons">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Direction C, carried through the year</span>
-      <h2><span class="jp">影絵の四季</span>A shadow on the wall, the season in the clock</h2>
-      <p class="lede">One format for every season. A shadow made by real hands, or a cut-paper puppet on a rod, travels along the lit band toward the clock. Inside the clock face it turns into the real thing in full colour. Only the shadow and the reveal change, so each new season is a short shoot, not a new production. Pick a month.</p>
-    </div>
-    <div class="months" role="tablist" aria-label="Seasons" id="months"></div>
-    <div class="season-stage">
-      <img id="seasonImg" src="img/gen-s-spring.jpg" alt="">
-      <div class="season-card stack" id="seasonCard" aria-live="polite"></div>
-    </div>
-    <div class="season-strip" id="seasonStrip" aria-label="All seasons"></div>
-  </div>
-</section>
-
-<!-- ================= DAY ================= -->
-<section id="day">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Many films, one wall</span>
-      <h2><span class="jp">一日の上映</span>A different three minutes every hour</h2>
-      <p class="lede">We chose a multi-film day over a single repeating loop. If 14:00 is not the same as 11:00, people time their visit, come back, and post what they saw. Pick an hour; the lineup follows the direction selected above. Hours with a blue dot have a concept frame. Titles are a first draft.</p>
-    </div>
-    <div class="day-scroll"><div class="day" id="dayrow" role="group" aria-label="Hourly shows"></div></div>
-    <div class="slot-detail" id="slotdetail" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- ================= CHARACTERS ================= -->
-<section id="characters">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">What we are advising against</span>
-      <h2><span class="jp">キャラクター案について</span>Why we are not leading with characters</h2>
-      <p class="lede">We looked hard at character animation. Twelve distinct three-minute character films would need specialist freelance animators and cost far more per minute than the directions above.</p>
-    </div>
-    <div class="verdicts">
-      <div class="verdict"><span class="tag no">Advise against</span><h3>A family's day</h3><p>A household moving through morning, afternoon and evening. Relatable, but complex, expensive and less magnetic.</p></div>
-      <div class="verdict"><span class="tag no">Advise against</span><h3>One mascot</h3><p>Fatigue sets in across seasons, and a client may adopt the mascot permanently, which limits every season after.</p></div>
-      <div class="verdict"><span class="tag maybe">If mandated</span><h3>A cast of 5–10 creatures</h3><p>Unrelated personas rotating by hour, in the spirit of an ensemble kids' show. Simple sketch style, sub-minute bits, interacting with products.</p></div>
-      <div class="verdict"><span class="tag no">Advise against</span><h3>Rebuilding the old karakuri</h3><p>Copying the original or "It's a Small World" mechanics carries copyright risk and invites comparison with the original.</p></div>
-      <div class="verdict"><span class="tag no">Advise against</span><h3>Physical puppets</h3><p>¥100–120k per puppet, set building, and puppets lose contrast on dark marble. Flat 2D or cut paper does better.</p></div>
-      <div class="verdict"><span class="tag later">Later phase</span><h3>Live interaction</h3><p>QR-code Tanabata wishes or a live camera feed need an engineering partner we do not have for spring.</p></div>
-    </div>
-    <p class="callout">If characters are required, we recommend one repeating hourly loop rather than a different film each hour. Direction G is the one character idea we would back: the building itself is the face, so there is no separate mascot to tire of.</p>
-  </div>
-</section>
-
 <!-- ================= OPTIONS 01–02 ================= -->
 <section id="options">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">Two story options</span>
       <h2><span class="jp">ストーリー案</span>Two stories for the clock</h2>
-      <p class="lede">Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below. In the master concept, Option 01 is the story example for Option A and Option 02 is the expression example for Option B.</p>
+      <p class="lede">Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below. In the 27 Nov draft, Option 01 was the story example for Option A and Option 02 the expression example for Option B.</p>
     </div>
 
     <article class="opt" id="opt-01">
@@ -1349,6 +1353,81 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
+<!-- ================= CONCEPT FRAMES ================= -->
+<section id="frames">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Concept frames · generated on the client's lobby photo</span>
+      <h2><span class="jp">実際の壁で見る</span>Same wall, new hour</h2>
+      <p class="lede">Drag the slider to compare the lobby today with each idea projected onto it. These are 1k drafts for internal review, made in Magnific from the photo in the client deck. They show mood and scale, not final art.</p>
+    </div>
+    <div class="frames-grid">
+      <div>
+        <div class="compare" id="compare">
+          <img src="img/lobby.jpg" alt="The lobby today, lights on, no projection">
+          <img class="after" id="cmpAfter" src="img/gen-hero.jpg" alt="">
+          <span class="handle"></span>
+          <span class="lbl l">Today</span><span class="lbl r" id="cmpLbl">Concept</span>
+          <input type="range" id="cmpRange" min="0" max="100" value="38" aria-label="Compare today with the concept">
+        </div>
+        <p class="frame-note" id="frameNote"></p>
+      </div>
+      <div class="frame-list" id="frameList" role="group" aria-label="Concept frames"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIRECTIONS ================= -->
+<section id="directions">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Seven directions, each in three tiers</span>
+      <h2><span class="jp">提案の方向性</span>Made by hand, played by the hour</h2>
+      <p class="lede">A to C came out of the 18 Nov session. D to G are four more from creative direction, each aimed at a different word in the brief. All seven are built from real materials or real footage shot in camera, not CGI animation. That keeps cost per film low enough to make many short films instead of one expensive loop, and it reads as handmade to people tired of AI and CG.</p>
+    </div>
+    <div class="dir-tabs" role="tablist" aria-label="Pitch directions">
+      <button class="dir-tab" role="tab" id="tab-tactile" data-dir="tactile" aria-selected="true" aria-controls="dirpanel"><span class="k">Direction A</span><span class="t">Tactile Clock</span><span class="s">Paper, sand, fabric and blocks</span></button>
+      <button class="dir-tab" role="tab" id="tab-oddball" data-dir="oddball" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction B</span><span class="t">Oddball Hours</span><span class="s">A different surprise every hour</span></button>
+      <button class="dir-tab" role="tab" id="tab-shadow" data-dir="shadow" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction C</span><span class="t">Shadow Play</span><span class="s">Hand shadows that turn real</span></button>
+      <button class="dir-tab" role="tab" id="tab-memory" data-dir="memory" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction D · new</span><span class="t">Blueprint of Memory</span><span class="s">Cyanotype archive, one year an hour</span></button>
+      <button class="dir-tab" role="tab" id="tab-hands" data-dir="hands" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction E · new</span><span class="t">Hands of the Hour</span><span class="s">Store craftspeople, magnified</span></button>
+      <button class="dir-tab" role="tab" id="tab-bay" data-dir="bay" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction F · new</span><span class="t">Window to the Bay</span><span class="s">A paper port behind the wall</span></button>
+      <button class="dir-tab" role="tab" id="tab-hello" data-dir="hello" aria-selected="false" aria-controls="dirpanel"><span class="k">Direction G · new</span><span class="t">The Wall Says Hello</span><span class="s">The building greets you by the hour</span></button>
+    </div>
+    <div id="dirpanel" role="tabpanel" aria-labelledby="tab-tactile"></div>
+  </div>
+</section>
+
+<!-- ================= SHADOW SEASONS ================= -->
+<section id="shadow-seasons">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Direction C, carried through the year</span>
+      <h2><span class="jp">影絵の四季</span>A shadow on the wall, the season in the clock</h2>
+      <p class="lede">One format for every season. A shadow made by real hands, or a cut-paper puppet on a rod, travels along the lit band toward the clock. Inside the clock face it turns into the real thing in full colour. Only the shadow and the reveal change, so each new season is a short shoot, not a new production. Pick a month.</p>
+    </div>
+    <div class="months" role="tablist" aria-label="Seasons" id="months"></div>
+    <div class="season-stage">
+      <img id="seasonImg" src="img/gen-s-spring.jpg" alt="">
+      <div class="season-card stack" id="seasonCard" aria-live="polite"></div>
+    </div>
+    <div class="season-strip" id="seasonStrip" aria-label="All seasons"></div>
+  </div>
+</section>
+
+<!-- ================= DAY ================= -->
+<section id="day">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Many films, one wall</span>
+      <h2><span class="jp">一日の上映</span>A different three minutes every hour</h2>
+      <p class="lede">We chose a multi-film day over a single repeating loop. If 14:00 is not the same as 11:00, people time their visit, come back, and post what they saw. Pick an hour; the lineup follows the direction selected above. Hours with a blue dot have a concept frame. Titles are a first draft.</p>
+    </div>
+    <div class="day-scroll"><div class="day" id="dayrow" role="group" aria-label="Hourly shows"></div></div>
+    <div class="slot-detail" id="slotdetail" aria-live="polite"></div>
+  </div>
+</section>
+
 <!-- ================= WALL SIMULATOR ================= -->
 <section id="play">
   <div class="wrap">
@@ -1370,6 +1449,132 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </div>
       <div class="sim-scroll"><canvas id="wall" width="1600" height="300" aria-label="Simulated lobby wall with the clock on the left and the SOGO band on the right, showing the selected concept"></canvas></div>
       <p class="sim-caption" id="simcap">Sketch of the wall, not to finish. The clock hands show the real time in Yokohama.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHARACTERS ================= -->
+<section id="characters">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What we are advising against</span>
+      <h2><span class="jp">キャラクター案について</span>Why we are not leading with characters</h2>
+      <p class="lede">We looked hard at character animation. Twelve distinct three-minute character films would need specialist freelance animators and cost far more per minute than the directions above.</p>
+    </div>
+    <div class="verdicts">
+      <div class="verdict"><span class="tag no">Advise against</span><h3>A family's day</h3><p>A household moving through morning, afternoon and evening. Relatable, but complex, expensive and less magnetic.</p></div>
+      <div class="verdict"><span class="tag no">Advise against</span><h3>One mascot</h3><p>Fatigue sets in across seasons, and a client may adopt the mascot permanently, which limits every season after.</p></div>
+      <div class="verdict"><span class="tag maybe">If mandated</span><h3>A cast of 5–10 creatures</h3><p>Unrelated personas rotating by hour, in the spirit of an ensemble kids' show. Simple sketch style, sub-minute bits, interacting with products.</p></div>
+      <div class="verdict"><span class="tag no">Advise against</span><h3>Rebuilding the old karakuri</h3><p>Copying the original or "It's a Small World" mechanics carries copyright risk and invites comparison with the original.</p></div>
+      <div class="verdict"><span class="tag no">Advise against</span><h3>Physical puppets</h3><p>¥100–120k per puppet, set building, and puppets lose contrast on dark marble. Flat 2D or cut paper does better.</p></div>
+      <div class="verdict"><span class="tag later">Later phase</span><h3>Live interaction</h3><p>QR-code Tanabata wishes or a live camera feed need an engineering partner we do not have for spring.</p></div>
+    </div>
+    <p class="callout">If characters are required, we recommend one repeating hourly loop rather than a different film each hour. Direction G is the one character idea we would back: the building itself is the face, so there is no separate mascot to tire of.</p>
+  </div>
+</section>
+
+<!-- ================= BRIEF ================= -->
+<section id="brief">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What Sogo asked for</span>
+      <h2><span class="jp">クライアントの言葉</span>A clock people come back to see</h2>
+      <p class="lede">The client deck frames the wall around four words and a target: turn the big clock into the area's landmark and keep it fresh with seasonal content so people visit more often.</p>
+    </div>
+    <div class="keys">
+      <div class="key"><span class="w">MEMORY</span><span class="j">思い出・懐かしさ</span><p>Memories and nostalgia. Many visitors watched the clock as children.</p></div>
+      <div class="key"><span class="w">MAGIC</span><span class="j">驚き・ファンタジー</span><p>Wonder and fantasy. Something you did not expect a wall to do.</p></div>
+      <div class="key"><span class="w">MAGNET</span><span class="j">集客・街のシンボル</span><p>A gathering place and a symbol for Yokohama that pulls people across generations.</p></div>
+      <div class="key"><span class="w">SEASON</span><span class="j">季節・来店動機</span><p>Seasonal moments that give people a reason to come back.</p></div>
+    </div>
+    <div class="voices" aria-label="Customer voices from the client deck">
+      <span class="voice">「からくり時計を復活させて」</span>
+      <span class="voice">「子どもの頃よく見ていた」</span>
+      <span class="voice">「初めての百貨店の思い出がからくり時計」</span>
+      <span class="voice">「イッツ・ア・スモールワールドが好きだった」</span>
+    </div>
+    <div class="numbers">
+      <div class="num"><span class="v">+100,000</span><span class="l">annual visitors, client target</span></div>
+      <div class="num"><span class="v">¥130m</span><span class="l">annual sales impact (income +¥25m)</span></div>
+      <div class="num"><span class="v">~40m</span><span class="l">entrance passers-by a year</span></div>
+      <div class="num"><span class="v">5 yrs</span><span class="l">projector service life, permanent install</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEASONS ================= -->
+<section id="season">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Where the wall is now</span>
+      <h2><span class="jp">季節のロードマップ</span>Christmas is live. Spring is ours.</h2>
+    </div>
+    <div class="season">
+      <div class="s-item live"><span class="s-dot">12</span><span class="when">1–25 Dec 2026</span><span class="pill live">Live</span><p>からくり時計の中のクリスマス工房, a Christmas workshop inside the clock.</p></div>
+      <div class="s-item"><span class="s-dot">1</span><span class="when">Jan–Feb 2027</span><span class="pill plan">Client plan</span><p>Chocolate Paradise, a Valentine's theme.</p></div>
+      <div class="s-item"><span class="s-dot">3</span><span class="when">From Mar 2027</span><span class="pill plan">Client plan</span><p>Floral, tying in with GREEN×EXPO 2027.</p></div>
+      <div class="s-item us"><span class="s-dot">↗</span><span class="when">Spring 2027 →</span><span class="pill us">Our pitch</span><p>A repeatable, low-cost format that can carry any season after. <a href="#shadow-seasons">See it through the year</a>.</p></div>
+    </div>
+    <div class="xmas">
+      <img src="img/xmas-workshop.jpg" alt="Key visual for the Christmas show: the Seiko clock surrounded by gears, elves, Santa's sleigh and a fairy in a snowy night scene" loading="lazy">
+      <div class="chapters">
+        <div><b>からくり時計の目覚め</b><span>The clock wakes up after a long sleep, gears turn, the elves arrive.</span></div>
+        <div><b>クリスマス工房のにぎわい</b><span>A workshop opens inside the clock; presents are built and carried off.</span></div>
+        <div><b>サンタクロースの旅立ち</b><span>Snow falls and Santa leaves for the night sky. Free to watch.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SITE ================= -->
+<section id="site">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The wall we are painting with light</span>
+      <h2><span class="jp">会場と制約</span>Dark marble, no speakers, a timer</h2>
+      <p class="lede">Tap the markers. The clock is the main stage: the marble around it is dark and orange and soaks up light, so contrast drops the further we move from the clock.</p>
+    </div>
+    <div class="site-grid">
+      <div>
+        <div class="photo" id="photo">
+          <img src="img/lobby.jpg" alt="Sogo Yokohama B2 lobby: the square Seiko clock on a brown marble wall at left, a column, and the long marble band with the SOGO logo above the entrance at right" loading="lazy">
+          <button class="hot" type="button" style="left:17.5%;top:33%" data-k="clock" aria-pressed="true" aria-label="The clock">1</button>
+          <button class="hot" type="button" style="left:34.7%;top:58%" data-k="column" aria-pressed="false" aria-label="The column">2</button>
+          <button class="hot" type="button" style="left:60%;top:39%" data-k="band" aria-pressed="false" aria-label="The SOGO band">3</button>
+          <button class="hot" type="button" style="left:74%;top:40%" data-k="logo" aria-pressed="false" aria-label="The SOGO logo">4</button>
+          <button class="hot" type="button" style="left:52.5%;top:56%" data-k="screen" aria-pressed="false" aria-label="Directory screen">5</button>
+        </div>
+        <div class="hot-note" id="hotnote" aria-live="polite"></div>
+      </div>
+      <div class="stack">
+        <h3>Delivery spec</h3>
+        <table class="specs">
+          <tr><th>File</th><td class="mono">MP4</td></tr>
+          <tr><th>Resolution</th><td class="mono">1920×1080 per projector</td></tr>
+          <tr><th>Projectors</th><td><span class="mono">3 ×</span> Panasonic PT-REZ15JLB, 1-chip DLP laser, <span class="mono">15,000 lm</span></td></tr>
+          <tr><th>Total canvas</th><td class="mono">5760 px · 16,000 mm</td></tr>
+          <tr><th>Grid cell</th><td class="mono">800 × 500 mm</td></tr>
+          <tr><th>Show length</th><td>About 3 minutes, hourly on a timer</td></tr>
+          <tr><th>Audio</th><td>None on site. Hourly chime is the only cue.</td></tr>
+          <tr><th>Rig</th><td>Ceiling mounted. Maintained by Success Co.</td></tr>
+        </table>
+        <img src="img/projector-plan.jpg" alt="Plan view: three projectors on the ceiling grid aiming at the curved clock wall and the straight SOGO wall" loading="lazy" style="border-radius:6px;background:#fff">
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="stack">
+        <h3>Palette rule: white and blue read, green and orange vanish</h3>
+        <p class="lede" style="font-size:15px">Each swatch is light projected onto a strip of the orange-brown marble. The team's rule from the session is to lead with high-contrast whites and blues. Confirm with a night test on site.</p>
+        <div class="swatches" id="swatches"></div>
+      </div>
+      <ul class="constraints">
+        <li><span>Surface</span><span>Clock is the primary stage. White cloth or paper over the walls could lift contrast, but the SOGO mark must stay uncovered.</span></li>
+        <li><span>Sound</span><span>No output on site. Story, pacing and jokes have to work silently.</span></li>
+        <li><span>Playback</span><span>Automated timer run by Sogo's rigging and projection contractor. We need their composition template.</span></li>
+        <li><span>Testing</span><span>Night test on site to check real contrast against the lobby lights.</span></li>
+        <li><span>Budget</span><span>No cap given. We show three tiers per direction.</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -2038,6 +2243,29 @@ setDir(dir);
     {src:'img/deck-12.png',cap:'Concept deck, page 12 · Option 02: why it works'},
     {src:'img/deck-13.png',cap:'Concept deck, page 13 · Reference: three other directions'},
     {src:'img/deck-14.png',cap:'Concept deck, page 14 · Next steps'}
+    ],
+    board:[
+      {src:'img/board-01.jpg',cap:'Master slide 1 · Cover'},
+      {src:'img/board-02.jpg',cap:'Master slide 2 · Introduction'},
+      {src:'img/board-03.jpg',cap:'Master slide 3 · What we heard from Sogo & Seibu'},
+      {src:'img/board-04.jpg',cap:'Master slide 4 · Anticipation for Sogo starts at the entrance'},
+      {src:'img/board-05.jpg',cap:'Master slide 5 · Carrying “Memories become the future” forward'},
+      {src:'img/board-06.jpg',cap:'Master slide 6 · 01 · Who is it for?'},
+      {src:'img/board-07.jpg',cap:'Master slide 7 · The kids who once looked up at that clock are now parents'},
+      {src:'img/board-08.jpg',cap:'Master slide 8 · Three audiences'},
+      {src:'img/board-09.jpg',cap:'Master slide 9 · 02 · What should people feel?'},
+      {src:'img/board-10.jpg',cap:'Master slide 10 · Connecting past, present and future'},
+      {src:'img/board-11.jpg',cap:'Master slide 11 · Not an advert, but part of the city’s daily rhythm'},
+      {src:'img/board-12.jpg',cap:'Master slide 12 · 03 · Concept'},
+      {src:'img/board-13.jpg',cap:'Master slide 13 · Three concept options, with notes'},
+      {src:'img/board-14.jpg',cap:'Master slide 14 · Option B · the three-generation idea'},
+      {src:'img/board-15.jpg',cap:'Master slide 15 · Option B · Yokohama’s history, by season'},
+      {src:'img/board-16.jpg',cap:'Master slide 16 · Wild Tame’s recommendation, with notes'},
+      {src:'img/board-17.jpg',cap:'Master slide 17 · Premises, with notes'},
+      {src:'img/board-18.jpg',cap:'Master slide 18 · 04 · Next steps'},
+      {src:'img/board-19.jpg',cap:'Master slide 19 · Draft schedule'},
+      {src:'img/board-20.jpg',cap:'Master slide 20 · Points to confirm'},
+      {src:'img/board-21.jpg',cap:'Master slide 21 · Thank you'}
     ],
     master:[
       {src:'img/master-01.png',cap:'Concept proposal, page 1 · Cover'},

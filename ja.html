@@ -26,6 +26,8 @@
   --muted:#67748a;
   --line:#dce3ed;
   --ok:#23825a; --warn:#a46c12; --no:#bf4536;
+  --note:#fff4b8;       /* sticky-note yellow: notes taken from the master board */
+  --note-ink:#6b5300;
   --f-jp:"Shippori Mincho B1","Hiragino Mincho ProN","Yu Mincho",serif;
   --f-display:"Bodoni Moda","Didot","Times New Roman",serif;
   --f-body:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
@@ -370,24 +372,63 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-bet
   .hs-date{grid-column:1/-1}
 }
 
-/* ---------- growing up ---------- */
-.gu{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;align-items:start}
-.gu-stage{display:grid;grid-template-rows:340px auto;gap:6px;align-content:start;font-size:13px;line-height:1.55;color:var(--fg-2)}
-.gu-stage img,.gu-todo{width:100%;max-width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:8px;display:block;align-self:end}
-.gu-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.gu-stage:nth-child(1) .gu-todo,.gu-stage:nth-child(1) img{aspect-ratio:1/1}
-.gu-stage:nth-child(2) .gu-todo,.gu-stage:nth-child(2) img{aspect-ratio:5/6}
-.gu-stage:nth-child(3) .gu-todo,.gu-stage:nth-child(3) img{aspect-ratio:3/4}
-.gu-stage:nth-child(4) .gu-todo,.gu-stage:nth-child(4) img{aspect-ratio:2/3}
-.gu-stage:nth-child(5) .gu-todo,.gu-stage:nth-child(5) img{aspect-ratio:3/4}
+/* ---------- growing up: told by the projection ---------- */
+.gu2{list-style:none;margin:0;padding:0;display:grid}
+.gu2-stage{display:grid;grid-template-columns:120px minmax(0,1.35fr) minmax(0,1fr);gap:8px 28px;align-items:start;padding-block:24px;border-top:1px solid var(--line);font-size:14px;line-height:1.6;color:var(--fg-2)}
+.gu2-stage:first-child{border-top:0;padding-top:0}
+.gu2-when{display:grid;gap:4px;align-content:start}
+.gu2-fig{margin:0}
+.gu2-fig img,.gu2-todo{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.gu2-todo{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--sogo-tint) 0 10px,var(--hall-2) 10px 20px);font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.gu2-text{display:grid;gap:8px;align-content:start}
+.gu2-wall{display:grid;gap:2px;padding:10px 14px;background:var(--sogo-tint);border-radius:6px;font-size:13px;color:var(--fg-2)}
+.gu2-wall b{font-family:var(--f-mono);font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo)}
 .gu-year{font-size:13px;color:var(--sogo);padding-top:10px;border-top:2px solid var(--sogo)}
 .gu-age{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.gu-t{font-family:var(--f-display);font-size:20px;font-weight:500;line-height:1.2;color:var(--light)}
+.gu-t{font-family:var(--f-display);font-size:22px;font-weight:500;line-height:1.2;color:var(--light)}
 .gu-line{margin-top:26px;font-family:var(--f-display);font-size:clamp(20px,2.4vw,26px);line-height:1.35;color:var(--light);max-width:40ch;text-wrap:balance}
-@media (max-width:960px){.gu{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.gu-stage{flex:0 0 210px;scroll-snap-align:start;grid-template-rows:320px auto}}
+@media (max-width:860px){.gu2-stage{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- proposal: notes from the master board ---------- */
+.pr{background:var(--hall-2)}
+.pr .ms-aud article,.pr .ms-ppf li{background:var(--hall)}
+.hero-tag{font-family:var(--f-display);font-style:italic;font-size:clamp(18px,2vw,22px);color:var(--light)}
+.pr-notes{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+.pr-notes li{display:grid;gap:3px;align-content:start;flex:1 1 260px;max-width:440px;padding:12px 16px 14px;background:var(--note);border-radius:3px;font-size:14px;color:var(--fg-2);box-shadow:0 8px 16px -12px rgba(17,26,43,.45)}
+.pr-notes b{color:var(--light);font-weight:700}
+.pr-notes .k{font-family:var(--f-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--note-ink)}
+.pr-split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.pr-split figure{margin:0;display:grid;gap:6px}
+.pr-split img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;display:block}
+.pr-split figcaption{font-size:12px;color:var(--muted)}
+.pr-wwd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:4px 0 0;font-size:14px}
+.pr-wwd dt{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--sogo);padding-top:3px}
+.pr-wwd dd{margin:0;color:var(--fg-2)}
+.ms-heard.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tri.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tri-card>.ms-todo{margin-inline:0}
+.ms-prem.one{grid-template-columns:minmax(0,1fr);max-width:640px}
+#future{background:var(--light);border-top:0}
+.pr-future{display:grid;gap:14px;justify-items:start}
+.pr-future .eyebrow{color:var(--note)}
+.pr-future-jp{font-family:var(--f-jp);font-size:clamp(30px,5vw,58px);line-height:1.35;letter-spacing:.06em;color:var(--hall-2)}
+.pr-future-en{font-family:var(--f-display);font-size:clamp(20px,2.4vw,28px);color:var(--hall-2)}
+.pr-future-d{max-width:60ch;color:var(--line);font-size:15px}
+#ideation{background:var(--light);border-top:0}
+#ideation .eyebrow{color:var(--note)}
+#ideation h2,#ideation .jp{color:var(--hall-2)}
+#ideation .lede{color:var(--line)}
+.idea-index{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.idea-index a{display:inline-block;padding:6px 12px;border:1px solid rgba(255,255,255,.28);border-radius:999px;font-size:13px;color:var(--hall-2);text-decoration:none}
+.idea-index a:hover{border-color:var(--note);color:var(--note)}
+#draft-options{background:var(--hall-2)}
+@media (max-width:860px){
+  .pr-split{grid-template-columns:minmax(0,1fr)}
+  .ms-heard.four,.tri.two{grid-template-columns:minmax(0,1fr)}
+}
+@media (min-width:861px) and (max-width:1000px){.ms-heard.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* ---------- master concept ---------- */
-#master{background:var(--hall-2)}
 .ms-for{font-size:13px;color:var(--muted)}
 .ms-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:8px}
 .ms-stats>div{display:grid;gap:4px;padding:18px 20px;background:var(--sogo-tint);border-radius:8px}
@@ -559,7 +600,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <span class="mark">SAS × SOGO YOKOHAMA · B2</span>
     <nav aria-label="Sections">
-      <a href="#three">3つの軸</a><a href="#growing-up">時計と育つ</a><a href="#history">歴史</a><a href="#master">マスターコンセプト</a><a href="#frames">フレーム</a><a href="#brief">ブリーフ</a><a href="#site">会場</a><a href="#directions">方向性</a><a href="#shadow-seasons">四季</a><a href="#day">一日</a><a href="#characters">キャラクター</a><a href="#options">ストーリー案</a><a href="#concept">コンセプト</a><a href="#play">壁で試す</a><a href="#refs">参考</a><a href="#next">次へ</a>
+      <a href="#intro">はじめに</a><a href="#who">01 誰に</a><a href="#feeling">02 気持ち</a><a href="#concepts">03 コンセプト</a><a href="#growing-up">3世代</a><a href="#history">歴史</a><a href="#recommendation">おすすめ</a><a href="#next-steps">04 進め方</a><a href="#slides">マスタースライド</a><a href="#ideation">アイデアの記録</a>
     </nav>
     <span class="jst" id="jst" aria-live="off">JST --:--</span>
     <a class="lang" href="index.html" lang="en" hreflang="en">English</a>
@@ -570,13 +611,14 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   <div class="wrap">
     <div class="hero-grid">
       <div class="stack">
-        <span class="eyebrow">プロジェクションマッピング · 春の提案 · 社内ドラフト</span>
+        <span class="eyebrow">コンセプトのご提案 · そごう横浜店 大型時計プロジェクションマッピング</span>
         <h1>思い出は、<br>未来になる</h1>
         <p class="en">Memories become the future</p>
-        <p class="lede">そごう横浜店 地下2階正面入口のからくり時計は、1985年から2008年まで親しまれてきました。12月1日、光の時計として再始動。クリスマス版が上映中の今、春以降この壁で何を映すかを提案します。</p>
+        <p class="hero-tag">いつもの場所で、まだ知らない「好き」に出会う。</p>
+        <p class="lede">そごう横浜店 地下2階正面入口のからくり時計は、1985年から2008年まで親しまれ、12月1日に光の時計として再始動しました。メインのアイデアは、この時計とともに歩んできた3世代と、時計が見守ってきた横浜。このページは、マスタースライドの順に沿って構成しています。</p>
         <dl class="facts">
           <dt>場所</dt><dd>地下2階正面入口、時計の壁＋SOGOの帯</dd>
-          <dt>上映</dt><dd>毎正時、約3分、10:00〜20:00</dd>
+          <dt>上映</dt><dd>毎正時、最大3分、10:00〜20:00</dd>
           <dt>画面</dt><dd class="mono">3 × 1920×1080 · 16,000 mm wide</dd>
           <dt>音声</dt><dd>現場音声なし。映像だけで伝える</dd>
         </dl>
@@ -590,99 +632,204 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </header>
 
-<!-- ================= THREE MAIN CONCEPTS ================= -->
-<section id="three">
+<!-- ================= INTRODUCTION ================= -->
+<section id="intro" class="pr">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">3つのメインコンセプト</span>
-      <h2><span class="jp">Generations, history, every day</span>世代、歴史、日常</h2>
-      <p class="lede">このページのすべては、3つの軸でつながっています。この時計とともに育った世代、時計を取り巻く街の歴史、そして時計の下で待ち合わせる日常。</p>
+      <span class="eyebrow">はじめに · マスタースライド 2〜5</span>
+      <h2><span class="jp">Introduction</span>お客さまが「楽しみにする」時計へ</h2>
+      <p class="lede">そごう横浜店のリブランディングにあわせて、地下2階の大型時計を、お客さまが「楽しみにする」場所としてよみがえらせる。本資料では、そのための「誰に・どんな気持ちを」届けるかというコンセプトをご提案します。</p>
     </div>
-    <div class="tri">
+
+    <div class="ms-stats">
+      <div><span class="v">2,254万人</span><span class="l">年間来店客数（25年度）</span></div>
+      <div><span class="v">199万人</span><span class="l">横浜駅の1日の乗降客数（世界第4位）</span></div>
+      <div><span class="v">1985–2008</span><span class="l">からくり時計が動いていた時代</span></div>
+    </div>
+    <p class="ms-src">出典：そごう・西武 経営企画部資料（2026年5月）、同「【横浜店】プロジェクションマッピング コンセプト」</p>
+
+    <h3 class="ms-h">これまでの学び</h3>
+    <ul class="ms-heard four">
+      <li><b>復活・思い出</b><span>母親や家族と、カラクリ時計を見る・買い物をする。</span></li>
+      <li><b>楽しみにする</b><span>カラクリ時計を見てから帰る。</span></li>
+      <li><b>一緒に歩む</b><span>お客様と一緒に歩む、価値のあるもの。</span></li>
+      <li><b>世界</b><span>世界の人形時計、世界平和。</span></li>
+    </ul>
+
+    <div class="ms-part" id="entrance">
+      <p class="ms-num">入口から</p>
+      <h3 class="ms-q">入口から始まる、そごうへの期待</h3>
+      <div class="pr-split">
+        <figure><img src="img/lobby.jpg" alt="The B2 main entrance: the square clock on the dark marble wall at left and the long marble band with the SOGO sign at right" loading="lazy"><figcaption>入口の写真 · 地下2階正面入口</figcaption></figure>
+        <div class="stack">
+          <p class="ms-big">「ここに来ると、何かに出会える」その期待を、時計から育てます。</p>
+          <p class="ms-body">そごう横浜店の入口を日常的に通る人に、思わず見上げたくなる発見と、小さな楽しみを届けます。季節ごとに新しい出会いを重ねることで、時計を見る楽しみを、そごうを訪れる楽しみへつなげます。</p>
+          <dl class="pr-wwd">
+            <dt>誰に</dt><dd>横浜で暮らす・働く、入口を日常的に通る人を中心に。</dd>
+            <dt>どんな気持ちを</dt><dd>好奇心、自分の「好き」に気づく喜び、次への期待。</dd>
+            <dt>どんな場所へ</dt><dd>何度でも立ち寄りたくなる「The Magnet Place」へ。</dd>
+          </dl>
+        </div>
+      </div>
+      <ul class="pr-notes">
+        <li><span class="k">マスターのメモ</span><b>お客様と時を刻む</b><span>時計が、ここを通る人と一緒に時を刻んでいく。</span></li>
+        <li><span class="k">マスターのメモ</span><b>商売系が正面に見えない形</b><span>そごうらしさは体験から伝わるように。壁に広告として出すことはしない。</span></li>
+      </ul>
+    </div>
+
+    <div class="ms-part" id="memories">
+      <p class="ms-num">そごう・西武のコンセプト</p>
+      <h3 class="ms-q">「思い出は、未来になる」を、次の体験へ</h3>
+      <p class="ms-big">昔を知る人の懐かしさと、初めて見る人の発見が出会う時計へ。</p>
+      <p class="ms-body">かつてのからくり時計には、家族で見上げた時間や、デパートを訪れる楽しみがありました。その想いを受け継ぎながら、いま訪れる人にとっても、新しい楽しみが生まれる場所を目指します。</p>
+      <ul class="ms-heard four">
+        <li><b>MEMORY</b><span>誰かと過ごした時間が、思い出として残る。</span></li>
+        <li><b>MAGIC</b><span>見慣れた時計が、思いがけない表情を見せる。</span></li>
+        <li><b>MAGNET</b><span>その体験を楽しみに、人が立ち寄る。</span></li>
+        <li><b>SEASON</b><span>季節が変わるたびに、新しい出会いがある。</span></li>
+      </ul>
+      <p class="ms-src">出典：そごう・西武「【横浜店】プロジェクションマッピング コンセプト」</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 01 WHO ================= -->
+<section id="who" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">01 · Who · マスタースライド 6〜8</span>
+      <h2><span class="jp">Who is it for?</span>誰に届けるか</h2>
+    </div>
+    <div class="stack">
+      <p class="ms-big">あの時計を見上げていた子どもたちが、いま、親になっている。</p>
+      <p class="ms-body">からくり時計が動いていた1985〜2008年。当時の子どもは、いま25〜45歳前後の子育て世代です。「復活」は懐かしさだけでなく、思い出を次の世代へ手渡すこと。</p>
+      <div class="ms-aud">
+        <article><span class="ms-tag">中心</span><h4>地元のご家族</h4><p>親・子・祖父母の三世代</p><p class="ms-fact">商圏人口122万人（2030年推計）。2050年まで増加見込み</p><p class="ms-voice">「あの時計が帰ってきた」「今度は自分の子と見る」</p></article>
+        <article><span class="ms-tag">頻度</span><h4>毎日通る人</h4><p>通勤・食品フロアのお客さま</p><p class="ms-fact">年間2,254万人が来店。食品フロアが集客の約40%</p><p class="ms-voice">「今日も、見てから帰ろう」</p></article>
+        <article><span class="ms-tag">広がり</span><h4>街を訪れる人</h4><p>みなとみらいへの来街者・訪日客</p><p class="ms-fact">MM地区の来街者は年間8,260万人</p><p class="ms-voice">言葉がなくても伝わる、ここだけの光景</p></article>
+      </div>
+      <p class="ms-note">中心のご家族を軸にすると、ほかの2層にも届きます。出典：そごう・西武 経営企画部資料（2026年5月）</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 FEELING ================= -->
+<section id="feeling" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">02 · Feeling · マスタースライド 9〜11</span>
+      <h2><span class="jp">What should people feel?</span>どんな気持ちを届けるか</h2>
+    </div>
+    <div class="stack">
+      <ol class="ms-ppf">
+        <li><span class="ms-tag">過去</span><b>復活・思い出</b><span>母親や家族と見た時計</span></li>
+        <li><span class="ms-tag">現在</span><b>楽しみにする</b><span>見てから帰る、価値のあるもの</span></li>
+        <li><span class="ms-tag">未来</span><b>一緒に歩む</b><span>お客様と一緒に、世界平和</span></li>
+      </ol>
+      <p class="ms-echo">一本の線にすると、そごう・西武のコンセプトと重なります。<b>「思い出は、未来になる」</b></p>
+      <p class="ms-big">広告ではなく、街の「習慣」になる時計へ。</p>
+      <p class="ms-body">一度観て終わりではなく、毎日・毎季節・毎年、また来たくなる。それが、この時計に求められている役割だと考えます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 CONCEPT ================= -->
+<section id="concepts">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">03 · Concept · マスタースライド 12〜15</span>
+      <h2><span class="jp">One main idea, told through Yokohama’s seasons</span>ひとつのメインアイデアを、横浜の季節で語る</h2>
+      <p class="lede">検討の結果、案Bをメインのアイデアに、案Aを「時計が見てきた横浜の歩み」に再構成しました。案Cは外し、ページ下部の「アイデアの記録」に残しています。</p>
+    </div>
+    <div class="tri two">
       <a class="tri-card" href="#growing-up">
-        <img src="img/gu-2026.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">01 · 世代</span>
+        <div class="ms-todo">投影フレーム · 制作予定</div>
+        <span class="tri-n mono">メインアイデア · 案B</span>
         <b class="tri-q">「この時計と、歩いてきた。これからも。」</b>
-        <span class="tri-d">冬に母と分けた焼き芋から、孫を連れてくる日まで。この時計とともに育った人たち。</span>
-        <span class="tri-tag">案B · 全体の軸</span>
-        <span class="tri-go">「時計と、大きくなる」を見る</span>
+        <span class="tri-d">時計と歩んできた人たちの、3世代を通した移り変わり。リニューアル・本店化とも重なります。</span>
+        <span class="tri-tag">主な対象：中心</span>
+        <span class="tri-go">3世代の物語を見る</span>
       </a>
       <a class="tri-card" href="#history">
         <img src="img/hist-autumn.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">02 · 歴史</span>
-        <b class="tri-q">「世界中の時間が、ここで出会う。」</b>
-        <span class="tri-d">横浜は、世界がやって来た街。開港、日本初の鉄道、ガス灯、アイスクリーム。街の「はじめて」を季節ごとに。</span>
-        <span class="tri-tag">案Cを発展</span>
+        <span class="tri-n mono">案A（再構成）· 横浜の歴史</span>
+        <b class="tri-q">「時計が見てきた過去・現在・未来」</b>
+        <span class="tri-d">時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有します。街の「はじめて」を季節ごとに。</span>
+        <span class="tri-tag">主な対象：中心・頻度</span>
         <span class="tri-go">「季節でめぐる横浜」を見る</span>
-      </a>
-      <a class="tri-card" href="#opt-01">
-        <img src="img/gen-o1-door-v4.jpg" alt="" loading="lazy">
-        <span class="tri-n mono">03 · 日常</span>
-        <b class="tri-q">「また、時計の前で。」</b>
-        <span class="tri-d">待ち合わせの場所、そして帰り道に時計を見ていく習慣。</span>
-        <span class="tri-tag">案A · 日常の章</span>
-        <span class="tri-go">物語を見る</span>
       </a>
     </div>
   </div>
 </section>
 
-<!-- ================= GROWING UP WITH THE CLOCK ================= -->
+<!-- ================= MAIN IDEA · GROWING UP WITH THE CLOCK ================= -->
 <section id="growing-up">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">「誰に届けるか」を、ひとりの人生で</span>
-      <h2><span class="jp">Growing up with the clock</span>時計と、大きくなる</h2>
-      <p class="lede">この時計を届けたいのは、横浜でこの時計とともに育った人たち。そして、思い出はいつも季節と結びついています。冬に母と分けた焼き芋、浴衣で過ごした夏の夕方、わが子と分け合う同じ焼き芋。1983年生まれのひとりを追いかけます。人物は架空ですが、年代は実際のものです。</p>
+      <span class="eyebrow">メインアイデア · 案B · 3世代</span>
+      <h2><span class="jp">We’ve walked with this clock. And we always will.</span>この時計と、歩いてきた。これからも。</h2>
+      <p class="lede">メインのアイデアは、この時計とともに歩んできた人たちの3世代。1983年生まれのひとりを、5つの章で追いかけます。どの章も、プロジェクションそのものが物語を語ります。実際の時計と帯に光で描き、時計は時刻を示したまま。人物は架空ですが、年代は実際のものです。</p>
+      <ul class="pr-notes"><li><span class="k">マスターのメモ</span><b>3世代のアイデア</b><span>時計と歩んできた人たちの３世代を通した移り変わり。</span></li></ul>
     </div>
-    <ol class="gu">
-        <li class="gu-stage">
-          <img src="img/gu-1988.jpg" alt="セピア調の水彩：冬の夕方、ニット帽の女の子が母と湯気の立つ焼き芋を分け合い、時計を見上げる" loading="lazy">
-          <span class="gu-year mono">1988</span>
-          <span class="gu-age">5歳 · 冬</span>
+    <ol class="gu2">
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">1988</span><span class="gu-age">5歳 · 冬</span></div>
+        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <div class="gu2-text">
           <b class="gu-t">見上げる</b>
           <span class="gu-d">冬の夕方。母と手をつなぎ、屋台の焼き芋を分け合いながら、正時に時計が動き出すのを待つ。</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-1998.jpg" alt="夏の色の水彩：4時の時計の下に浴衣姿の友だちが集まり、端で女の子と男の子がはにかみながら話す" loading="lazy">
-          <span class="gu-year mono">1998</span>
-          <span class="gu-age">15歳 · 夏</span>
+          <span class="gu2-wall"><b>壁に映るもの</b>セピア色の光の中、時計の壁に雪が舞う。帯には光で描かれた女の子と母が焼き芋を分け合い、湯気が時計へと立ちのぼると、小さな扉が開く。</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">1998</span><span class="gu-age">15歳 · 夏</span></div>
+        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <div class="gu2-text">
           <b class="gu-t">出会った場所</b>
           <span class="gu-d">「4時に、時計の下で」。夏の花火大会の前、浴衣姿の友だちと待ち合わせ。のちに結婚する彼と、はじめて言葉を交わしたのもここ。</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2008.jpg" alt="落ち着いた秋の色の水彩：トレンチコートの女性が、コーヒーを2つ持った男性と止まった時計の下で会う" loading="lazy">
-          <span class="gu-year mono">2008</span>
-          <span class="gu-age">25歳 · 秋</span>
+          <span class="gu2-wall"><b>壁に映るもの</b>時計のまわりに花火が咲く。帯には浴衣姿の友だちが集まり、列の端で女の子と男の子がはじめて出会う。</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2008</span><span class="gu-age">25歳 · 秋</span></div>
+        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <div class="gu2-text">
           <b class="gu-t">時計が止まる</b>
           <span class="gu-d">秋。毎日ロビーを通って通勤する日々。あの花火の日の彼と付き合い、いまも時計の下で待ち合わせる。その年、時計は静かに止まる。</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2026.jpg" alt="鮮やかな水彩、12月：光を映した時計の下、母と息子が焼き芋を分け合い、男の子が上を指さす。後ろで父が微笑む" loading="lazy">
-          <span class="gu-year mono">2026</span>
-          <span class="gu-age">43歳 · 冬</span>
+          <span class="gu2-wall"><b>壁に映るもの</b>帯に落ち葉が舞い、ふたりが時計の下で待ち合わせる。やがて小さな扉が閉じ、光は消えて、大理石の壁に戻っていく。</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2026</span><span class="gu-age">43歳 · 冬</span></div>
+        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <div class="gu2-text">
           <b class="gu-t">わが子と、もう一度</b>
           <span class="gu-d">12月、時計が光となってふたたび動き出す。息子と焼き芋を分け合いながら、かつての自分のように見上げる姿を見守る。</span>
-        </li>
-        <li class="gu-stage">
-          <img src="img/gu-2050-v2.jpg" alt="やわらかな金色と桜色の水彩：同じロビーの茶色い大理石の時計の壁と帯に、映し出された桜の花びらが舞い、銀髪の祖母と幼い孫娘が時計を見上げる" loading="lazy">
-          <span class="gu-year mono">2050</span>
-          <span class="gu-age">67歳 · 春</span>
+          <span class="gu2-wall"><b>壁に映るもの</b>時計がふたたび光り、扉が開く。帯では家族が焼き芋を分け合い、男の子が時計を指さす。</span>
+        </div>
+      </li>
+      <li class="gu2-stage">
+        <div class="gu2-when"><span class="gu-year mono">2050</span><span class="gu-age">67歳 · 春</span></div>
+        <div class="gu2-todo">投影フレーム · 制作予定</div>
+        <div class="gu2-text">
           <b class="gu-t">次の世代へ</b>
           <span class="gu-d">桜の季節。孫娘を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>
-        </li>
+          <span class="gu2-wall"><b>壁に映るもの</b>壁いっぱいに桜が舞う。祖母と孫娘が時計を見上げ、その後ろに1988年と1998年の思い出が浮かび上がる。</span>
+        </div>
+      </li>
     </ol>
     <p class="gu-line">あの時計を見上げていた子どもたちが、いま、親になっている。そしていつか、孫を連れてくる。</p>
   </div>
 </section>
 
-<!-- ================= HISTORY · YOKOHAMA BY SEASON ================= -->
+<!-- ================= OPTION A, REFRAMED · YOKOHAMA BY SEASON ================= -->
 <section id="history">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">歴史 · 時計を取り巻く街</span>
+      <span class="eyebrow">案A（再構成）· 時計が見てきた過去・現在・未来</span>
       <h2><span class="jp">Yokohama, season by season</span>季節でめぐる横浜</h2>
-      <p class="lede">横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。各出来事の下に、マッピングでの使い方を添えています。</p>
+      <p class="lede">時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有するアイデアです。横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。これらの記念日は、メインアイデアの季節ごとの章にもなります。各出来事の下に、マッピングでの使い方を添えています。</p>
+      <ul class="pr-notes"><li><span class="k">マスターのメモ</span><b>時計が見てきた過去・現在・未来</b><span>時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有。</span></li><li><span class="k">マスターのメモ</span><b>季節でめぐる横浜の歴史</b><span>案Bの表現例を「季節の手紙」から、春・夏・秋・冬の横浜の歴史に置き換え。</span></li></ul>
     </div>
     <div class="hs-season" id="history-spring">
       <figure class="hs-hero"><img src="img/hist-spring.jpg" alt="コンセプトフレーム · 1930年：がれきが山下公園のバラに" loading="lazy"><figcaption>コンセプトフレーム · 1930年：がれきが山下公園のバラに</figcaption></figure>
@@ -692,7 +839,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <li><span class="hs-date mono">1889年4月1日</span><div class="hs-ev"><b>横浜市の誕生（市制施行）</b><span class="hs-use">マッピングでの使い方：街の始まり、新年度・新生活</span></div></li>
           <li><span class="hs-date mono">1930年3月15日</span><div class="hs-ev"><b>山下公園が開園。関東大震災のがれきを埋め立てて作られた</b><span class="hs-use">マッピングでの使い方：再生と花（春と秋はバラの名所）</span></div></li>
           <li><span class="hs-date mono">2002年4月12日</span><div class="hs-ev"><b>赤レンガ倉庫が文化・商業施設としてオープン</b><span class="hs-use">マッピングでの使い方：古いものが新しい姿に生まれ変わる</span></div></li>
-          <li><span class="hs-date mono">2027年3月19日（予定）</span><div class="hs-ev"><b>GREEN×EXPO 2027開幕（〜9月26日）</b><span class="hs-use">マッピングでの使い方：花と緑。来年の春と重なる</span></div><img class="hs-thumb" src="img/gen-s-spring.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">2027年3月19日（予定）</span><div class="hs-ev"><b>GREEN×EXPO 2027開幕（〜9月26日）</b><span class="hs-use">マッピングでの使い方：花と緑。来年の春と重なる</span></div></li>
         </ol>
       </div>
     </div>
@@ -701,7 +848,7 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       <div class="hs-body">
         <h3 class="hs-name"><span class="hs-jp">Summer</span>夏</h3>
         <ol class="hs-list">
-          <li><span class="hs-date mono">1859年6月2日（旧暦）</span><div class="hs-ev"><b>横浜開港。新暦では7月1日</b><span class="hs-use">マッピングでの使い方：港・船・世界との出会い</span></div><img class="hs-thumb" src="img/gen-f-bay.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">1859年6月2日（旧暦）</span><div class="hs-ev"><b>横浜開港。新暦では7月1日</b><span class="hs-use">マッピングでの使い方：港・船・世界との出会い</span></div></li>
           <li><span class="hs-date mono">1869年</span><div class="hs-ev"><b>馬車道の「あいすくりん」。日本初のアイスクリーム</b><span class="hs-use">マッピングでの使い方：夏の甘い発見。ユーモアを出しやすい</span></div></li>
           <li><span class="hs-date mono">1870年6月4日</span><div class="hs-ev"><b>山手公園が開設。横浜は公園の発祥地</b><span class="hs-use">マッピングでの使い方：外遊び、開放感</span></div></li>
           <li><span class="hs-date mono">1872年6月12日</span><div class="hs-ev"><b>品川〜横浜間の仮開業。日本で初めて鉄道が走った日</b><span class="hs-use">マッピングでの使い方：時刻とともに走る汽車。時計と相性がよい</span></div></li>
@@ -716,8 +863,8 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <li><span class="hs-date mono">1872年10月14日</span><div class="hs-ev"><b>新橋〜横浜間の鉄道が正式開業（鉄道の日）</b><span class="hs-use">マッピングでの使い方：汽車、文明開化</span></div></li>
           <li><span class="hs-date mono">1872年10月31日</span><div class="hs-ev"><b>馬車道に日本初のガス灯が点灯。見物人で祭りのような賑わい</b><span class="hs-use">マッピングでの使い方：光が主役。マッピングに特に向く</span></div></li>
           <li><span class="hs-date mono">1887年10月17日</span><div class="hs-ev"><b>日本初の近代水道。ライオンの「獅子頭共用栓」</b><span class="hs-use">マッピングでの使い方：身近な水の意外な歴史。ライオンはキャラクター化しやすい</span></div></li>
-          <li><span class="hs-date mono">1985年9月30日</span><div class="hs-ev"><b>そごう横浜店開店（「横浜そごう」として）</b><span class="hs-use">マッピングでの使い方：そごう自身の誕生日。時計も同じ年に始まった</span></div><img class="hs-thumb" src="img/gu-1988.jpg" alt="" loading="lazy"></li>
-          <li><span class="hs-date mono">1989年9月27日</span><div class="hs-ev"><b>横浜ベイブリッジ開通</b><span class="hs-use">マッピングでの使い方：橋がつなぐ出会い</span></div><img class="hs-thumb" src="img/gen-c-yokohama.jpg" alt="" loading="lazy"></li>
+          <li><span class="hs-date mono">1985年9月30日</span><div class="hs-ev"><b>そごう横浜店開店（「横浜そごう」として）</b><span class="hs-use">マッピングでの使い方：そごう自身の誕生日。時計も同じ年に始まった</span></div></li>
+          <li><span class="hs-date mono">1989年9月27日</span><div class="hs-ev"><b>横浜ベイブリッジ開通</b><span class="hs-use">マッピングでの使い方：橋がつなぐ出会い</span></div></li>
         </ol>
       </div>
     </div>
@@ -734,62 +881,154 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
-<!-- ================= MASTER CONCEPT ================= -->
-<section id="master">
+<!-- ================= TOWARD THE FUTURE ================= -->
+<section id="future">
+  <div class="wrap">
+    <div class="pr-future">
+      <span class="eyebrow">マスターのメモ · 物語の行き先</span>
+      <p class="pr-future-jp" lang="ja">ここから共に時を刻む。<br>未来へ</p>
+      <p class="pr-future-en">From here, we keep time together. Toward the future.</p>
+      <p class="pr-future-d">横浜の歴史が過去、3世代が現在。そして時計は、そのどちらも未来へとつないでいきます。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RECOMMENDATION ================= -->
+<section id="recommendation" class="pr">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">マスターコンセプト · コンセプトのご提案（ドラフト）· 2026年11月27日</span>
-      <h2><span class="jp">Bring the clock back as something people look forward to</span>お客さまが「楽しみにする」時計へ</h2>
-      <p class="lede">そごう横浜店のリブランディングにあわせて、地下2階の大型時計を、お客さまが「楽しみにする」場所としてよみがえらせる。本資料では、そのための「誰に・どんな気持ちを」届けるかというコンセプトをご提案します。</p>
-      <p class="ms-for">そごう・西武 メディアプロモーション部 御中／Wild Tame株式会社</p>
+      <span class="eyebrow">Wild Tameのおすすめ（たたき台）· マスタースライド 16〜17</span>
+      <h2><span class="jp">Option B as the core, with Yokohama’s history every day</span>案Bを全体の軸に。日常は横浜の歴史で。</h2>
     </div>
-
-    <div class="ms-stats">
-      <div><span class="v">2,254万人</span><span class="l">年間来店客数（25年度）</span></div>
-      <div><span class="v">199万人</span><span class="l">横浜駅の1日の乗降客数（世界第4位）</span></div>
-      <div><span class="v">1985–2008</span><span class="l">からくり時計が動いていた時代</span></div>
+    <div class="ms-rec">
+      <ul>
+        <li><span class="ms-tag">軸</span><b>案B「この時計と、歩いてきた。これからも。」</b><span>メインのアイデア。三世代の思い出とリブランディングを一つのメッセージに。</span></li>
+        <li><span class="ms-tag">日常</span><b>案A（再構成）：横浜の歴史</b><span>時計が見てきた過去・現在・未来を、季節ごとにふさわしい日に。</span></li>
+      </ul>
     </div>
-    <p class="ms-src">出典：そごう・西武 経営企画部資料（2026年5月）、同「【横浜店】プロジェクションマッピング コンセプト」</p>
-
-    <h3 class="ms-h">これまでの学び</h3>
-    <ul class="ms-heard">
-      <li><b>復活・思い出</b><span>母親や家族と、カラクリ時計を見る・買い物をする。</span></li>
-      <li><b>楽しみにする</b><span>カラクリ時計を見てから帰る。</span></li>
-      <li><b>一緒に歩む</b><span>お客様と一緒に歩む。</span></li>
-      <li><b>価値のあるもの</b><span>横浜店のリブランディングと、横浜のコンセプトを元にしたコンセプトワーク。</span></li>
-      <li><b>世界</b><span>世界の人形時計、世界平和。</span></li>
-    </ul>
-
-    <div class="ms-part">
-      <p class="ms-num">01 · Who</p>
-      <h3 class="ms-q">誰に届けるか</h3>
-      <p class="ms-big">あの時計を見上げていた子どもたちが、いま、親になっている。</p>
-      <p class="ms-body">からくり時計が動いていた1985〜2008年。当時の子どもは、いま25〜45歳前後の子育て世代です。「復活」は懐かしさだけでなく、思い出を次の世代へ手渡すこと。</p>
-      <div class="ms-aud">
-        <article><span class="ms-tag">中心</span><h4>地元のご家族</h4><p>親・子・祖父母の三世代</p><p class="ms-fact">商圏人口122万人（2030年推計）。2050年まで増加見込み</p><p class="ms-voice">「あの時計が帰ってきた」「今度は自分の子と見る」</p></article>
-        <article><span class="ms-tag">頻度</span><h4>毎日通る人</h4><p>通勤・食品フロアのお客さま</p><p class="ms-fact">年間2,254万人が来店。食品フロアが集客の約40%</p><p class="ms-voice">「今日も、見てから帰ろう」</p></article>
-        <article><span class="ms-tag">広がり</span><h4>街を訪れる人</h4><p>みなとみらいへの来街者・訪日客</p><p class="ms-fact">MM地区の来街者は年間8,260万人</p><p class="ms-voice">言葉がなくても伝わる、ここだけの光景</p></article>
+    <div class="ms-prem one">
+      <div>
+        <h4>前提</h4>
+        <ul>
+          <li><b>毎正時・最大3分</b><span>通りがかりでも一目で伝わる強さ。</span></li>
+          <li><b>時計が主役</b><span>周りの大理石は暗く、色が沈みやすい</span></li>
+          <li><b>現地での夜間テスト</b><span>色とコントラストを確かめてから決める</span></li>
+        </ul>
       </div>
-      <p class="ms-note">中心のご家族を軸にすると、ほかの2層にも届きます。出典：そごう・西武 経営企画部資料（2026年5月）</p>
     </div>
+    <p class="ms-note">制作手法・AIの活用・予算は、コンセプト決定後にご提案します。</p>
+  </div>
+</section>
 
-    <div class="ms-part">
-      <p class="ms-num">02 · Feeling</p>
-      <h3 class="ms-q">どんな気持ちを届けるか</h3>
-      <ol class="ms-ppf">
-        <li><span class="ms-tag">過去</span><b>復活・思い出</b><span>母親や家族と見た時計</span></li>
-        <li><span class="ms-tag">現在</span><b>楽しみにする</b><span>見てから帰る、価値のあるもの</span></li>
-        <li><span class="ms-tag">未来</span><b>一緒に歩む</b><span>お客様と一緒に、世界平和</span></li>
-      </ol>
-      <p class="ms-echo">一本の線にすると、そごう・西武のコンセプトと重なります。<b>「思い出は、未来になる」</b></p>
-      <p class="ms-big">広告ではなく、街の「習慣」になる時計へ。</p>
-      <p class="ms-body">一度観て終わりではなく、毎日・毎季節・毎年、また来たくなる。それが、この時計に求められている役割だと考えます。</p>
+<!-- ================= 04 NEXT STEPS ================= -->
+<section id="next-steps" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">04 · Next steps · マスタースライド 18〜20</span>
+      <h2><span class="jp">Next steps</span>進め方</h2>
     </div>
+    <div class="ms-next">
+        <div class="ms-table-wrap">
+          <table class="ms-table">
+            <caption>スケジュール（案）</caption>
+            <tbody>
+              <tr><th>11月27日</th><td>コンセプト案のご提出（本資料）</td><td>Wild Tame</td></tr>
+              <tr><th>12月上旬</th><td>フィードバック・方向性のご決定</td><td>MP部様</td></tr>
+              <tr><th class="tbc">要確認</th><td>現地での夜間テスト（色・コントラスト）</td><td>店舗様・Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>ストーリーボード・スタイルフレームのご提出</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>映像制作</td><td>Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>MP部様へのご提出・ご確認</td><td>MP部様</td></tr>
+              <tr><th class="tbc">要確認</th><td>店舗への納品・搬入</td><td>店舗様・Wild Tame</td></tr>
+              <tr><th class="tbc">要確認</th><td>放映開始</td><td></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <h4>ご確認させていただきたいこと</h4>
+          <ol class="ms-confirm">
+            <li><b>担当開始の時期</b><span>Wild Tameが担当するシーズンの開始時期</span></li>
+            <li><b>ご提出日とご確認期間</b><span>MP部様へのご提出日と、ご確認にかかる期間</span></li>
+            <li><b>納品・搬入</b><span>店舗への納品日と、再生機器への搬入方法</span></li>
+            <li><b>音の使用</b><span>時報や音楽を使えるかどうか</span></li>
+            <li><b>横浜店のコンセプト資料</b><span>リブランディングのコンセプト資料のご共有</span></li>
+          </ol>
+        </div>
+      </div>
+  </div>
+</section>
 
-    <div class="ms-part">
-      <p class="ms-num">03 · Concept</p>
-      <h3 class="ms-q">3つのコンセプト案</h3>
-      <div class="ms-opts">
+<!-- ================= MASTER SLIDES ================= -->
+<section id="slides" class="pr">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">マスター · Projection mapping 2026 · WTSO2026111301</span>
+      <h2><span class="jp">The master slides, with our notes</span>マスタースライド（チームのメモ付き）</h2>
+      <p class="lede">このページは、これらのスライドの順に沿っています。チームの付箋メモもそのまま載せています。案Aと案Cの詳細ページは流れから外しました。</p>
+    </div>
+    <p class="deckall-hint">横にスクロールしてスライドを見られます。クリックすると拡大表示します。</p>
+    <ol class="deckall">
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="0" aria-label="マスタースライド1を拡大"><img src="img/board-01-t.jpg" alt="マスタースライド1：表紙" loading="lazy"></button><span><b>01</b> 表紙</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="1" aria-label="マスタースライド2を拡大"><img src="img/board-02-t.jpg" alt="マスタースライド2：はじめに" loading="lazy"></button><span><b>02</b> はじめに</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="2" aria-label="マスタースライド3を拡大"><img src="img/board-03-t.jpg" alt="マスタースライド3：これまでの学び" loading="lazy"></button><span><b>03</b> これまでの学び</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="3" aria-label="マスタースライド4を拡大"><img src="img/board-04-t.jpg" alt="マスタースライド4：入口から始まる、そごうへの期待" loading="lazy"></button><span><b>04</b> 入口から始まる、そごうへの期待</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="4" aria-label="マスタースライド5を拡大"><img src="img/board-05-t.jpg" alt="マスタースライド5：「思い出は、未来になる」を、次の体験へ" loading="lazy"></button><span><b>05</b> 「思い出は、未来になる」を、次の体験へ</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="5" aria-label="マスタースライド6を拡大"><img src="img/board-06-t.jpg" alt="マスタースライド6：01 · 誰に届けるか" loading="lazy"></button><span><b>06</b> 01 · 誰に届けるか</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="6" aria-label="マスタースライド7を拡大"><img src="img/board-07-t.jpg" alt="マスタースライド7：あの時計を見上げていた子どもたちが、いま、親になっている。" loading="lazy"></button><span><b>07</b> あの時計を見上げていた子どもたちが、いま、親になっている。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="7" aria-label="マスタースライド8を拡大"><img src="img/board-08-t.jpg" alt="マスタースライド8：3つのお客さま像" loading="lazy"></button><span><b>08</b> 3つのお客さま像</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="8" aria-label="マスタースライド9を拡大"><img src="img/board-09-t.jpg" alt="マスタースライド9：02 · どんな気持ちを届けるか" loading="lazy"></button><span><b>09</b> 02 · どんな気持ちを届けるか</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="9" aria-label="マスタースライド10を拡大"><img src="img/board-10-t.jpg" alt="マスタースライド10：過去・現在・未来をつなぐ" loading="lazy"></button><span><b>10</b> 過去・現在・未来をつなぐ</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="10" aria-label="マスタースライド11を拡大"><img src="img/board-11-t.jpg" alt="マスタースライド11：広告ではなく、街の「習慣」になる時計へ。" loading="lazy"></button><span><b>11</b> 広告ではなく、街の「習慣」になる時計へ。</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="11" aria-label="マスタースライド12を拡大"><img src="img/board-12-t.jpg" alt="マスタースライド12：03 · コンセプト案" loading="lazy"></button><span><b>12</b> 03 · コンセプト案</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="12" aria-label="マスタースライド13を拡大"><img src="img/board-13-t.jpg" alt="マスタースライド13：3つのコンセプト案（メモ付き）" loading="lazy"></button><span><b>13</b> 3つのコンセプト案（メモ付き）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="13" aria-label="マスタースライド14を拡大"><img src="img/board-14-t.jpg" alt="マスタースライド14：案B · 3世代のアイデア" loading="lazy"></button><span><b>14</b> 案B · 3世代のアイデア</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="14" aria-label="マスタースライド15を拡大"><img src="img/board-15-t.jpg" alt="マスタースライド15：案B · 季節でめぐる横浜の歴史" loading="lazy"></button><span><b>15</b> 案B · 季節でめぐる横浜の歴史</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="15" aria-label="マスタースライド16を拡大"><img src="img/board-16-t.jpg" alt="マスタースライド16：Wild Tameのおすすめ（メモ付き）" loading="lazy"></button><span><b>16</b> Wild Tameのおすすめ（メモ付き）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="16" aria-label="マスタースライド17を拡大"><img src="img/board-17-t.jpg" alt="マスタースライド17：表現の前提（メモ付き）" loading="lazy"></button><span><b>17</b> 表現の前提（メモ付き）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="17" aria-label="マスタースライド18を拡大"><img src="img/board-18-t.jpg" alt="マスタースライド18：04 · 進め方" loading="lazy"></button><span><b>18</b> 04 · 進め方</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="18" aria-label="マスタースライド19を拡大"><img src="img/board-19-t.jpg" alt="マスタースライド19：スケジュール（案）" loading="lazy"></button><span><b>19</b> スケジュール（案）</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="19" aria-label="マスタースライド20を拡大"><img src="img/board-20-t.jpg" alt="マスタースライド20：ご確認させていただきたいこと" loading="lazy"></button><span><b>20</b> ご確認させていただきたいこと</span></li>
+        <li><button type="button" class="deckpeek-btn" data-set="board" data-deck="20" aria-label="マスタースライド21を拡大"><img src="img/board-21-t.jpg" alt="マスタースライド21：Thank you" loading="lazy"></button><span><b>21</b> Thank you</span></li>
+    </ol>
+    <p class="cd-src">出典：Projection mapping 2026 · WTSO2026111301（チームボード、2026年12月1日）</p>
+  </div>
+</section>
+
+<!-- ================= IDEATION ================= -->
+<section id="ideation">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">アイデアの記録 · 今回の提案には含まない</span>
+      <h2><span class="jp">Ideation</span>アイデアの記録</h2>
+      <p class="lede">ここから下は、これまでの検討の記録です。検討の中で外した案や方向性、初期のドラフト、その背景となった資料をまとめています。参考として残しています。マスターは、上の提案です。</p>
+    </div>
+    <ul class="idea-index">
+      <li><a href="#draft-options">11月27日の初稿：3案</a></li>
+      <li><a href="#options">案01・02</a></li>
+      <li><a href="#concept">初期の日本語ドラフト</a></li>
+      <li><a href="#frames">コンセプトフレーム</a></li>
+      <li><a href="#directions">方向性 A〜G</a></li>
+      <li><a href="#shadow-seasons">影絵の四季</a></li>
+      <li><a href="#day">一日の上映</a></li>
+      <li><a href="#play">壁で試す</a></li>
+      <li><a href="#characters">キャラクター案</a></li>
+      <li><a href="#brief">クライアントの言葉</a></li>
+      <li><a href="#season">季節のロードマップ</a></li>
+      <li><a href="#site">会場と仕様</a></li>
+      <li><a href="#refs">リファレンス</a></li>
+      <li><a href="#next">11月18日の次のステップ</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= IDEATION · 27 NOV DRAFT ================= -->
+<section id="draft-options">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">アイデアの記録 · 11月27日 提出時の初稿</span>
+      <h2><span class="jp">The three options as first written</span>初稿の3案</h2>
+      <p class="lede">11月27日の初稿では、3つのコンセプト案と3つの表現の方向性をご提案しました。検討の結果、案Bがメインのアイデアに、案Aが横浜の歴史になりました。案Aの待ち合わせの物語、案C、3つの方向性は外しています。</p>
+    </div>
+    <div class="ms-opts">
         <article class="ms-opt">
           <img src="img/gen-o1-door-v4.jpg" alt="案Aのコンセプトフレーム：実際の時計の上に光の扉が開き、赤いベレー帽のシルエットが出てくる" loading="lazy">
           <span class="ms-tag">案A</span>
@@ -871,42 +1110,8 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
           <a class="ms-link" href="#directions">方向性を見る</a>
         </div>
       </div>
-      <p class="ms-note">制作手法・AIの活用・予算は、コンセプト決定後にご提案します。</p>
-    </div>
 
-    <div class="ms-part">
-      <p class="ms-num">04 · Next steps</p>
-      <h3 class="ms-q">進め方</h3>
-      <div class="ms-next">
-        <div class="ms-table-wrap">
-          <table class="ms-table">
-            <caption>スケジュール（案）</caption>
-            <tbody>
-              <tr><th>11月27日</th><td>コンセプト案のご提出（本資料）</td><td>Wild Tame</td></tr>
-              <tr><th>12月上旬</th><td>フィードバック・方向性のご決定</td><td>MP部様</td></tr>
-              <tr><th class="tbc">要確認</th><td>現地での夜間テスト（色・コントラスト）</td><td>店舗様・Wild Tame</td></tr>
-              <tr><th class="tbc">要確認</th><td>ストーリーボード・スタイルフレームのご提出</td><td>Wild Tame</td></tr>
-              <tr><th class="tbc">要確認</th><td>映像制作</td><td>Wild Tame</td></tr>
-              <tr><th class="tbc">要確認</th><td>MP部様へのご提出・ご確認</td><td>MP部様</td></tr>
-              <tr><th class="tbc">要確認</th><td>店舗への納品・搬入</td><td>店舗様・Wild Tame</td></tr>
-              <tr><th class="tbc">要確認</th><td>放映開始</td><td></td></tr>
-            </tbody>
-          </table>
-        </div>
-        <div>
-          <h4>ご確認させていただきたいこと</h4>
-          <ol class="ms-confirm">
-            <li><b>担当開始の時期</b><span>Wild Tameが担当するシーズンの開始時期</span></li>
-            <li><b>ご提出日とご確認期間</b><span>MP部様へのご提出日と、ご確認にかかる期間</span></li>
-            <li><b>納品・搬入</b><span>店舗への納品日と、再生機器への搬入方法</span></li>
-            <li><b>音の使用</b><span>時報や音楽を使えるかどうか</span></li>
-            <li><b>横浜店のコンセプト資料</b><span>リブランディングのコンセプト資料のご共有</span></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-
-    <h3 class="cd-h">コンセプトのご提案 全20ページ</h3>
+    <h3 class="cd-h">11月27日の初稿 全20ページ</h3>
     <p class="deckall-hint">横にスクロールしてページを送れます。クリックすると原寸で読めます。</p>
     <ol class="deckall">
         <li><button type="button" class="deckpeek-btn" data-set="master" data-deck="0" aria-label="1ページを拡大"><img src="img/master-ja-01-t.jpg" alt="提案書 1ページ：表紙" loading="lazy"></button><span><b>01</b> 表紙</span></li>
@@ -934,214 +1139,13 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
-<!-- ================= CONCEPT FRAMES ================= -->
-<section id="frames">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">コンセプトフレーム · クライアントのロビー写真から生成</span>
-      <h2><span class="jp">Same wall, new hour</span>同じ壁に、新しい時間を</h2>
-      <p class="lede">スライダーを動かして、現在のロビーと各アイデアを投影した壁を見比べてください。クライアント資料の写真をもとにMagnificで作成した、社内確認用の1kドラフトです。雰囲気とスケール感を示すもので、最終ビジュアルではありません。</p>
-    </div>
-    <div class="frames-grid">
-      <div>
-        <div class="compare" id="compare">
-          <img src="img/lobby.jpg" alt="The lobby today, lights on, no projection">
-          <img class="after" id="cmpAfter" src="img/gen-hero.jpg" alt="">
-          <span class="handle"></span>
-          <span class="lbl l">現在</span><span class="lbl r" id="cmpLbl">コンセプト</span>
-          <input type="range" id="cmpRange" min="0" max="100" value="38" aria-label="Compare today with the concept">
-        </div>
-        <p class="frame-note" id="frameNote"></p>
-      </div>
-      <div class="frame-list" id="frameList" role="group" aria-label="Concept frames"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= BRIEF ================= -->
-<section id="brief">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">そごうからの依頼</span>
-      <h2><span class="jp">A clock people come back to see</span>また見に来たくなる時計</h2>
-      <p class="lede">クライアント資料は、4つのキーワードと1つの目標で構成されています。大時計をエリアのランドマークにし、季節ごとのコンテンツで鮮度を保って来店頻度を高めること。</p>
-    </div>
-    <div class="keys">
-      <div class="key"><span class="w">MEMORY</span><span class="j">思い出・懐かしさ</span><p>思い出と懐かしさ。子どもの頃にこの時計を見ていた来館者は多い。</p></div>
-      <div class="key"><span class="w">MAGIC</span><span class="j">驚き・ファンタジー</span><p>驚きとファンタジー。壁がこんなことをするなんて、という意外性。</p></div>
-      <div class="key"><span class="w">MAGNET</span><span class="j">集客・街のシンボル</span><p>世代を超えて人を引き寄せる、横浜の集いの場とシンボル。</p></div>
-      <div class="key"><span class="w">SEASON</span><span class="j">季節・来店動機</span><p>また来る理由になる、季節の瞬間。</p></div>
-    </div>
-    <div class="voices" aria-label="Customer voices from the client deck">
-      <span class="voice">「からくり時計を復活させて」</span>
-      <span class="voice">「子どもの頃よく見ていた」</span>
-      <span class="voice">「初めての百貨店の思い出がからくり時計」</span>
-      <span class="voice">「イッツ・ア・スモールワールドが好きだった」</span>
-    </div>
-    <div class="numbers">
-      <div class="num"><span class="v">+10万人</span><span class="l">年間来館者数（クライアント目標）</span></div>
-      <div class="num"><span class="v">1.3億円</span><span class="l">年間売上効果（利益 +2,500万円）</span></div>
-      <div class="num"><span class="v">約4,000万人</span><span class="l">正面入口の年間通行者数</span></div>
-      <div class="num"><span class="v">5年</span><span class="l">プロジェクター耐用年数（常設）</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SEASONS ================= -->
-<section id="season">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">この壁の現在地</span>
-      <h2><span class="jp">Christmas is live. Spring is ours.</span>クリスマスは上映中。春からは私たちの番。</h2>
-    </div>
-    <div class="season">
-      <div class="s-item live"><span class="s-dot">12</span><span class="when">2026年12月1日〜25日</span><span class="pill live">上映中</span><p>からくり時計の中のクリスマス工房。</p></div>
-      <div class="s-item"><span class="s-dot">1</span><span class="when">2027年1〜2月</span><span class="pill plan">クライアント計画</span><p>チョコレートパラダイス（バレンタイン）。</p></div>
-      <div class="s-item"><span class="s-dot">3</span><span class="when">2027年3月〜</span><span class="pill plan">クライアント計画</span><p>フラワーテーマ（GREEN×EXPO 2027と連動）。</p></div>
-      <div class="s-item us"><span class="s-dot">↗</span><span class="when">2027年春〜</span><span class="pill us">私たちの提案</span><p>どの季節にも展開できる、繰り返し使える低コストのフォーマット。<a href="#shadow-seasons">一年の展開を見る</a>。</p></div>
-    </div>
-    <div class="xmas">
-      <img src="img/xmas-workshop.jpg" alt="Key visual for the Christmas show: the Seiko clock surrounded by gears, elves, Santa's sleigh and a fairy in a snowy night scene" loading="lazy">
-      <div class="chapters">
-        <div><b>からくり時計の目覚め</b><span>長い眠りから時計が目覚め、歯車が回り、小人たちが登場。</span></div>
-        <div><b>クリスマス工房のにぎわい</b><span>時計の中に工房が広がり、プレゼントが作られ運ばれていきます。</span></div>
-        <div><b>サンタクロースの旅立ち</b><span>雪が舞い、サンタが夜空へ旅立ちます。観覧無料。</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SITE ================= -->
-<section id="site">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">光で描く壁</span>
-      <h2><span class="jp">Dark marble, no speakers, a timer</span>暗い大理石、スピーカーなし、タイマー再生</h2>
-      <p class="lede">マーカーをタップしてください。主役は時計です。周囲の大理石は暗いオレンジ系で光を吸収するため、時計から離れるほどコントラストが落ちます。</p>
-    </div>
-    <div class="site-grid">
-      <div>
-        <div class="photo" id="photo">
-          <img src="img/lobby.jpg" alt="Sogo Yokohama B2 lobby: the square Seiko clock on a brown marble wall at left, a column, and the long marble band with the SOGO logo above the entrance at right" loading="lazy">
-          <button class="hot" type="button" style="left:17.5%;top:33%" data-k="clock" aria-pressed="true" aria-label="The clock">1</button>
-          <button class="hot" type="button" style="left:34.7%;top:58%" data-k="column" aria-pressed="false" aria-label="The column">2</button>
-          <button class="hot" type="button" style="left:60%;top:39%" data-k="band" aria-pressed="false" aria-label="The SOGO band">3</button>
-          <button class="hot" type="button" style="left:74%;top:40%" data-k="logo" aria-pressed="false" aria-label="The SOGO logo">4</button>
-          <button class="hot" type="button" style="left:52.5%;top:56%" data-k="screen" aria-pressed="false" aria-label="Directory screen">5</button>
-        </div>
-        <div class="hot-note" id="hotnote" aria-live="polite"></div>
-      </div>
-      <div class="stack">
-        <h3>納品仕様</h3>
-        <table class="specs">
-          <tr><th>ファイル</th><td class="mono">MP4</td></tr>
-          <tr><th>解像度</th><td class="mono">1台あたり 1920×1080</td></tr>
-          <tr><th>プロジェクター</th><td><span class="mono">3 ×</span> Panasonic PT-REZ15JLB、1チップDLPレーザー、<span class="mono">15,000 lm</span></td></tr>
-          <tr><th>画面全体</th><td class="mono">5760 px · 16,000 mm</td></tr>
-          <tr><th>グリッド1マス</th><td class="mono">800 × 500 mm</td></tr>
-          <tr><th>上映時間</th><td>約3分、タイマーで毎正時</td></tr>
-          <tr><th>音声</th><td>現場音声なし。時報のチャイムのみ。</td></tr>
-          <tr><th>設置</th><td>天井設置。保守：Success Co.</td></tr>
-        </table>
-        <img src="img/projector-plan.jpg" alt="Plan view: three projectors on the ceiling grid aiming at the curved clock wall and the straight SOGO wall" loading="lazy" style="border-radius:6px;background:#fff">
-      </div>
-    </div>
-
-    <div class="rules">
-      <div class="stack">
-        <h3>配色ルール：白と青は映え、緑とオレンジは沈む</h3>
-        <p class="lede" style="font-size:15px">各色見本は、オレンジブラウンの大理石に光を投影したイメージです。ミーティングで決めたルールは、高コントラストの白と青を主体にすること。現地の夜間テストで確認します。</p>
-        <div class="swatches" id="swatches"></div>
-      </div>
-      <ul class="constraints">
-        <li><span>面</span><span>時計がメインステージ。壁を白い布や紙で覆えばコントラストは上がりますが、SOGOマークは隠さないこと。</span></li>
-        <li><span>音</span><span>現場に音声出力なし。物語もテンポも笑いも、無音で成立させます。</span></li>
-        <li><span>再生</span><span>そごうの施工・映像業者によるタイマー自動再生。構成テンプレートの共有が必要です。</span></li>
-        <li><span>テスト</span><span>ロビー照明下での実際のコントラストを、現地の夜間テストで確認します。</span></li>
-        <li><span>予算</span><span>上限の提示なし。方向性ごとに3段階で提示します。</span></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ================= DIRECTIONS ================= -->
-<section id="directions">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">7つの方向性 × 3段階</span>
-      <h2><span class="jp">Made by hand, played by the hour</span>手でつくり、毎時上映する</h2>
-      <p class="lede">AからCは11月18日のミーティングから生まれた案。DからGはクリエイティブディレクションとして加えた4案で、それぞれブリーフの別のキーワードを狙っています。7案とも、CGアニメーションではなく実際の素材や実写をカメラで撮影してつくります。1本あたりのコストを抑えられるので、高価なループ1本ではなく短編を何本もつくれます。AIやCGに見慣れた人にも、手づくりの良さが伝わります。</p>
-    </div>
-    <div class="dir-tabs" role="tablist" aria-label="Pitch directions">
-      <button class="dir-tab" role="tab" id="tab-tactile" data-dir="tactile" aria-selected="true" aria-controls="dirpanel"><span class="k">方向性 A</span><span class="t">手ざわりの時計</span><span class="s">紙、砂、布、積み木</span></button>
-      <button class="dir-tab" role="tab" id="tab-oddball" data-dir="oddball" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 B</span><span class="t">へんてこな時間</span><span class="s">毎時ちがうサプライズ</span></button>
-      <button class="dir-tab" role="tab" id="tab-shadow" data-dir="shadow" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 C</span><span class="t">影絵</span><span class="s">手影絵が本物に変わる</span></button>
-      <button class="dir-tab" role="tab" id="tab-memory" data-dir="memory" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 D · 新規</span><span class="t">青写真の記憶</span><span class="s">青写真のアーカイブ、1時間に1年</span></button>
-      <button class="dir-tab" role="tab" id="tab-hands" data-dir="hands" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 E · 新規</span><span class="t">毎時の手しごと</span><span class="s">店の職人の手を大きく</span></button>
-      <button class="dir-tab" role="tab" id="tab-bay" data-dir="bay" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 F · 新規</span><span class="t">港への窓</span><span class="s">壁の向こうに紙の港</span></button>
-      <button class="dir-tab" role="tab" id="tab-hello" data-dir="hello" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 G · 新規</span><span class="t">あいさつする壁</span><span class="s">建物が毎時あいさつする</span></button>
-    </div>
-    <div id="dirpanel" role="tabpanel" aria-labelledby="tab-tactile"></div>
-  </div>
-</section>
-
-<!-- ================= SHADOW SEASONS ================= -->
-<section id="shadow-seasons">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">方向性Cを一年を通して</span>
-      <h2><span class="jp">A shadow on the wall, the season in the clock</span>壁には影、時計には季節</h2>
-      <p class="lede">どの季節も同じフォーマット。本物の手でつくる影、または棒につけた切り絵の人形が、光る帯を進んで時計へ向かいます。文字盤に入ると、フルカラーの本物に変わります。変わるのは影と種明かしだけなので、新しい季節も短い撮影で済み、新規制作は不要です。月を選んでください。</p>
-    </div>
-    <div class="months" role="tablist" aria-label="Seasons" id="months"></div>
-    <div class="season-stage">
-      <img id="seasonImg" src="img/gen-s-spring.jpg" alt="">
-      <div class="season-card stack" id="seasonCard" aria-live="polite"></div>
-    </div>
-    <div class="season-strip" id="seasonStrip" aria-label="All seasons"></div>
-  </div>
-</section>
-
-<!-- ================= DAY ================= -->
-<section id="day">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">1つの壁に、たくさんの映像</span>
-      <h2><span class="jp">A different three minutes every hour</span>毎時ちがう3分間</h2>
-      <p class="lede">1本のループを繰り返すのではなく、一日に複数の映像を流すことにしました。14時と11時で内容が違えば、人は時間を合わせて訪れ、また戻ってきて、見たものを投稿します。時間を選んでください。ラインナップは上で選んだ方向性に連動します。青い点のある時間にはコンセプトフレームがあります。タイトルは仮案です。</p>
-    </div>
-    <div class="day-scroll"><div class="day" id="dayrow" role="group" aria-label="Hourly shows"></div></div>
-    <div class="slot-detail" id="slotdetail" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- ================= CHARACTERS ================= -->
-<section id="characters">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">おすすめしないもの</span>
-      <h2><span class="jp">Why we are not leading with characters</span>キャラクターを主軸にしない理由</h2>
-      <p class="lede">キャラクターアニメーションも真剣に検討しました。3分のキャラクター映像を12本つくるには専門のフリーランスアニメーターが必要で、1分あたりのコストは上の3案よりはるかに高くなります。</p>
-    </div>
-    <div class="verdicts">
-      <div class="verdict"><span class="tag no">非推奨</span><h3>家族の一日</h3><p>朝・昼・夜を過ごす家族。共感は得やすいものの、複雑で高価、集客力も弱い。</p></div>
-      <div class="verdict"><span class="tag no">非推奨</span><h3>マスコット1体</h3><p>季節を重ねると飽きが来るうえ、クライアントがマスコットを恒久採用すると、その後の季節の自由度が狭まります。</p></div>
-      <div class="verdict"><span class="tag maybe">必須の場合</span><h3>5〜10体のキャラクター群</h3><p>子ども向け番組のアンサンブルのように、互いに無関係なキャラクターが毎時入れ替わる。シンプルな線画で1分未満のネタ、商品ともからみます。</p></div>
-      <div class="verdict"><span class="tag no">非推奨</span><h3>旧からくりの再現</h3><p>オリジナルや「イッツ・ア・スモールワールド」の仕掛けを模倣すると、著作権リスクがあり、本物と比べられてしまいます。</p></div>
-      <div class="verdict"><span class="tag no">非推奨</span><h3>実物の人形</h3><p>人形1体あたり10〜12万円、セット制作も必要で、暗い大理石の上ではコントラストが出にくい。平面の2Dや切り絵の方が有効です。</p></div>
-      <div class="verdict"><span class="tag later">次のフェーズで</span><h3>リアルタイム参加型</h3><p>QRコードで七夕の願いを送る、ライブカメラ映像を使うなどの案は、春までに確保できない技術パートナーが必要です。</p></div>
-    </div>
-    <p class="callout">キャラクターが必須の場合は、毎時ちがう映像ではなく、1本のループを毎時繰り返すことをおすすめします。方向性Gは、私たちが推す唯一のキャラクター案です。建物そのものが顔になるので、飽きられる別のマスコットは生まれません。</p>
-  </div>
-</section>
-
 <!-- ================= OPTIONS 01–02 ================= -->
 <section id="options">
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">2つのストーリー案</span>
       <h2><span class="jp">Two stories for the clock</span>時計のための、2つの物語</h2>
-      <p class="lede">どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。マスターコンセプトでは、案01は案Aのストーリー例、案02は案Bの表現例にあたります。</p>
+      <p class="lede">どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。11月27日の初稿では、案01は案Aのストーリー例、案02は案Bの表現例でした。</p>
     </div>
 
     <article class="opt" id="opt-01">
@@ -1349,6 +1353,81 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
   </div>
 </section>
 
+<!-- ================= CONCEPT FRAMES ================= -->
+<section id="frames">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">コンセプトフレーム · クライアントのロビー写真から生成</span>
+      <h2><span class="jp">Same wall, new hour</span>同じ壁に、新しい時間を</h2>
+      <p class="lede">スライダーを動かして、現在のロビーと各アイデアを投影した壁を見比べてください。クライアント資料の写真をもとにMagnificで作成した、社内確認用の1kドラフトです。雰囲気とスケール感を示すもので、最終ビジュアルではありません。</p>
+    </div>
+    <div class="frames-grid">
+      <div>
+        <div class="compare" id="compare">
+          <img src="img/lobby.jpg" alt="The lobby today, lights on, no projection">
+          <img class="after" id="cmpAfter" src="img/gen-hero.jpg" alt="">
+          <span class="handle"></span>
+          <span class="lbl l">現在</span><span class="lbl r" id="cmpLbl">コンセプト</span>
+          <input type="range" id="cmpRange" min="0" max="100" value="38" aria-label="Compare today with the concept">
+        </div>
+        <p class="frame-note" id="frameNote"></p>
+      </div>
+      <div class="frame-list" id="frameList" role="group" aria-label="Concept frames"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIRECTIONS ================= -->
+<section id="directions">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">7つの方向性 × 3段階</span>
+      <h2><span class="jp">Made by hand, played by the hour</span>手でつくり、毎時上映する</h2>
+      <p class="lede">AからCは11月18日のミーティングから生まれた案。DからGはクリエイティブディレクションとして加えた4案で、それぞれブリーフの別のキーワードを狙っています。7案とも、CGアニメーションではなく実際の素材や実写をカメラで撮影してつくります。1本あたりのコストを抑えられるので、高価なループ1本ではなく短編を何本もつくれます。AIやCGに見慣れた人にも、手づくりの良さが伝わります。</p>
+    </div>
+    <div class="dir-tabs" role="tablist" aria-label="Pitch directions">
+      <button class="dir-tab" role="tab" id="tab-tactile" data-dir="tactile" aria-selected="true" aria-controls="dirpanel"><span class="k">方向性 A</span><span class="t">手ざわりの時計</span><span class="s">紙、砂、布、積み木</span></button>
+      <button class="dir-tab" role="tab" id="tab-oddball" data-dir="oddball" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 B</span><span class="t">へんてこな時間</span><span class="s">毎時ちがうサプライズ</span></button>
+      <button class="dir-tab" role="tab" id="tab-shadow" data-dir="shadow" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 C</span><span class="t">影絵</span><span class="s">手影絵が本物に変わる</span></button>
+      <button class="dir-tab" role="tab" id="tab-memory" data-dir="memory" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 D · 新規</span><span class="t">青写真の記憶</span><span class="s">青写真のアーカイブ、1時間に1年</span></button>
+      <button class="dir-tab" role="tab" id="tab-hands" data-dir="hands" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 E · 新規</span><span class="t">毎時の手しごと</span><span class="s">店の職人の手を大きく</span></button>
+      <button class="dir-tab" role="tab" id="tab-bay" data-dir="bay" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 F · 新規</span><span class="t">港への窓</span><span class="s">壁の向こうに紙の港</span></button>
+      <button class="dir-tab" role="tab" id="tab-hello" data-dir="hello" aria-selected="false" aria-controls="dirpanel"><span class="k">方向性 G · 新規</span><span class="t">あいさつする壁</span><span class="s">建物が毎時あいさつする</span></button>
+    </div>
+    <div id="dirpanel" role="tabpanel" aria-labelledby="tab-tactile"></div>
+  </div>
+</section>
+
+<!-- ================= SHADOW SEASONS ================= -->
+<section id="shadow-seasons">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">方向性Cを一年を通して</span>
+      <h2><span class="jp">A shadow on the wall, the season in the clock</span>壁には影、時計には季節</h2>
+      <p class="lede">どの季節も同じフォーマット。本物の手でつくる影、または棒につけた切り絵の人形が、光る帯を進んで時計へ向かいます。文字盤に入ると、フルカラーの本物に変わります。変わるのは影と種明かしだけなので、新しい季節も短い撮影で済み、新規制作は不要です。月を選んでください。</p>
+    </div>
+    <div class="months" role="tablist" aria-label="Seasons" id="months"></div>
+    <div class="season-stage">
+      <img id="seasonImg" src="img/gen-s-spring.jpg" alt="">
+      <div class="season-card stack" id="seasonCard" aria-live="polite"></div>
+    </div>
+    <div class="season-strip" id="seasonStrip" aria-label="All seasons"></div>
+  </div>
+</section>
+
+<!-- ================= DAY ================= -->
+<section id="day">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">1つの壁に、たくさんの映像</span>
+      <h2><span class="jp">A different three minutes every hour</span>毎時ちがう3分間</h2>
+      <p class="lede">1本のループを繰り返すのではなく、一日に複数の映像を流すことにしました。14時と11時で内容が違えば、人は時間を合わせて訪れ、また戻ってきて、見たものを投稿します。時間を選んでください。ラインナップは上で選んだ方向性に連動します。青い点のある時間にはコンセプトフレームがあります。タイトルは仮案です。</p>
+    </div>
+    <div class="day-scroll"><div class="day" id="dayrow" role="group" aria-label="Hourly shows"></div></div>
+    <div class="slot-detail" id="slotdetail" aria-live="polite"></div>
+  </div>
+</section>
+
 <!-- ================= WALL SIMULATOR ================= -->
 <section id="play">
   <div class="wrap">
@@ -1370,6 +1449,132 @@ html[lang="ja"] .concept-quote{font-family:var(--f-jp);font-weight:700}
       </div>
       <div class="sim-scroll"><canvas id="wall" width="1600" height="300" aria-label="Simulated lobby wall with the clock on the left and the SOGO band on the right, showing the selected concept"></canvas></div>
       <p class="sim-caption" id="simcap">壁のスケッチです（完成イメージではありません）。時計の針は横浜の現在時刻を示します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHARACTERS ================= -->
+<section id="characters">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">おすすめしないもの</span>
+      <h2><span class="jp">Why we are not leading with characters</span>キャラクターを主軸にしない理由</h2>
+      <p class="lede">キャラクターアニメーションも真剣に検討しました。3分のキャラクター映像を12本つくるには専門のフリーランスアニメーターが必要で、1分あたりのコストは上の3案よりはるかに高くなります。</p>
+    </div>
+    <div class="verdicts">
+      <div class="verdict"><span class="tag no">非推奨</span><h3>家族の一日</h3><p>朝・昼・夜を過ごす家族。共感は得やすいものの、複雑で高価、集客力も弱い。</p></div>
+      <div class="verdict"><span class="tag no">非推奨</span><h3>マスコット1体</h3><p>季節を重ねると飽きが来るうえ、クライアントがマスコットを恒久採用すると、その後の季節の自由度が狭まります。</p></div>
+      <div class="verdict"><span class="tag maybe">必須の場合</span><h3>5〜10体のキャラクター群</h3><p>子ども向け番組のアンサンブルのように、互いに無関係なキャラクターが毎時入れ替わる。シンプルな線画で1分未満のネタ、商品ともからみます。</p></div>
+      <div class="verdict"><span class="tag no">非推奨</span><h3>旧からくりの再現</h3><p>オリジナルや「イッツ・ア・スモールワールド」の仕掛けを模倣すると、著作権リスクがあり、本物と比べられてしまいます。</p></div>
+      <div class="verdict"><span class="tag no">非推奨</span><h3>実物の人形</h3><p>人形1体あたり10〜12万円、セット制作も必要で、暗い大理石の上ではコントラストが出にくい。平面の2Dや切り絵の方が有効です。</p></div>
+      <div class="verdict"><span class="tag later">次のフェーズで</span><h3>リアルタイム参加型</h3><p>QRコードで七夕の願いを送る、ライブカメラ映像を使うなどの案は、春までに確保できない技術パートナーが必要です。</p></div>
+    </div>
+    <p class="callout">キャラクターが必須の場合は、毎時ちがう映像ではなく、1本のループを毎時繰り返すことをおすすめします。方向性Gは、私たちが推す唯一のキャラクター案です。建物そのものが顔になるので、飽きられる別のマスコットは生まれません。</p>
+  </div>
+</section>
+
+<!-- ================= BRIEF ================= -->
+<section id="brief">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">そごうからの依頼</span>
+      <h2><span class="jp">A clock people come back to see</span>また見に来たくなる時計</h2>
+      <p class="lede">クライアント資料は、4つのキーワードと1つの目標で構成されています。大時計をエリアのランドマークにし、季節ごとのコンテンツで鮮度を保って来店頻度を高めること。</p>
+    </div>
+    <div class="keys">
+      <div class="key"><span class="w">MEMORY</span><span class="j">思い出・懐かしさ</span><p>思い出と懐かしさ。子どもの頃にこの時計を見ていた来館者は多い。</p></div>
+      <div class="key"><span class="w">MAGIC</span><span class="j">驚き・ファンタジー</span><p>驚きとファンタジー。壁がこんなことをするなんて、という意外性。</p></div>
+      <div class="key"><span class="w">MAGNET</span><span class="j">集客・街のシンボル</span><p>世代を超えて人を引き寄せる、横浜の集いの場とシンボル。</p></div>
+      <div class="key"><span class="w">SEASON</span><span class="j">季節・来店動機</span><p>また来る理由になる、季節の瞬間。</p></div>
+    </div>
+    <div class="voices" aria-label="Customer voices from the client deck">
+      <span class="voice">「からくり時計を復活させて」</span>
+      <span class="voice">「子どもの頃よく見ていた」</span>
+      <span class="voice">「初めての百貨店の思い出がからくり時計」</span>
+      <span class="voice">「イッツ・ア・スモールワールドが好きだった」</span>
+    </div>
+    <div class="numbers">
+      <div class="num"><span class="v">+10万人</span><span class="l">年間来館者数（クライアント目標）</span></div>
+      <div class="num"><span class="v">1.3億円</span><span class="l">年間売上効果（利益 +2,500万円）</span></div>
+      <div class="num"><span class="v">約4,000万人</span><span class="l">正面入口の年間通行者数</span></div>
+      <div class="num"><span class="v">5年</span><span class="l">プロジェクター耐用年数（常設）</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SEASONS ================= -->
+<section id="season">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">この壁の現在地</span>
+      <h2><span class="jp">Christmas is live. Spring is ours.</span>クリスマスは上映中。春からは私たちの番。</h2>
+    </div>
+    <div class="season">
+      <div class="s-item live"><span class="s-dot">12</span><span class="when">2026年12月1日〜25日</span><span class="pill live">上映中</span><p>からくり時計の中のクリスマス工房。</p></div>
+      <div class="s-item"><span class="s-dot">1</span><span class="when">2027年1〜2月</span><span class="pill plan">クライアント計画</span><p>チョコレートパラダイス（バレンタイン）。</p></div>
+      <div class="s-item"><span class="s-dot">3</span><span class="when">2027年3月〜</span><span class="pill plan">クライアント計画</span><p>フラワーテーマ（GREEN×EXPO 2027と連動）。</p></div>
+      <div class="s-item us"><span class="s-dot">↗</span><span class="when">2027年春〜</span><span class="pill us">私たちの提案</span><p>どの季節にも展開できる、繰り返し使える低コストのフォーマット。<a href="#shadow-seasons">一年の展開を見る</a>。</p></div>
+    </div>
+    <div class="xmas">
+      <img src="img/xmas-workshop.jpg" alt="Key visual for the Christmas show: the Seiko clock surrounded by gears, elves, Santa's sleigh and a fairy in a snowy night scene" loading="lazy">
+      <div class="chapters">
+        <div><b>からくり時計の目覚め</b><span>長い眠りから時計が目覚め、歯車が回り、小人たちが登場。</span></div>
+        <div><b>クリスマス工房のにぎわい</b><span>時計の中に工房が広がり、プレゼントが作られ運ばれていきます。</span></div>
+        <div><b>サンタクロースの旅立ち</b><span>雪が舞い、サンタが夜空へ旅立ちます。観覧無料。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SITE ================= -->
+<section id="site">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">光で描く壁</span>
+      <h2><span class="jp">Dark marble, no speakers, a timer</span>暗い大理石、スピーカーなし、タイマー再生</h2>
+      <p class="lede">マーカーをタップしてください。主役は時計です。周囲の大理石は暗いオレンジ系で光を吸収するため、時計から離れるほどコントラストが落ちます。</p>
+    </div>
+    <div class="site-grid">
+      <div>
+        <div class="photo" id="photo">
+          <img src="img/lobby.jpg" alt="Sogo Yokohama B2 lobby: the square Seiko clock on a brown marble wall at left, a column, and the long marble band with the SOGO logo above the entrance at right" loading="lazy">
+          <button class="hot" type="button" style="left:17.5%;top:33%" data-k="clock" aria-pressed="true" aria-label="The clock">1</button>
+          <button class="hot" type="button" style="left:34.7%;top:58%" data-k="column" aria-pressed="false" aria-label="The column">2</button>
+          <button class="hot" type="button" style="left:60%;top:39%" data-k="band" aria-pressed="false" aria-label="The SOGO band">3</button>
+          <button class="hot" type="button" style="left:74%;top:40%" data-k="logo" aria-pressed="false" aria-label="The SOGO logo">4</button>
+          <button class="hot" type="button" style="left:52.5%;top:56%" data-k="screen" aria-pressed="false" aria-label="Directory screen">5</button>
+        </div>
+        <div class="hot-note" id="hotnote" aria-live="polite"></div>
+      </div>
+      <div class="stack">
+        <h3>納品仕様</h3>
+        <table class="specs">
+          <tr><th>ファイル</th><td class="mono">MP4</td></tr>
+          <tr><th>解像度</th><td class="mono">1台あたり 1920×1080</td></tr>
+          <tr><th>プロジェクター</th><td><span class="mono">3 ×</span> Panasonic PT-REZ15JLB、1チップDLPレーザー、<span class="mono">15,000 lm</span></td></tr>
+          <tr><th>画面全体</th><td class="mono">5760 px · 16,000 mm</td></tr>
+          <tr><th>グリッド1マス</th><td class="mono">800 × 500 mm</td></tr>
+          <tr><th>上映時間</th><td>約3分、タイマーで毎正時</td></tr>
+          <tr><th>音声</th><td>現場音声なし。時報のチャイムのみ。</td></tr>
+          <tr><th>設置</th><td>天井設置。保守：Success Co.</td></tr>
+        </table>
+        <img src="img/projector-plan.jpg" alt="Plan view: three projectors on the ceiling grid aiming at the curved clock wall and the straight SOGO wall" loading="lazy" style="border-radius:6px;background:#fff">
+      </div>
+    </div>
+
+    <div class="rules">
+      <div class="stack">
+        <h3>配色ルール：白と青は映え、緑とオレンジは沈む</h3>
+        <p class="lede" style="font-size:15px">各色見本は、オレンジブラウンの大理石に光を投影したイメージです。ミーティングで決めたルールは、高コントラストの白と青を主体にすること。現地の夜間テストで確認します。</p>
+        <div class="swatches" id="swatches"></div>
+      </div>
+      <ul class="constraints">
+        <li><span>面</span><span>時計がメインステージ。壁を白い布や紙で覆えばコントラストは上がりますが、SOGOマークは隠さないこと。</span></li>
+        <li><span>音</span><span>現場に音声出力なし。物語もテンポも笑いも、無音で成立させます。</span></li>
+        <li><span>再生</span><span>そごうの施工・映像業者によるタイマー自動再生。構成テンプレートの共有が必要です。</span></li>
+        <li><span>テスト</span><span>ロビー照明下での実際のコントラストを、現地の夜間テストで確認します。</span></li>
+        <li><span>予算</span><span>上限の提示なし。方向性ごとに3段階で提示します。</span></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -2038,6 +2243,29 @@ setDir(dir);
     {src:'img/deck-12.png',cap:'コンセプト案 12ページ · 案02 なぜ響くのか'},
     {src:'img/deck-13.png',cap:'コンセプト案 13ページ · 参考：ほかに検討した3つの方向性'},
     {src:'img/deck-14.png',cap:'コンセプト案 14ページ · 次のステップ'}
+    ],
+    board:[
+      {src:'img/board-01.jpg',cap:'マスタースライド 1 · 表紙'},
+      {src:'img/board-02.jpg',cap:'マスタースライド 2 · はじめに'},
+      {src:'img/board-03.jpg',cap:'マスタースライド 3 · これまでの学び'},
+      {src:'img/board-04.jpg',cap:'マスタースライド 4 · 入口から始まる、そごうへの期待'},
+      {src:'img/board-05.jpg',cap:'マスタースライド 5 · 「思い出は、未来になる」を、次の体験へ'},
+      {src:'img/board-06.jpg',cap:'マスタースライド 6 · 01 · 誰に届けるか'},
+      {src:'img/board-07.jpg',cap:'マスタースライド 7 · あの時計を見上げていた子どもたちが、いま、親になっている。'},
+      {src:'img/board-08.jpg',cap:'マスタースライド 8 · 3つのお客さま像'},
+      {src:'img/board-09.jpg',cap:'マスタースライド 9 · 02 · どんな気持ちを届けるか'},
+      {src:'img/board-10.jpg',cap:'マスタースライド 10 · 過去・現在・未来をつなぐ'},
+      {src:'img/board-11.jpg',cap:'マスタースライド 11 · 広告ではなく、街の「習慣」になる時計へ。'},
+      {src:'img/board-12.jpg',cap:'マスタースライド 12 · 03 · コンセプト案'},
+      {src:'img/board-13.jpg',cap:'マスタースライド 13 · 3つのコンセプト案（メモ付き）'},
+      {src:'img/board-14.jpg',cap:'マスタースライド 14 · 案B · 3世代のアイデア'},
+      {src:'img/board-15.jpg',cap:'マスタースライド 15 · 案B · 季節でめぐる横浜の歴史'},
+      {src:'img/board-16.jpg',cap:'マスタースライド 16 · Wild Tameのおすすめ（メモ付き）'},
+      {src:'img/board-17.jpg',cap:'マスタースライド 17 · 表現の前提（メモ付き）'},
+      {src:'img/board-18.jpg',cap:'マスタースライド 18 · 04 · 進め方'},
+      {src:'img/board-19.jpg',cap:'マスタースライド 19 · スケジュール（案）'},
+      {src:'img/board-20.jpg',cap:'マスタースライド 20 · ご確認させていただきたいこと'},
+      {src:'img/board-21.jpg',cap:'マスタースライド 21 · Thank you'}
     ],
     master:[
       {src:'img/master-ja-01.png',cap:'コンセプトのご提案 1ページ · 表紙'},

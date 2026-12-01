@@ -1,95 +1,659 @@
 [
  [
-  "<a href=\"#three\">Three concepts</a>",
-  "<a href=\"#three\">3つの軸</a>"
+  "<a href=\"#intro\">Intro</a>",
+  "<a href=\"#intro\">はじめに</a>"
+ ],
+ [
+  "<a href=\"#who\">01 Who</a>",
+  "<a href=\"#who\">01 誰に</a>"
+ ],
+ [
+  "<a href=\"#feeling\">02 Feeling</a>",
+  "<a href=\"#feeling\">02 気持ち</a>"
+ ],
+ [
+  "<a href=\"#concepts\">03 Concept</a>",
+  "<a href=\"#concepts\">03 コンセプト</a>"
+ ],
+ [
+  "<a href=\"#growing-up\">Generations</a>",
+  "<a href=\"#growing-up\">3世代</a>"
+ ],
+ [
+  "<a href=\"#recommendation\">Recommendation</a>",
+  "<a href=\"#recommendation\">おすすめ</a>"
+ ],
+ [
+  "<a href=\"#next-steps\">04 Next steps</a>",
+  "<a href=\"#next-steps\">04 進め方</a>"
+ ],
+ [
+  "<a href=\"#slides\">Master slides</a>",
+  "<a href=\"#slides\">マスタースライド</a>"
+ ],
+ [
+  "<a href=\"#ideation\">Ideation</a>",
+  "<a href=\"#ideation\">アイデアの記録</a>"
+ ],
+ [
+  "Concept proposal · Sogo Yokohama lobby clock projection mapping",
+  "コンセプトのご提案 · そごう横浜店 大型時計プロジェクションマッピング"
+ ],
+ [
+  "<p class=\"hero-tag\">In a place you pass every day, find something new to love.</p>",
+  "<p class=\"hero-tag\">いつもの場所で、まだ知らない「好き」に出会う。</p>"
+ ],
+ [
+  "The karakuri clock at Sogo Yokohama’s B2 main entrance ran from 1985 to 2008, and since 1 December it runs again as light. Our main idea: the three generations who have walked with this clock, and the Yokohama it has watched over. This page follows the master slides, in order.",
+  "そごう横浜店 地下2階正面入口のからくり時計は、1985年から2008年まで親しまれ、12月1日に光の時計として再始動しました。メインのアイデアは、この時計とともに歩んできた3世代と、時計が見守ってきた横浜。このページは、マスタースライドの順に沿って構成しています。"
+ ],
+ [
+  "<dt>Shows</dt><dd>Hourly, 3 min at most, 10:00 to 20:00</dd>",
+  "<dt>上映</dt><dd>毎正時、最大3分、10:00〜20:00</dd>"
+ ],
+ [
+  "<span class=\"k\">Note on the master</span>",
+  "<span class=\"k\">マスターのメモ</span>"
+ ],
+ [
+  "<span class=\"eyebrow\">Introduction · master slides 2–5</span>",
+  "<span class=\"eyebrow\">はじめに · マスタースライド 2〜5</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">はじめに</span>Bring the clock back as something people look forward to</h2>",
+  "<h2><span class=\"jp\">Introduction</span>お客さまが「楽しみにする」時計へ</h2>"
+ ],
+ [
+  "As Sogo Yokohama rebrands, we want to bring the B2F lobby clock back as something customers look forward to. This document proposes the concept behind it: who it is for, and what we want them to feel.",
+  "そごう横浜店のリブランディングにあわせて、地下2階の大型時計を、お客さまが「楽しみにする」場所としてよみがえらせる。本資料では、そのための「誰に・どんな気持ちを」届けるかというコンセプトをご提案します。"
+ ],
+ [
+  "<li><b>Together</b><span>Walking alongside our customers; something of real value.</span></li>",
+  "<li><b>一緒に歩む</b><span>お客様と一緒に歩む、価値のあるもの。</span></li>"
+ ],
+ [
+  "<p class=\"ms-num\">Where it starts</p>",
+  "<p class=\"ms-num\">入口から</p>"
+ ],
+ [
+  "<h3 class=\"ms-q\">Anticipation for Sogo starts at the entrance</h3>",
+  "<h3 class=\"ms-q\">入口から始まる、そごうへの期待</h3>"
+ ],
+ [
+  "<figcaption>Photo of the entrance · B2 main entrance</figcaption>",
+  "<figcaption>入口の写真 · 地下2階正面入口</figcaption>"
+ ],
+ [
+  "<p class=\"ms-big\">“Come here, and you’ll always find something.” We will grow that anticipation, starting with the clock.</p>",
+  "<p class=\"ms-big\">「ここに来ると、何かに出会える」その期待を、時計から育てます。</p>"
+ ],
+ [
+  "For people who pass the Sogo Yokohama entrance every day, we bring discoveries that make them look up, and small moments of delight. By adding something new each season, we turn the pleasure of watching the clock into the pleasure of visiting Sogo.",
+  "そごう横浜店の入口を日常的に通る人に、思わず見上げたくなる発見と、小さな楽しみを届けます。季節ごとに新しい出会いを重ねることで、時計を見る楽しみを、そごうを訪れる楽しみへつなげます。"
+ ],
+ [
+  "<dt>Who</dt><dd>Centred on people who live or work in Yokohama and pass the entrance every day.</dd>",
+  "<dt>誰に</dt><dd>横浜で暮らす・働く、入口を日常的に通る人を中心に。</dd>"
+ ],
+ [
+  "<dt>What feeling</dt><dd>Curiosity, the joy of discovering what you love, and looking forward to next time.</dd>",
+  "<dt>どんな気持ちを</dt><dd>好奇心、自分の「好き」に気づく喜び、次への期待。</dd>"
+ ],
+ [
+  "<dt>What place</dt><dd>“The Magnet Place”, somewhere people want to stop by again and again.</dd>",
+  "<dt>どんな場所へ</dt><dd>何度でも立ち寄りたくなる「The Magnet Place」へ。</dd>"
+ ],
+ [
+  "<b>Keeping time with our customers</b><span>The clock marks the hours alongside the people who pass it.</span>",
+  "<b>お客様と時を刻む</b><span>時計が、ここを通る人と一緒に時を刻んでいく。</span>"
+ ],
+ [
+  "<b>No sales messages up front</b><span>Sogo comes through in the experience, never as an advert on the wall.</span>",
+  "<b>商売系が正面に見えない形</b><span>そごうらしさは体験から伝わるように。壁に広告として出すことはしない。</span>"
+ ],
+ [
+  "<p class=\"ms-num\">Sogo &amp; Seibu’s concept</p>",
+  "<p class=\"ms-num\">そごう・西武のコンセプト</p>"
+ ],
+ [
+  "<h3 class=\"ms-q\">Carrying “Memories become the future” forward</h3>",
+  "<h3 class=\"ms-q\">「思い出は、未来になる」を、次の体験へ</h3>"
+ ],
+ [
+  "<p class=\"ms-big\">A clock where the nostalgia of those who remember meets the discovery of those seeing it for the first time.</p>",
+  "<p class=\"ms-big\">昔を知る人の懐かしさと、初めて見る人の発見が出会う時計へ。</p>"
+ ],
+ [
+  "The old karakuri clock held memories of looking up at it as a family, and the excitement of a trip to the department store. Carrying that forward, we aim to create a place where today’s visitors find new joys too.",
+  "かつてのからくり時計には、家族で見上げた時間や、デパートを訪れる楽しみがありました。その想いを受け継ぎながら、いま訪れる人にとっても、新しい楽しみが生まれる場所を目指します。"
+ ],
+ [
+  "<li><b>MEMORY</b><span>Time spent with someone becomes a lasting memory.</span></li>",
+  "<li><b>MEMORY</b><span>誰かと過ごした時間が、思い出として残る。</span></li>"
+ ],
+ [
+  "<li><b>MAGIC</b><span>A familiar clock shows an unexpected side.</span></li>",
+  "<li><b>MAGIC</b><span>見慣れた時計が、思いがけない表情を見せる。</span></li>"
+ ],
+ [
+  "<li><b>MAGNET</b><span>People stop by, looking forward to the experience.</span></li>",
+  "<li><b>MAGNET</b><span>その体験を楽しみに、人が立ち寄る。</span></li>"
+ ],
+ [
+  "<li><b>SEASON</b><span>Every new season brings a new encounter.</span></li>",
+  "<li><b>SEASON</b><span>季節が変わるたびに、新しい出会いがある。</span></li>"
+ ],
+ [
+  "<p class=\"ms-src\">Source: Sogo &amp; Seibu, Yokohama Store Projection Mapping Concept.</p>",
+  "<p class=\"ms-src\">出典：そごう・西武「【横浜店】プロジェクションマッピング コンセプト」</p>"
+ ],
+ [
+  "<span class=\"eyebrow\">01 · Audience · master slides 6–8</span>",
+  "<span class=\"eyebrow\">01 · Who · マスタースライド 6〜8</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">誰に届けるか</span>Who is it for?</h2>",
+  "<h2><span class=\"jp\">Who is it for?</span>誰に届けるか</h2>"
+ ],
+ [
+  "<span class=\"eyebrow\">02 · Feeling · master slides 9–11</span>",
+  "<span class=\"eyebrow\">02 · Feeling · マスタースライド 9〜11</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">どんな気持ちを届けるか</span>What should people feel?</h2>",
+  "<h2><span class=\"jp\">What should people feel?</span>どんな気持ちを届けるか</h2>"
+ ],
+ [
+  "<span class=\"eyebrow\">03 · Concept · master slides 12–15</span>",
+  "<span class=\"eyebrow\">03 · Concept · マスタースライド 12〜15</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">コンセプト案</span>One main idea, told through Yokohama’s seasons</h2>",
+  "<h2><span class=\"jp\">One main idea, told through Yokohama’s seasons</span>ひとつのメインアイデアを、横浜の季節で語る</h2>"
+ ],
+ [
+  "After review, Option B is the main idea and Option A becomes the clock’s own story of Yokohama. Option C is taken out and kept in Ideation at the bottom of the page.",
+  "検討の結果、案Bをメインのアイデアに、案Aを「時計が見てきた横浜の歩み」に再構成しました。案Cは外し、ページ下部の「アイデアの記録」に残しています。"
+ ],
+ [
+  "Projection frame · to come</div>",
+  "投影フレーム · 制作予定</div>"
+ ],
+ [
+  "<span class=\"tri-n mono\">Main idea · Option B</span>",
+  "<span class=\"tri-n mono\">メインアイデア · 案B</span>"
+ ],
+ [
+  "<span class=\"tri-d\">How life changes across three generations of people who have walked with the clock. Ties in with the renewal and the new flagship status.</span>",
+  "<span class=\"tri-d\">時計と歩んできた人たちの、3世代を通した移り変わり。リニューアル・本店化とも重なります。</span>"
+ ],
+ [
+  "<span class=\"tri-tag\">Main audience: Core</span>",
+  "<span class=\"tri-tag\">主な対象：中心</span>"
+ ],
+ [
+  "<span class=\"tri-go\">See the three generations</span>",
+  "<span class=\"tri-go\">3世代の物語を見る</span>"
+ ],
+ [
+  "<span class=\"tri-n mono\">Option A, reframed · Yokohama history</span>",
+  "<span class=\"tri-n mono\">案A（再構成）· 横浜の歴史</span>"
+ ],
+ [
+  "<b class=\"tri-q\">“The past, present and future the clock has seen.”</b>",
+  "<b class=\"tri-q\">「時計が見てきた過去・現在・未来」</b>"
+ ],
+ [
+  "<span class=\"tri-d\">Focus on the clock itself, and share the Yokohama it has watched over: the city’s firsts, season by season.</span>",
+  "<span class=\"tri-d\">時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有します。街の「はじめて」を季節ごとに。</span>"
+ ],
+ [
+  "<span class=\"tri-tag\">Main audience: Core, Frequency</span>",
+  "<span class=\"tri-tag\">主な対象：中心・頻度</span>"
+ ],
+ [
+  "<span class=\"eyebrow\">Main idea · Option B · three generations</span>",
+  "<span class=\"eyebrow\">メインアイデア · 案B · 3世代</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">この時計と、歩いてきた。これからも。</span>We’ve walked with this clock. And we always will.</h2>",
+  "<h2><span class=\"jp\">We’ve walked with this clock. And we always will.</span>この時計と、歩いてきた。これからも。</h2>"
+ ],
+ [
+  "The main idea follows three generations of people who have walked with this clock. Follow one of them, born in 1983, through five chapters. Each one is told by the projection itself, in light on the real clock and band, with the clock still showing the time. The life is illustrative; the years are real.",
+  "メインのアイデアは、この時計とともに歩んできた人たちの3世代。1983年生まれのひとりを、5つの章で追いかけます。どの章も、プロジェクションそのものが物語を語ります。実際の時計と帯に光で描き、時計は時刻を示したまま。人物は架空ですが、年代は実際のものです。"
+ ],
+ [
+  "<b>3 generation idea</b><span>How life changes across three generations of people who have walked with the clock.</span>",
+  "<b>3世代のアイデア</b><span>時計と歩んできた人たちの３世代を通した移り変わり。</span>"
+ ],
+ [
+  "<span class=\"gu2-wall\"><b>On the wall</b>",
+  "<span class=\"gu2-wall\"><b>壁に映るもの</b>"
+ ],
+ [
+  "<span class=\"gu-age\">Age 5 · Winter</span>",
+  "<span class=\"gu-age\">5歳 · 冬</span>"
+ ],
+ [
+  "<span class=\"gu-age\">Age 15 · Summer</span>",
+  "<span class=\"gu-age\">15歳 · 夏</span>"
+ ],
+ [
+  "<span class=\"gu-age\">Age 25 · Autumn</span>",
+  "<span class=\"gu-age\">25歳 · 秋</span>"
+ ],
+ [
+  "<span class=\"gu-age\">Age 43 · Winter</span>",
+  "<span class=\"gu-age\">43歳 · 冬</span>"
+ ],
+ [
+  "<span class=\"gu-age\">Age 67 · Spring</span>",
+  "<span class=\"gu-age\">67歳 · 春</span>"
+ ],
+ [
+  "<b class=\"gu-t\">Looking up</b>",
+  "<b class=\"gu-t\">見上げる</b>"
+ ],
+ [
+  "<b class=\"gu-t\">Where we met</b>",
+  "<b class=\"gu-t\">出会った場所</b>"
+ ],
+ [
+  "<b class=\"gu-t\">The clock stops</b>",
+  "<b class=\"gu-t\">時計が止まる</b>"
+ ],
+ [
+  "<b class=\"gu-t\">Back, with my kids</b>",
+  "<b class=\"gu-t\">わが子と、もう一度</b>"
+ ],
+ [
+  "<b class=\"gu-t\">Passing it on</b>",
+  "<b class=\"gu-t\">次の世代へ</b>"
+ ],
+ [
+  "<span class=\"gu-d\">A winter evening. Holding mum’s hand and sharing a hot yakiimo from the street cart, waiting for the clock to come alive on the hour.</span>",
+  "<span class=\"gu-d\">冬の夕方。母と手をつなぎ、屋台の焼き芋を分け合いながら、正時に時計が動き出すのを待つ。</span>"
+ ],
+ [
+  "<span class=\"gu-d\">“Under the clock at four.” Friends in yukata meet before the summer fireworks, and she first talks to the boy she will one day marry.</span>",
+  "<span class=\"gu-d\">「4時に、時計の下で」。夏の花火大会の前、浴衣姿の友だちと待ち合わせ。のちに結婚する彼と、はじめて言葉を交わしたのもここ。</span>"
+ ],
+ [
+  "<span class=\"gu-d\">Autumn, commuting through the lobby. Now dating the boy from the fireworks, they still meet under the clock. That year it goes quiet.</span>",
+  "<span class=\"gu-d\">秋。毎日ロビーを通って通勤する日々。あの花火の日の彼と付き合い、いまも時計の下で待ち合わせる。その年、時計は静かに止まる。</span>"
+ ],
+ [
+  "<span class=\"gu-d\">December, and the clock runs again as light. Sharing a yakiimo with their son, they watch him look up the way they once did.</span>",
+  "<span class=\"gu-d\">12月、時計が光となってふたたび動き出す。息子と焼き芋を分け合いながら、かつての自分のように見上げる姿を見守る。</span>"
+ ],
+ [
+  "<span class=\"gu-d\">Cherry blossom season. Bringing a granddaughter to catch the clock on the hour: three generations who share one meeting spot.</span>",
+  "<span class=\"gu-d\">桜の季節。孫娘を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>"
+ ],
+ [
+  "Snow drifts down the clock wall in sepia light. A girl and her mother, drawn in light, share a yakiimo along the band, and the steam curls up into the clock as its little doors open.",
+  "セピア色の光の中、時計の壁に雪が舞う。帯には光で描かれた女の子と母が焼き芋を分け合い、湯気が時計へと立ちのぼると、小さな扉が開く。"
+ ],
+ [
+  "Fireworks bloom around the clock. Friends in yukata gather along the band, and at the end of the line a girl and a boy meet for the first time.",
+  "時計のまわりに花火が咲く。帯には浴衣姿の友だちが集まり、列の端で女の子と男の子がはじめて出会う。"
+ ],
+ [
+  "Leaves fall along the band as the couple meet under the clock. Then the little doors close, and the light fades back to bare marble.",
+  "帯に落ち葉が舞い、ふたりが時計の下で待ち合わせる。やがて小さな扉が閉じ、光は消えて、大理石の壁に戻っていく。"
+ ],
+ [
+  "The clock lights up again and its doors swing open. Along the band, a family shares a yakiimo, and the boy points up at the clock.",
+  "時計がふたたび光り、扉が開く。帯では家族が焼き芋を分け合い、男の子が時計を指さす。"
+ ],
+ [
+  "Blossom drifts across the wall. A grandmother and her granddaughter look up, while the memories of 1988 and 1998 fade in behind them.",
+  "壁いっぱいに桜が舞う。祖母と孫娘が時計を見上げ、その後ろに1988年と1998年の思い出が浮かび上がる。"
+ ],
+ [
+  "<span class=\"eyebrow\">Option A, reframed · the past, present and future the clock has seen</span>",
+  "<span class=\"eyebrow\">案A（再構成）· 時計が見てきた過去・現在・未来</span>"
+ ],
+ [
+  "This idea puts the clock itself at the centre and shares the Yokohama it has watched over. Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. These anniversaries also become the seasonal chapters of the main idea. Under each event is how it could be used on the wall.",
+  "時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有するアイデアです。横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。これらの記念日は、メインアイデアの季節ごとの章にもなります。各出来事の下に、マッピングでの使い方を添えています。"
+ ],
+ [
+  "<b>The past, present and future the clock has seen</b><span>Focus on the clock itself, and share the Yokohama it has watched over.</span>",
+  "<b>時計が見てきた過去・現在・未来</b><span>時計自体にフォーカスをして、時計が見てきた横浜の歩みを共有。</span>"
+ ],
+ [
+  "<b>History of Yokohama, by season</b><span>Spring, summer, autumn and winter replace the seasonal letters as Option B’s expression.</span>",
+  "<b>季節でめぐる横浜の歴史</b><span>案Bの表現例を「季節の手紙」から、春・夏・秋・冬の横浜の歴史に置き換え。</span>"
+ ],
+ [
+  "<span class=\"eyebrow\">Note on the master · where the story goes</span>",
+  "<span class=\"eyebrow\">マスターのメモ · 物語の行き先</span>"
+ ],
+ [
+  "<p class=\"pr-future-d\">Yokohama’s history is the past, the three generations are the present, and the clock carries both forward.</p>",
+  "<p class=\"pr-future-d\">横浜の歴史が過去、3世代が現在。そして時計は、そのどちらも未来へとつないでいきます。</p>"
+ ],
+ [
+  "<span class=\"eyebrow\">Wild Tame’s recommendation (first draft) · master slides 16–17</span>",
+  "<span class=\"eyebrow\">Wild Tameのおすすめ（たたき台）· マスタースライド 16〜17</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">案Bを全体の軸に。</span>Option B as the core, with Yokohama’s history every day</h2>",
+  "<h2><span class=\"jp\">Option B as the core, with Yokohama’s history every day</span>案Bを全体の軸に。日常は横浜の歴史で。</h2>"
+ ],
+ [
+  "<li><span class=\"ms-tag\">Core</span><b>B “We’ve walked with this clock. And we always will.”</b><span>The main idea. Brings three generations of memories and the rebranding into one message.</span></li>",
+  "<li><span class=\"ms-tag\">軸</span><b>案B「この時計と、歩いてきた。これからも。」</b><span>メインのアイデア。三世代の思い出とリブランディングを一つのメッセージに。</span></li>"
+ ],
+ [
+  "<li><span class=\"ms-tag\">Daily</span><b>A, reframed: Yokohama history</b><span>The past, present and future the clock has seen, told on the right day across the seasons.</span></li>",
+  "<li><span class=\"ms-tag\">日常</span><b>案A（再構成）：横浜の歴史</b><span>時計が見てきた過去・現在・未来を、季節ごとにふさわしい日に。</span></li>"
+ ],
+ [
+  "<li><b>Every hour, 3 minutes at most.</b><span>It has to land instantly, even for passers-by.</span></li>",
+  "<li><b>毎正時・最大3分</b><span>通りがかりでも一目で伝わる強さ。</span></li>"
+ ],
+ [
+  "<span class=\"eyebrow\">04 · Process · master slides 18–20</span>",
+  "<span class=\"eyebrow\">04 · Next steps · マスタースライド 18〜20</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">進め方</span>Next steps</h2>",
+  "<h2><span class=\"jp\">Next steps</span>進め方</h2>"
+ ],
+ [
+  "<span class=\"eyebrow\">The master · Projection mapping 2026 · WTSO2026111301</span>",
+  "<span class=\"eyebrow\">マスター · Projection mapping 2026 · WTSO2026111301</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">マスタースライド</span>The master slides, with our notes</h2>",
+  "<h2><span class=\"jp\">The master slides, with our notes</span>マスタースライド（チームのメモ付き）</h2>"
+ ],
+ [
+  "These are the slides this page follows, in order, with the team’s sticky notes. Option A’s and Option C’s detail pages were taken out of the flow.",
+  "このページは、これらのスライドの順に沿っています。チームの付箋メモもそのまま載せています。案Aと案Cの詳細ページは流れから外しました。"
+ ],
+ [
+  "Scroll sideways through the slides. Click a slide to read it full size.",
+  "横にスクロールしてスライドを見られます。クリックすると拡大表示します。"
+ ],
+ [
+  "<p class=\"cd-src\">Source: Projection mapping 2026 · WTSO2026111301 (team board, 1 December 2026).</p>",
+  "<p class=\"cd-src\">出典：Projection mapping 2026 · WTSO2026111301（チームボード、2026年12月1日）</p>"
+ ],
+ [
+  "<span class=\"eyebrow\">Ideation · not in the current proposal</span>",
+  "<span class=\"eyebrow\">アイデアの記録 · 今回の提案には含まない</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">アイデアの記録</span>Ideation</h2>",
+  "<h2><span class=\"jp\">Ideation</span>アイデアの記録</h2>"
+ ],
+ [
+  "Everything below is earlier work: the options and directions taken out in review, the first drafts, and the working material behind them. It stays for reference. The proposal above is the master.",
+  "ここから下は、これまでの検討の記録です。検討の中で外した案や方向性、初期のドラフト、その背景となった資料をまとめています。参考として残しています。マスターは、上の提案です。"
+ ],
+ [
+  "<li><a href=\"#draft-options\">27 Nov draft: three options</a></li>",
+  "<li><a href=\"#draft-options\">11月27日の初稿：3案</a></li>"
+ ],
+ [
+  "<li><a href=\"#options\">Options 01–02</a></li>",
+  "<li><a href=\"#options\">案01・02</a></li>"
+ ],
+ [
+  "<li><a href=\"#concept\">Earlier Japanese draft</a></li>",
+  "<li><a href=\"#concept\">初期の日本語ドラフト</a></li>"
+ ],
+ [
+  "<li><a href=\"#frames\">Concept frames</a></li>",
+  "<li><a href=\"#frames\">コンセプトフレーム</a></li>"
+ ],
+ [
+  "<li><a href=\"#directions\">Directions A–G</a></li>",
+  "<li><a href=\"#directions\">方向性 A〜G</a></li>"
+ ],
+ [
+  "<li><a href=\"#shadow-seasons\">Shadow seasons</a></li>",
+  "<li><a href=\"#shadow-seasons\">影絵の四季</a></li>"
+ ],
+ [
+  "<li><a href=\"#day\">A day of shows</a></li>",
+  "<li><a href=\"#day\">一日の上映</a></li>"
+ ],
+ [
+  "<li><a href=\"#play\">Wall simulator</a></li>",
+  "<li><a href=\"#play\">壁で試す</a></li>"
+ ],
+ [
+  "<li><a href=\"#characters\">Characters</a></li>",
+  "<li><a href=\"#characters\">キャラクター案</a></li>"
+ ],
+ [
+  "<li><a href=\"#brief\">Client brief</a></li>",
+  "<li><a href=\"#brief\">クライアントの言葉</a></li>"
+ ],
+ [
+  "<li><a href=\"#season\">Season roadmap</a></li>",
+  "<li><a href=\"#season\">季節のロードマップ</a></li>"
+ ],
+ [
+  "<li><a href=\"#site\">Site and spec</a></li>",
+  "<li><a href=\"#site\">会場と仕様</a></li>"
+ ],
+ [
+  "<li><a href=\"#refs\">References</a></li>",
+  "<li><a href=\"#refs\">リファレンス</a></li>"
+ ],
+ [
+  "<li><a href=\"#next\">18 Nov next steps</a></li>",
+  "<li><a href=\"#next\">11月18日の次のステップ</a></li>"
+ ],
+ [
+  "<span class=\"eyebrow\">Ideation · 27 Nov draft as first submitted</span>",
+  "<span class=\"eyebrow\">アイデアの記録 · 11月27日 提出時の初稿</span>"
+ ],
+ [
+  "<h2><span class=\"jp\">初稿の3案</span>The three options as first written</h2>",
+  "<h2><span class=\"jp\">The three options as first written</span>初稿の3案</h2>"
+ ],
+ [
+  "The 27 Nov draft offered three options and three creative directions. In review, Option B became the main idea and Option A became the Yokohama history. Option A’s meeting story, Option C and the three directions were taken out.",
+  "11月27日の初稿では、3つのコンセプト案と3つの表現の方向性をご提案しました。検討の結果、案Bがメインのアイデアに、案Aが横浜の歴史になりました。案Aの待ち合わせの物語、案C、3つの方向性は外しています。"
+ ],
+ [
+  "<h3 class=\"cd-h\">The 27 Nov draft, all 20 pages</h3>",
+  "<h3 class=\"cd-h\">11月27日の初稿 全20ページ</h3>"
+ ],
+ [
+  "Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below. In the 27 Nov draft, Option 01 was the story example for Option A and Option 02 the expression example for Option B.",
+  "どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。11月27日の初稿では、案01は案Aのストーリー例、案02は案Bの表現例でした。"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 1\"><img src=\"img/board-01-t.jpg\" alt=\"Master slide 1: Cover\" loading=\"lazy\"></button><span><b>01</b> Cover</span>",
+  "aria-label=\"マスタースライド1を拡大\"><img src=\"img/board-01-t.jpg\" alt=\"マスタースライド1：表紙\" loading=\"lazy\"></button><span><b>01</b> 表紙</span>"
+ ],
+ [
+  "{src:'img/board-01.jpg',cap:'Master slide 1 · Cover'}",
+  "{src:'img/board-01.jpg',cap:'マスタースライド 1 · 表紙'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 2\"><img src=\"img/board-02-t.jpg\" alt=\"Master slide 2: Introduction\" loading=\"lazy\"></button><span><b>02</b> Introduction</span>",
+  "aria-label=\"マスタースライド2を拡大\"><img src=\"img/board-02-t.jpg\" alt=\"マスタースライド2：はじめに\" loading=\"lazy\"></button><span><b>02</b> はじめに</span>"
+ ],
+ [
+  "{src:'img/board-02.jpg',cap:'Master slide 2 · Introduction'}",
+  "{src:'img/board-02.jpg',cap:'マスタースライド 2 · はじめに'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 3\"><img src=\"img/board-03-t.jpg\" alt=\"Master slide 3: What we heard from Sogo & Seibu\" loading=\"lazy\"></button><span><b>03</b> What we heard from Sogo & Seibu</span>",
+  "aria-label=\"マスタースライド3を拡大\"><img src=\"img/board-03-t.jpg\" alt=\"マスタースライド3：これまでの学び\" loading=\"lazy\"></button><span><b>03</b> これまでの学び</span>"
+ ],
+ [
+  "{src:'img/board-03.jpg',cap:'Master slide 3 · What we heard from Sogo & Seibu'}",
+  "{src:'img/board-03.jpg',cap:'マスタースライド 3 · これまでの学び'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 4\"><img src=\"img/board-04-t.jpg\" alt=\"Master slide 4: Anticipation for Sogo starts at the entrance\" loading=\"lazy\"></button><span><b>04</b> Anticipation for Sogo starts at the entrance</span>",
+  "aria-label=\"マスタースライド4を拡大\"><img src=\"img/board-04-t.jpg\" alt=\"マスタースライド4：入口から始まる、そごうへの期待\" loading=\"lazy\"></button><span><b>04</b> 入口から始まる、そごうへの期待</span>"
+ ],
+ [
+  "{src:'img/board-04.jpg',cap:'Master slide 4 · Anticipation for Sogo starts at the entrance'}",
+  "{src:'img/board-04.jpg',cap:'マスタースライド 4 · 入口から始まる、そごうへの期待'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 5\"><img src=\"img/board-05-t.jpg\" alt=\"Master slide 5: Carrying “Memories become the future” forward\" loading=\"lazy\"></button><span><b>05</b> Carrying “Memories become the future” forward</span>",
+  "aria-label=\"マスタースライド5を拡大\"><img src=\"img/board-05-t.jpg\" alt=\"マスタースライド5：「思い出は、未来になる」を、次の体験へ\" loading=\"lazy\"></button><span><b>05</b> 「思い出は、未来になる」を、次の体験へ</span>"
+ ],
+ [
+  "{src:'img/board-05.jpg',cap:'Master slide 5 · Carrying “Memories become the future” forward'}",
+  "{src:'img/board-05.jpg',cap:'マスタースライド 5 · 「思い出は、未来になる」を、次の体験へ'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 6\"><img src=\"img/board-06-t.jpg\" alt=\"Master slide 6: 01 · Who is it for?\" loading=\"lazy\"></button><span><b>06</b> 01 · Who is it for?</span>",
+  "aria-label=\"マスタースライド6を拡大\"><img src=\"img/board-06-t.jpg\" alt=\"マスタースライド6：01 · 誰に届けるか\" loading=\"lazy\"></button><span><b>06</b> 01 · 誰に届けるか</span>"
+ ],
+ [
+  "{src:'img/board-06.jpg',cap:'Master slide 6 · 01 · Who is it for?'}",
+  "{src:'img/board-06.jpg',cap:'マスタースライド 6 · 01 · 誰に届けるか'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 7\"><img src=\"img/board-07-t.jpg\" alt=\"Master slide 7: The kids who once looked up at that clock are now parents\" loading=\"lazy\"></button><span><b>07</b> The kids who once looked up at that clock are now parents</span>",
+  "aria-label=\"マスタースライド7を拡大\"><img src=\"img/board-07-t.jpg\" alt=\"マスタースライド7：あの時計を見上げていた子どもたちが、いま、親になっている。\" loading=\"lazy\"></button><span><b>07</b> あの時計を見上げていた子どもたちが、いま、親になっている。</span>"
+ ],
+ [
+  "{src:'img/board-07.jpg',cap:'Master slide 7 · The kids who once looked up at that clock are now parents'}",
+  "{src:'img/board-07.jpg',cap:'マスタースライド 7 · あの時計を見上げていた子どもたちが、いま、親になっている。'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 8\"><img src=\"img/board-08-t.jpg\" alt=\"Master slide 8: Three audiences\" loading=\"lazy\"></button><span><b>08</b> Three audiences</span>",
+  "aria-label=\"マスタースライド8を拡大\"><img src=\"img/board-08-t.jpg\" alt=\"マスタースライド8：3つのお客さま像\" loading=\"lazy\"></button><span><b>08</b> 3つのお客さま像</span>"
+ ],
+ [
+  "{src:'img/board-08.jpg',cap:'Master slide 8 · Three audiences'}",
+  "{src:'img/board-08.jpg',cap:'マスタースライド 8 · 3つのお客さま像'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 9\"><img src=\"img/board-09-t.jpg\" alt=\"Master slide 9: 02 · What should people feel?\" loading=\"lazy\"></button><span><b>09</b> 02 · What should people feel?</span>",
+  "aria-label=\"マスタースライド9を拡大\"><img src=\"img/board-09-t.jpg\" alt=\"マスタースライド9：02 · どんな気持ちを届けるか\" loading=\"lazy\"></button><span><b>09</b> 02 · どんな気持ちを届けるか</span>"
+ ],
+ [
+  "{src:'img/board-09.jpg',cap:'Master slide 9 · 02 · What should people feel?'}",
+  "{src:'img/board-09.jpg',cap:'マスタースライド 9 · 02 · どんな気持ちを届けるか'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 10\"><img src=\"img/board-10-t.jpg\" alt=\"Master slide 10: Connecting past, present and future\" loading=\"lazy\"></button><span><b>10</b> Connecting past, present and future</span>",
+  "aria-label=\"マスタースライド10を拡大\"><img src=\"img/board-10-t.jpg\" alt=\"マスタースライド10：過去・現在・未来をつなぐ\" loading=\"lazy\"></button><span><b>10</b> 過去・現在・未来をつなぐ</span>"
+ ],
+ [
+  "{src:'img/board-10.jpg',cap:'Master slide 10 · Connecting past, present and future'}",
+  "{src:'img/board-10.jpg',cap:'マスタースライド 10 · 過去・現在・未来をつなぐ'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 11\"><img src=\"img/board-11-t.jpg\" alt=\"Master slide 11: Not an advert, but part of the city’s daily rhythm\" loading=\"lazy\"></button><span><b>11</b> Not an advert, but part of the city’s daily rhythm</span>",
+  "aria-label=\"マスタースライド11を拡大\"><img src=\"img/board-11-t.jpg\" alt=\"マスタースライド11：広告ではなく、街の「習慣」になる時計へ。\" loading=\"lazy\"></button><span><b>11</b> 広告ではなく、街の「習慣」になる時計へ。</span>"
+ ],
+ [
+  "{src:'img/board-11.jpg',cap:'Master slide 11 · Not an advert, but part of the city’s daily rhythm'}",
+  "{src:'img/board-11.jpg',cap:'マスタースライド 11 · 広告ではなく、街の「習慣」になる時計へ。'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 12\"><img src=\"img/board-12-t.jpg\" alt=\"Master slide 12: 03 · Concept\" loading=\"lazy\"></button><span><b>12</b> 03 · Concept</span>",
+  "aria-label=\"マスタースライド12を拡大\"><img src=\"img/board-12-t.jpg\" alt=\"マスタースライド12：03 · コンセプト案\" loading=\"lazy\"></button><span><b>12</b> 03 · コンセプト案</span>"
+ ],
+ [
+  "{src:'img/board-12.jpg',cap:'Master slide 12 · 03 · Concept'}",
+  "{src:'img/board-12.jpg',cap:'マスタースライド 12 · 03 · コンセプト案'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 13\"><img src=\"img/board-13-t.jpg\" alt=\"Master slide 13: Three concept options, with notes\" loading=\"lazy\"></button><span><b>13</b> Three concept options, with notes</span>",
+  "aria-label=\"マスタースライド13を拡大\"><img src=\"img/board-13-t.jpg\" alt=\"マスタースライド13：3つのコンセプト案（メモ付き）\" loading=\"lazy\"></button><span><b>13</b> 3つのコンセプト案（メモ付き）</span>"
+ ],
+ [
+  "{src:'img/board-13.jpg',cap:'Master slide 13 · Three concept options, with notes'}",
+  "{src:'img/board-13.jpg',cap:'マスタースライド 13 · 3つのコンセプト案（メモ付き）'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 14\"><img src=\"img/board-14-t.jpg\" alt=\"Master slide 14: Option B · the three-generation idea\" loading=\"lazy\"></button><span><b>14</b> Option B · the three-generation idea</span>",
+  "aria-label=\"マスタースライド14を拡大\"><img src=\"img/board-14-t.jpg\" alt=\"マスタースライド14：案B · 3世代のアイデア\" loading=\"lazy\"></button><span><b>14</b> 案B · 3世代のアイデア</span>"
+ ],
+ [
+  "{src:'img/board-14.jpg',cap:'Master slide 14 · Option B · the three-generation idea'}",
+  "{src:'img/board-14.jpg',cap:'マスタースライド 14 · 案B · 3世代のアイデア'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 15\"><img src=\"img/board-15-t.jpg\" alt=\"Master slide 15: Option B · Yokohama’s history, by season\" loading=\"lazy\"></button><span><b>15</b> Option B · Yokohama’s history, by season</span>",
+  "aria-label=\"マスタースライド15を拡大\"><img src=\"img/board-15-t.jpg\" alt=\"マスタースライド15：案B · 季節でめぐる横浜の歴史\" loading=\"lazy\"></button><span><b>15</b> 案B · 季節でめぐる横浜の歴史</span>"
+ ],
+ [
+  "{src:'img/board-15.jpg',cap:'Master slide 15 · Option B · Yokohama’s history, by season'}",
+  "{src:'img/board-15.jpg',cap:'マスタースライド 15 · 案B · 季節でめぐる横浜の歴史'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 16\"><img src=\"img/board-16-t.jpg\" alt=\"Master slide 16: Wild Tame’s recommendation, with notes\" loading=\"lazy\"></button><span><b>16</b> Wild Tame’s recommendation, with notes</span>",
+  "aria-label=\"マスタースライド16を拡大\"><img src=\"img/board-16-t.jpg\" alt=\"マスタースライド16：Wild Tameのおすすめ（メモ付き）\" loading=\"lazy\"></button><span><b>16</b> Wild Tameのおすすめ（メモ付き）</span>"
+ ],
+ [
+  "{src:'img/board-16.jpg',cap:'Master slide 16 · Wild Tame’s recommendation, with notes'}",
+  "{src:'img/board-16.jpg',cap:'マスタースライド 16 · Wild Tameのおすすめ（メモ付き）'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 17\"><img src=\"img/board-17-t.jpg\" alt=\"Master slide 17: Premises, with notes\" loading=\"lazy\"></button><span><b>17</b> Premises, with notes</span>",
+  "aria-label=\"マスタースライド17を拡大\"><img src=\"img/board-17-t.jpg\" alt=\"マスタースライド17：表現の前提（メモ付き）\" loading=\"lazy\"></button><span><b>17</b> 表現の前提（メモ付き）</span>"
+ ],
+ [
+  "{src:'img/board-17.jpg',cap:'Master slide 17 · Premises, with notes'}",
+  "{src:'img/board-17.jpg',cap:'マスタースライド 17 · 表現の前提（メモ付き）'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 18\"><img src=\"img/board-18-t.jpg\" alt=\"Master slide 18: 04 · Next steps\" loading=\"lazy\"></button><span><b>18</b> 04 · Next steps</span>",
+  "aria-label=\"マスタースライド18を拡大\"><img src=\"img/board-18-t.jpg\" alt=\"マスタースライド18：04 · 進め方\" loading=\"lazy\"></button><span><b>18</b> 04 · 進め方</span>"
+ ],
+ [
+  "{src:'img/board-18.jpg',cap:'Master slide 18 · 04 · Next steps'}",
+  "{src:'img/board-18.jpg',cap:'マスタースライド 18 · 04 · 進め方'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 19\"><img src=\"img/board-19-t.jpg\" alt=\"Master slide 19: Draft schedule\" loading=\"lazy\"></button><span><b>19</b> Draft schedule</span>",
+  "aria-label=\"マスタースライド19を拡大\"><img src=\"img/board-19-t.jpg\" alt=\"マスタースライド19：スケジュール（案）\" loading=\"lazy\"></button><span><b>19</b> スケジュール（案）</span>"
+ ],
+ [
+  "{src:'img/board-19.jpg',cap:'Master slide 19 · Draft schedule'}",
+  "{src:'img/board-19.jpg',cap:'マスタースライド 19 · スケジュール（案）'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 20\"><img src=\"img/board-20-t.jpg\" alt=\"Master slide 20: Points to confirm\" loading=\"lazy\"></button><span><b>20</b> Points to confirm</span>",
+  "aria-label=\"マスタースライド20を拡大\"><img src=\"img/board-20-t.jpg\" alt=\"マスタースライド20：ご確認させていただきたいこと\" loading=\"lazy\"></button><span><b>20</b> ご確認させていただきたいこと</span>"
+ ],
+ [
+  "{src:'img/board-20.jpg',cap:'Master slide 20 · Points to confirm'}",
+  "{src:'img/board-20.jpg',cap:'マスタースライド 20 · ご確認させていただきたいこと'}"
+ ],
+ [
+  "aria-label=\"Enlarge master slide 21\"><img src=\"img/board-21-t.jpg\" alt=\"Master slide 21: Thank you\" loading=\"lazy\"></button><span><b>21</b> Thank you</span>",
+  "aria-label=\"マスタースライド21を拡大\"><img src=\"img/board-21-t.jpg\" alt=\"マスタースライド21：Thank you\" loading=\"lazy\"></button><span><b>21</b> Thank you</span>"
+ ],
+ [
+  "{src:'img/board-21.jpg',cap:'Master slide 21 · Thank you'}",
+  "{src:'img/board-21.jpg',cap:'マスタースライド 21 · Thank you'}"
  ],
  [
   "<a href=\"#history\">History</a>",
   "<a href=\"#history\">歴史</a>"
  ],
  [
-  "<span class=\"eyebrow\">Three main concepts</span>",
-  "<span class=\"eyebrow\">3つのメインコンセプト</span>"
- ],
- [
-  "<h2><span class=\"jp\">3つの軸</span>Generations, history, every day</h2>",
-  "<h2><span class=\"jp\">Generations, history, every day</span>世代、歴史、日常</h2>"
- ],
- [
-  "Everything on this page hangs on three ideas: the generations who grew up with the clock, the history of the city around it, and the everyday habit of meeting under it.",
-  "このページのすべては、3つの軸でつながっています。この時計とともに育った世代、時計を取り巻く街の歴史、そして時計の下で待ち合わせる日常。"
- ],
- [
-  "<span class=\"tri-n mono\">01 · Generations</span>",
-  "<span class=\"tri-n mono\">01 · 世代</span>"
- ],
- [
   "<b class=\"tri-q\">“We’ve walked with this clock. And we always will.”</b>",
   "<b class=\"tri-q\">「この時計と、歩いてきた。これからも。」</b>"
- ],
- [
-  "<span class=\"tri-d\">The people who grew up with the clock, from a winter yakiimo with mum to bringing a grandchild.</span>",
-  "<span class=\"tri-d\">冬に母と分けた焼き芋から、孫を連れてくる日まで。この時計とともに育った人たち。</span>"
- ],
- [
-  "<span class=\"tri-tag\">Option B · the recommended core</span>",
-  "<span class=\"tri-tag\">案B · 全体の軸</span>"
- ],
- [
-  "<span class=\"tri-go\">See Growing up with the clock</span>",
-  "<span class=\"tri-go\">「時計と、大きくなる」を見る</span>"
- ],
- [
-  "<span class=\"tri-n mono\">02 · History</span>",
-  "<span class=\"tri-n mono\">02 · 歴史</span>"
- ],
- [
-  "<b class=\"tri-q\">“Where the world’s time comes together.”</b>",
-  "<b class=\"tri-q\">「世界中の時間が、ここで出会う。」</b>"
- ],
- [
-  "<span class=\"tri-d\">Yokohama is where the world arrived: the port, Japan’s first railway, gas lamps and ice cream. The city’s firsts, season by season.</span>",
-  "<span class=\"tri-d\">横浜は、世界がやって来た街。開港、日本初の鉄道、ガス灯、アイスクリーム。街の「はじめて」を季節ごとに。</span>"
- ],
- [
-  "<span class=\"tri-tag\">Builds on Option C</span>",
-  "<span class=\"tri-tag\">案Cを発展</span>"
  ],
  [
   "<span class=\"tri-go\">See Yokohama, season by season</span>",
   "<span class=\"tri-go\">「季節でめぐる横浜」を見る</span>"
  ],
  [
-  "<span class=\"tri-n mono\">03 · Every day</span>",
-  "<span class=\"tri-n mono\">03 · 日常</span>"
- ],
- [
-  "<b class=\"tri-q\">“See you at the clock.”</b>",
-  "<b class=\"tri-q\">「また、時計の前で。」</b>"
- ],
- [
-  "<span class=\"tri-d\">The meeting spot, and the habit of catching the clock on the way home.</span>",
-  "<span class=\"tri-d\">待ち合わせの場所、そして帰り道に時計を見ていく習慣。</span>"
- ],
- [
-  "<span class=\"tri-tag\">Option A · the daily chapter</span>",
-  "<span class=\"tri-tag\">案A · 日常の章</span>"
- ],
- [
-  "<span class=\"tri-go\">See the story</span>",
-  "<span class=\"tri-go\">物語を見る</span>"
- ],
- [
-  "<span class=\"eyebrow\">History · the city around the clock</span>",
-  "<span class=\"eyebrow\">歴史 · 時計を取り巻く街</span>"
- ],
- [
   "<h2><span class=\"jp\">季節でめぐる横浜</span>Yokohama, season by season</h2>",
   "<h2><span class=\"jp\">Yokohama, season by season</span>季節でめぐる横浜</h2>"
- ],
- [
-  "Yokohama is a city of firsts: the port that opened Japan to the world, the first railway, the first gas lamps. Every season has its own anniversaries, so the clock can tell the city’s story on the right day. Under each event is how it could be used on the wall.",
-  "横浜は「はじめて」の街。世界に開かれた港、日本初の鉄道、日本初のガス灯。季節ごとにそれぞれの記念日があるので、時計はその日にふさわしい街の物語を語れます。各出来事の下に、マッピングでの使い方を添えています。"
  ],
  [
   "<img src=\"img/hist-spring.jpg\" alt=\"Concept frame · 1930: the rubble becomes Yamashita Park’s roses\" loading=\"lazy\"><figcaption>Concept frame · 1930: the rubble becomes Yamashita Park’s roses</figcaption>",
@@ -182,62 +746,6 @@
  [
   "<span class=\"hs-date mono\">15 Jan 1961</span><div class=\"hs-ev\"><b>Yokohama Marine Tower opens, then the world’s tallest lighthouse.</b><span class=\"hs-use\">On the wall: A light on winter nights.</span></div>",
   "<span class=\"hs-date mono\">1961年1月15日</span><div class=\"hs-ev\"><b>横浜マリンタワー開業。当時世界一高い灯台</b><span class=\"hs-use\">マッピングでの使い方：冬の夜を照らす灯り</span></div>"
- ],
- [
-  "alt=\"Watercolour in faded sepia: a winter evening, a small girl in a knitted hat shares a steaming yakiimo with her mother and looks up at the clock\"",
-  "alt=\"セピア調の水彩：冬の夕方、ニット帽の女の子が母と湯気の立つ焼き芋を分け合い、時計を見上げる\""
- ],
- [
-  "alt=\"Watercolour in warm summer colours: teenage friends in yukata gather under the clock at four, a girl and a boy talking shyly at the edge\"",
-  "alt=\"夏の色の水彩：4時の時計の下に浴衣姿の友だちが集まり、端で女の子と男の子がはにかみながら話す\""
- ],
- [
-  "alt=\"Watercolour in muted autumn colours: a young woman in a trench coat meets a young man holding two coffees under the silent clock\"",
-  "alt=\"落ち着いた秋の色の水彩：トレンチコートの女性が、コーヒーを2つ持った男性と止まった時計の下で会う\""
- ],
- [
-  "alt=\"Watercolour in full colour, December: the clock glows with projected light while a mother and her son share a yakiimo and the boy points up, his father smiling behind\"",
-  "alt=\"鮮やかな水彩、12月：光を映した時計の下、母と息子が焼き芋を分け合い、男の子が上を指さす。後ろで父が微笑む\""
- ],
- [
-  "alt=\"Watercolour in soft gold and blossom pink: the same lobby, with projected cherry petals drifting across the brown marble clock wall and band, as a silver-haired grandmother and her small granddaughter look up at the clock\"",
-  "alt=\"やわらかな金色と桜色の水彩：同じロビーの茶色い大理石の時計の壁と帯に、映し出された桜の花びらが舞い、銀髪の祖母と幼い孫娘が時計を見上げる\""
- ],
- [
-  "<span class=\"gu-age\">Age 5 · Winter</span>\n          <b class=\"gu-t\">Looking up</b>\n          <span class=\"gu-d\">A winter evening. Holding mum’s hand and sharing a hot yakiimo from the street cart, waiting for the clock to come alive on the hour.</span>",
-  "<span class=\"gu-age\">5歳 · 冬</span>\n          <b class=\"gu-t\">見上げる</b>\n          <span class=\"gu-d\">冬の夕方。母と手をつなぎ、屋台の焼き芋を分け合いながら、正時に時計が動き出すのを待つ。</span>"
- ],
- [
-  "<span class=\"gu-age\">Age 15 · Summer</span>\n          <b class=\"gu-t\">Where we met</b>\n          <span class=\"gu-d\">“Under the clock at four.” Friends in yukata meet before the summer fireworks, and she first talks to the boy she will one day marry.</span>",
-  "<span class=\"gu-age\">15歳 · 夏</span>\n          <b class=\"gu-t\">出会った場所</b>\n          <span class=\"gu-d\">「4時に、時計の下で」。夏の花火大会の前、浴衣姿の友だちと待ち合わせ。のちに結婚する彼と、はじめて言葉を交わしたのもここ。</span>"
- ],
- [
-  "<span class=\"gu-age\">Age 25 · Autumn</span>\n          <b class=\"gu-t\">The clock stops</b>\n          <span class=\"gu-d\">Autumn, commuting through the lobby. Now dating the boy from the fireworks, they still meet under the clock. That year it goes quiet.</span>",
-  "<span class=\"gu-age\">25歳 · 秋</span>\n          <b class=\"gu-t\">時計が止まる</b>\n          <span class=\"gu-d\">秋。毎日ロビーを通って通勤する日々。あの花火の日の彼と付き合い、いまも時計の下で待ち合わせる。その年、時計は静かに止まる。</span>"
- ],
- [
-  "<span class=\"gu-age\">Age 43 · Winter</span>\n          <b class=\"gu-t\">Back, with my kids</b>\n          <span class=\"gu-d\">December, and the clock runs again as light. Sharing a yakiimo with their son, they watch him look up the way they once did.</span>",
-  "<span class=\"gu-age\">43歳 · 冬</span>\n          <b class=\"gu-t\">わが子と、もう一度</b>\n          <span class=\"gu-d\">12月、時計が光となってふたたび動き出す。息子と焼き芋を分け合いながら、かつての自分のように見上げる姿を見守る。</span>"
- ],
- [
-  "<span class=\"gu-age\">Age 67 · Spring</span>\n          <b class=\"gu-t\">Passing it on</b>\n          <span class=\"gu-d\">Cherry blossom season. Bringing a granddaughter to catch the clock on the hour: three generations who share one meeting spot.</span>",
-  "<span class=\"gu-age\">67歳 · 春</span>\n          <b class=\"gu-t\">次の世代へ</b>\n          <span class=\"gu-d\">桜の季節。孫娘を連れて、正時の時計を見に来る。同じ待ち合わせ場所を持つ、三世代。</span>"
- ],
- [
-  "<a href=\"#growing-up\">Growing up</a>",
-  "<a href=\"#growing-up\">時計と育つ</a>"
- ],
- [
-  "<span class=\"eyebrow\">Who it is for, as one life</span>",
-  "<span class=\"eyebrow\">「誰に届けるか」を、ひとりの人生で</span>"
- ],
- [
-  "<h2><span class=\"jp\">時計と、大きくなる</span>Growing up with the clock</h2>",
-  "<h2><span class=\"jp\">Growing up with the clock</span>時計と、大きくなる</h2>"
- ],
- [
-  "The people this is for grew up around Yokohama with this clock, and every memory belongs to a season: a winter yakiimo with mum, a summer evening in yukata, the same yakiimo shared with their own child. Follow one of them, born in 1983. The life is illustrative; the years are real.",
-  "この時計を届けたいのは、横浜でこの時計とともに育った人たち。そして、思い出はいつも季節と結びついています。冬に母と分けた焼き芋、浴衣で過ごした夏の夕方、わが子と分け合う同じ焼き芋。1983年生まれのひとりを追いかけます。人物は架空ですが、年代は実際のものです。"
  ],
  [
   "<p class=\"gu-line\">The kids who once looked up at that clock are now parents themselves, and one day they will bring their grandchildren.</p>",
@@ -340,26 +848,6 @@
   "<span class=\"v\">2,254万人</span>"
  ],
  [
-  "<a href=\"#master\">Master concept</a>",
-  "<a href=\"#master\">マスターコンセプト</a>"
- ],
- [
-  "<span class=\"eyebrow\">Master concept · Concept proposal (draft) · 27 Nov 2026</span>",
-  "<span class=\"eyebrow\">マスターコンセプト · コンセプトのご提案（ドラフト）· 2026年11月27日</span>"
- ],
- [
-  "<h2><span class=\"jp\">マスターコンセプト</span>Bring the clock back as something people look forward to</h2>",
-  "<h2><span class=\"jp\">Bring the clock back as something people look forward to</span>お客さまが「楽しみにする」時計へ</h2>"
- ],
- [
-  "As Sogo Yokohama rebrands, we want to bring the B2F lobby clock back as something customers look forward to. This proposal sets out the concept behind it: who it is for, and what we want them to feel.",
-  "そごう横浜店のリブランディングにあわせて、地下2階の大型時計を、お客さまが「楽しみにする」場所としてよみがえらせる。本資料では、そのための「誰に・どんな気持ちを」届けるかというコンセプトをご提案します。"
- ],
- [
-  "<p class=\"ms-for\">Prepared by Wild Tame Co., Ltd. for the Media Promotion Dept., Sogo &amp; Seibu.</p>",
-  "<p class=\"ms-for\">そごう・西武 メディアプロモーション部 御中／Wild Tame株式会社</p>"
- ],
- [
   "<span class=\"l\">store visitors per year (FY2025)</span>",
   "<span class=\"l\">年間来店客数（25年度）</span>"
  ],
@@ -388,24 +876,8 @@
   "<li><b>楽しみにする</b><span>カラクリ時計を見てから帰る。</span></li>"
  ],
  [
-  "<li><b>Together</b><span>Walking alongside our customers.</span></li>",
-  "<li><b>一緒に歩む</b><span>お客様と一緒に歩む。</span></li>"
- ],
- [
-  "<li><b>Something of real value</b><span>Grounded in the Yokohama store rebranding and the Yokohama concept.</span></li>",
-  "<li><b>価値のあるもの</b><span>横浜店のリブランディングと、横浜のコンセプトを元にしたコンセプトワーク。</span></li>"
- ],
- [
   "<li><b>The world</b><span>The dolls-of-the-world clock, and world peace.</span></li>",
   "<li><b>世界</b><span>世界の人形時計、世界平和。</span></li>"
- ],
- [
-  "<p class=\"ms-num\">01 · Audience</p>",
-  "<p class=\"ms-num\">01 · Who</p>"
- ],
- [
-  "<h3 class=\"ms-q\">Who is it for?</h3>",
-  "<h3 class=\"ms-q\">誰に届けるか</h3>"
  ],
  [
   "<p class=\"ms-big\">The kids who once looked up at that clock are now parents themselves.</p>",
@@ -432,14 +904,6 @@
   "中心のご家族を軸にすると、ほかの2層にも届きます。出典：そごう・西武 経営企画部資料（2026年5月）"
  ],
  [
-  "<p class=\"ms-num\">02 · Feeling</p>",
-  "<p class=\"ms-num\">02 · Feeling</p>"
- ],
- [
-  "<h3 class=\"ms-q\">What should people feel?</h3>",
-  "<h3 class=\"ms-q\">どんな気持ちを届けるか</h3>"
- ],
- [
   "<li><span class=\"ms-tag\">Past</span><b>Revival</b><span>The clock we watched with mum and the family.</span></li>",
   "<li><span class=\"ms-tag\">過去</span><b>復活・思い出</b><span>母親や家族と見た時計</span></li>"
  ],
@@ -462,14 +926,6 @@
  [
   "Not something you see once and forget, but something people come back for, every day, every season, every year. We believe that is the role this clock should play.",
   "一度観て終わりではなく、毎日・毎季節・毎年、また来たくなる。それが、この時計に求められている役割だと考えます。"
- ],
- [
-  "<p class=\"ms-num\">03 · Concept</p>",
-  "<p class=\"ms-num\">03 · Concept</p>"
- ],
- [
-  "<h3 class=\"ms-q\">Three concept options</h3>",
-  "<h3 class=\"ms-q\">3つのコンセプト案</h3>"
  ],
  [
   "alt=\"Option A concept frame: a door of projected light opens over the real clock and a silhouette in a red beret steps out\"",
@@ -668,14 +1124,6 @@
   "制作手法・AIの活用・予算は、コンセプト決定後にご提案します。"
  ],
  [
-  "<p class=\"ms-num\">04 · Process</p>",
-  "<p class=\"ms-num\">04 · Next steps</p>"
- ],
- [
-  "<h3 class=\"ms-q\">Next steps</h3>",
-  "<h3 class=\"ms-q\">進め方</h3>"
- ],
- [
   "<caption>Draft schedule</caption>",
   "<caption>スケジュール（案）</caption>"
  ],
@@ -736,20 +1184,12 @@
   "<li><b>横浜店のコンセプト資料</b><span>リブランディングのコンセプト資料のご共有</span></li>"
  ],
  [
-  "<h3 class=\"cd-h\">The proposal, all 20 pages</h3>",
-  "<h3 class=\"cd-h\">コンセプトのご提案 全20ページ</h3>"
- ],
- [
   "Source: SAS_Yokohama_Clock_PM_Concept_Proposal_EN_draft_20261127 (Wild Tame, 27 November 2026 draft).",
   "出典：SAS_横浜店時計PM_コンセプト提案_draft_20261127（Wild Tame、2026年11月27日 ドラフト）"
  ],
  [
   "<span class=\"eyebrow\">Earlier Japanese draft · superseded by the master concept</span>",
   "<span class=\"eyebrow\">以前の日本語ドラフト · マスターコンセプトに更新済み</span>"
- ],
- [
-  "Each option is one film that plays on the hour and changes with the season. Option 01 is a silent love story under the clock. Option 02 sends a seasonal greeting from the clock to everyone below. In the master concept, Option 01 is the story example for Option A and Option 02 is the expression example for Option B.",
-  "どちらも毎時上映する1本の映像で、季節ごとに内容が変わります。案01は時計の下で繰り広げられる、セリフのないラブストーリー。案02は時計から、下を行き交う人々へ季節のあいさつを届けます。マスターコンセプトでは、案01は案Aのストーリー例、案02は案Bの表現例にあたります。"
  ],
  [
   "aria-label=\"Enlarge proposal page 1\"><img src=\"img/master-01-t.jpg\" alt=\"Proposal page 1: Cover\" loading=\"lazy\"></button><span><b>01</b> Cover</span>",
@@ -980,10 +1420,6 @@
   "aria-label=\"9ページを拡大：コンセプトに込める想い\""
  ],
  [
-  "<a href=\"#play\">Play</a>",
-  "<a href=\"#play\">壁で試す</a>"
- ],
- [
   "<span class=\"eyebrow\">Interactive sketch</span>",
   "<span class=\"eyebrow\">インタラクティブ・スケッチ</span>"
  ],
@@ -1110,10 +1546,6 @@
  [
   "<b>New Year</b><span>A New Year card through falling snow.</span>",
   "<b>新年</b><span>降る雪の中を、年賀状が。</span>"
- ],
- [
-  "<a href=\"#concept\">Concept</a>",
-  "<a href=\"#concept\">コンセプト</a>"
  ],
  [
   "<h2><span class=\"jp\">コンセプト案</span>Concept first</h2>",
@@ -1254,10 +1686,6 @@
  [
   "k:'02 · Greetings',t:'暑中お見舞い申し上げます',n:'A summer letter unfolds across the band either side of the SOGO mark, with morning glories and a wind-chime strip on the clock. Shown with house lights on.'",
   "k:'02 · 時候の挨拶',t:'暑中お見舞い申し上げます',n:'夏の手紙がSOGOロゴの両側に広がり、時計には朝顔と風鈴の短冊。照明がついた状態です。'"
- ],
- [
-  "<a href=\"#options\">Options 01–02</a>",
-  "<a href=\"#options\">ストーリー案</a>"
  ],
  [
   "<span class=\"eyebrow\">Two story options</span>",
@@ -1896,20 +2324,8 @@
   "['手影絵','切り絵','棒人形','実写','カラーグレーディング']"
  ],
  [
-  "Projection mapping · spring pitch · internal draft",
-  "プロジェクションマッピング · 春の提案 · 社内ドラフト"
- ],
- [
-  "The karakuri clock at Sogo Yokohama's B2 main entrance ran from 1985 to 2008. Since 1 December it has been running again as light. Christmas is live; we are pitching what plays on this wall from spring.",
-  "そごう横浜店 地下2階正面入口のからくり時計は、1985年から2008年まで親しまれてきました。12月1日、光の時計として再始動。クリスマス版が上映中の今、春以降この壁で何を映すかを提案します。"
- ],
- [
   "<dt>Where</dt><dd>B2 main entrance, clock wall + SOGO band</dd>",
   "<dt>場所</dt><dd>地下2階正面入口、時計の壁＋SOGOの帯</dd>"
- ],
- [
-  "<dt>Shows</dt><dd>Hourly, ~3 min each, 10:00 to 20:00</dd>",
-  "<dt>上映</dt><dd>毎正時、約3分、10:00〜20:00</dd>"
  ],
  [
   "<dt>Canvas</dt>",
@@ -1998,42 +2414,6 @@
  [
   "'Yokohama '",
   "'横浜 '"
- ],
- [
-  ">Frames</a>",
-  ">フレーム</a>"
- ],
- [
-  ">Brief</a>",
-  ">ブリーフ</a>"
- ],
- [
-  ">Site</a>",
-  ">会場</a>"
- ],
- [
-  ">Directions</a>",
-  ">方向性</a>"
- ],
- [
-  ">Seasons</a>",
-  ">四季</a>"
- ],
- [
-  ">Day</a>",
-  ">一日</a>"
- ],
- [
-  ">Characters</a>",
-  ">キャラクター</a>"
- ],
- [
-  ">References</a>",
-  ">参考</a>"
- ],
- [
-  ">Next</a>",
-  ">次へ</a>"
  ],
  [
   "Concept frames · generated on the client's lobby photo",
